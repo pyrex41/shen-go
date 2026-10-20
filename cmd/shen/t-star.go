@@ -11491,6 +11491,35 @@ tmp15975 := Call(__e, ns2_1set, symshen_4primitive, tmp15871)
 _ = tmp15975
 
 tmp15976 := MakeNative(func(__e *ControlFlow) {
+V5261 := __e.Get(1)
+_ = V5261
+V5262 := __e.Get(2)
+_ = V5262
+V5263 := __e.Get(3)
+_ = V5263
+V5264 := __e.Get(4)
+_ = V5264
+V5265 := __e.Get(5)
+_ = V5265
+V5266 := __e.Get(6)
+_ = V5266
+V5267 := __e.Get(7)
+_ = V5267
+tmp15977 := Call(__e, PrimFunc(symshen_4deref), V5261, V5264)
+
+
+__e.TailApply(PrimFunc(symshen_4by_1hypothesis_1h), tmp15977, V5262, V5263, V5264, V5265, V5266, V5267)
+return
+
+
+}, 7)
+
+tmp15978 := Call(__e, ns2_1set, symshen_4by_1hypothesis, tmp15976)
+
+
+_ = tmp15978
+
+tmp15979 := MakeNative(func(__e *ControlFlow) {
 __self := __e.Get(0)
 __self1 := __e.Get(1)
 __self2 := __e.Get(2)
@@ -11500,33 +11529,33 @@ __self5 := __e.Get(5)
 __self6 := __e.Get(6)
 __self7 := __e.Get(7)
 __selftop:
-V5248 := __self1
-_ = V5248
-V5249 := __self2
-_ = V5249
-V5250 := __self3
-_ = V5250
-V5251 := __self4
-_ = V5251
-V5252 := __self5
-_ = V5252
-V5253 := __self6
-_ = V5253
-V5254 := __self7
-_ = V5254
-tmp16010 := Call(__e, PrimFunc(symshen_4unlocked_2), V5252)
+V5268 := __self1
+_ = V5268
+V5269 := __self2
+_ = V5269
+V5270 := __self3
+_ = V5270
+V5271 := __self4
+_ = V5271
+V5272 := __self5
+_ = V5272
+V5273 := __self6
+_ = V5273
+V5274 := __self7
+_ = V5274
+tmp16012 := Call(__e, PrimFunc(symshen_4unlocked_2), V5272)
 
 
-var ifres15977 Obj
+var ifres15980 Obj
 
-if True == tmp16010 {
-tmp15978 := Call(__e, PrimFunc(symshen_4lazyderef), V5250, V5251)
+if True == tmp16012 {
+tmp15981 := Call(__e, PrimFunc(symshen_4lazyderef), V5270, V5271)
 
 
-let__14222 := tmp15978
+let__14222 := tmp15981
 _ = let__14222
 
-tmp16009 := (func() Obj {
+tmp16011 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14222)
 }
@@ -11534,10 +11563,10 @@ __typedArg0 := let__14222
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres15979 Obj
+var ifres15982 Obj
 
-if True == tmp16009 {
-tmp15980 := (func() Obj {
+if True == tmp16011 {
+tmp15983 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14222)
 }
@@ -11545,13 +11574,13 @@ __typedArg0 := let__14222
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp15981 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15980, V5251)
+tmp15984 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15983, V5271)
 
 
-let__14223 := tmp15981
+let__14223 := tmp15984
 _ = let__14223
 
-tmp16008 := (func() Obj {
+tmp16010 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14223)
 }
@@ -11559,10 +11588,10 @@ __typedArg0 := let__14223
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres15982 Obj
+var ifres15985 Obj
 
-if True == tmp16008 {
-tmp15983 := (func() Obj {
+if True == tmp16010 {
+tmp15986 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14223)
 }
@@ -11570,10 +11599,10 @@ __typedArg0 := let__14223
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14224 := tmp15983
+let__14224 := tmp15986
 _ = let__14224
 
-tmp15984 := (func() Obj {
+tmp15987 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14223)
 }
@@ -11581,13 +11610,13 @@ __typedArg0 := let__14223
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp15985 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15984, V5251)
+tmp15988 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15987, V5271)
 
 
-let__14225 := tmp15985
+let__14225 := tmp15988
 _ = let__14225
 
-tmp16007 := (func() Obj {
+tmp16009 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14225)
 }
@@ -11595,10 +11624,10 @@ __typedArg0 := let__14225
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres15986 Obj
+var ifres15989 Obj
 
-if True == tmp16007 {
-tmp15987 := (func() Obj {
+if True == tmp16009 {
+tmp15990 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14225)
 }
@@ -11606,10 +11635,10 @@ __typedArg0 := let__14225
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14226 := tmp15987
+let__14226 := tmp15990
 _ = let__14226
 
-tmp15988 := (func() Obj {
+tmp15991 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14225)
 }
@@ -11617,13 +11646,13 @@ __typedArg0 := let__14225
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp15989 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15988, V5251)
+tmp15992 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15991, V5271)
 
 
-let__14227 := tmp15989
+let__14227 := tmp15992
 _ = let__14227
 
-tmp16006 := (func() Obj {
+tmp16008 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14227)
 }
@@ -11631,10 +11660,10 @@ __typedArg0 := let__14227
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres15990 Obj
+var ifres15993 Obj
 
-if True == tmp16006 {
-tmp15991 := (func() Obj {
+if True == tmp16008 {
+tmp15994 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14227)
 }
@@ -11642,10 +11671,10 @@ __typedArg0 := let__14227
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14228 := tmp15991
+let__14228 := tmp15994
 _ = let__14228
 
-tmp15992 := (func() Obj {
+tmp15995 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14227)
 }
@@ -11653,13 +11682,13 @@ __typedArg0 := let__14227
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp15993 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15992, V5251)
+tmp15996 := Call(__e, PrimFunc(symshen_4lazyderef), tmp15995, V5271)
 
 
-let__14229 := tmp15993
+let__14229 := tmp15996
 _ = let__14229
 
-tmp16005 := (func() Obj {
+tmp16007 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14229, Nil)
 }
@@ -11668,18 +11697,18 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres15994 Obj
+var ifres15997 Obj
 
-if True == tmp16005 {
-tmp15995 := Call(__e, PrimFunc(symshen_4incinfs))
-
-
-_ = tmp15995
-
-tmp15996 := Call(__e, PrimFunc(symshen_4deref), let__14226, V5251)
+if True == tmp16007 {
+tmp15998 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-tmp15997 := (func() Obj {
+_ = tmp15998
+
+tmp15999 := Call(__e, PrimFunc(symshen_4deref), let__14226, V5271)
+
+
+tmp16000 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -11687,73 +11716,79 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp15998 := (func() Obj {
+tmp16001 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp15996, tmp15997)
+return PrimEqual(tmp15999, tmp16000)
 }
-__typedArg0 := tmp15996
-__typedArg1 := tmp15997
+__typedArg0 := tmp15999
+__typedArg1 := tmp16000
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp15999 := MakeNative(func(__e *ControlFlow) {
-tmp16000 := Call(__e, PrimFunc(symshen_4deref), V5248, V5251)
+tmp16002 := MakeNative(func(__e *ControlFlow) {
+tmp16003 := Call(__e, PrimFunc(symshen_4deref), let__14224, V5271)
 
 
-tmp16001 := Call(__e, PrimFunc(symshen_4deref), let__14224, V5251)
-
-
-tmp16002 := (func() Obj {
+tmp16004 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp16000, tmp16001)
+return PrimEqual(V5268, tmp16003)
 }
-__typedArg0 := tmp16000
-__typedArg1 := tmp16001
+__typedArg0 := V5268
+__typedArg1 := tmp16003
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp16003 := MakeNative(func(__e *ControlFlow) {
-__e.TailApply(PrimFunc(symis_b), V5249, let__14228, V5251, V5252, V5253, V5254)
+tmp16005 := MakeNative(func(__e *ControlFlow) {
+__e.TailApply(PrimFunc(symis_b), V5269, let__14228, V5271, V5272, V5273, V5274)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symwhen), tmp16002, V5251, V5252, V5253, tmp16003)
+__e.TailApply(PrimFunc(symwhen), tmp16004, V5271, V5272, V5273, tmp16005)
 return
 
 
 }, 0)
 
-tmp16004 := Call(__e, PrimFunc(symwhen), tmp15998, V5251, V5252, V5253, tmp15999)
+tmp16006 := Call(__e, PrimFunc(symwhen), tmp16001, V5271, V5272, V5273, tmp16002)
 
 
-ifres15994 = tmp16004
+ifres15997 = tmp16006
 
 
 } else {
-ifres15994 = False
+ifres15997 = False
 
 
 }
 
-ifres15990 = ifres15994
+ifres15993 = ifres15997
 
 
 } else {
-ifres15990 = False
+ifres15993 = False
 
 
 }
 
-ifres15986 = ifres15990
+ifres15989 = ifres15993
 
 
 } else {
-ifres15986 = False
+ifres15989 = False
 
 
 }
 
-ifres15982 = ifres15986
+ifres15985 = ifres15989
+
+
+} else {
+ifres15985 = False
+
+
+}
+
+ifres15982 = ifres15985
 
 
 } else {
@@ -11762,28 +11797,19 @@ ifres15982 = False
 
 }
 
-ifres15979 = ifres15982
+ifres15980 = ifres15982
 
 
 } else {
-ifres15979 = False
+ifres15980 = False
 
 
 }
 
-ifres15977 = ifres15979
-
-
-} else {
-ifres15977 = False
-
-
-}
-
-let__14221 := ifres15977
+let__14221 := ifres15980
 _ = let__14221
 
-tmp16019 := (func() Obj {
+tmp16021 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14221, False)
 }
@@ -11792,18 +11818,18 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+if True == tmp16021 {
+tmp16019 := Call(__e, PrimFunc(symshen_4unlocked_2), V5272)
+
+
 if True == tmp16019 {
-tmp16017 := Call(__e, PrimFunc(symshen_4unlocked_2), V5252)
+tmp16013 := Call(__e, PrimFunc(symshen_4lazyderef), V5270, V5271)
 
 
-if True == tmp16017 {
-tmp16011 := Call(__e, PrimFunc(symshen_4lazyderef), V5250, V5251)
-
-
-let__14230 := tmp16011
+let__14230 := tmp16013
 _ = let__14230
 
-tmp16015 := (func() Obj {
+tmp16017 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14230)
 }
@@ -11811,8 +11837,8 @@ __typedArg0 := let__14230
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp16015 {
-tmp16012 := (func() Obj {
+if True == tmp16017 {
+tmp16014 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14230)
 }
@@ -11820,20 +11846,20 @@ __typedArg0 := let__14230
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14231 := tmp16012
+let__14231 := tmp16014
 _ = let__14231
 
-tmp16013 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16015 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16013
+_ = tmp16015
 
-if PrimFunc(symshen_4by_1hypothesis) == __self {
-__self1, __self2, __self3, __self4, __self5, __self6, __self7 = V5248, V5249, let__14231, V5251, V5252, V5253, V5254
+if PrimFunc(symshen_4by_1hypothesis_1h) == __self {
+__self1, __self2, __self3, __self4, __self5, __self6, __self7 = V5268, V5269, let__14231, V5271, V5272, V5273, V5274
 __e.Tick()
 goto __selftop
 }
-__e.TailApply(PrimFunc(symshen_4by_1hypothesis), V5248, V5249, let__14231, V5251, V5252, V5253, V5254)
+__e.TailApply(PrimFunc(symshen_4by_1hypothesis_1h), V5268, V5269, let__14231, V5271, V5272, V5273, V5274)
 return
 
 
@@ -11857,12 +11883,12 @@ return
 
 }, 7)
 
-tmp16020 := Call(__e, ns2_1set, symshen_4by_1hypothesis, tmp15976)
+tmp16022 := Call(__e, ns2_1set, symshen_4by_1hypothesis_1h, tmp15979)
 
 
-_ = tmp16020
+_ = tmp16022
 
-tmp16021 := MakeNative(func(__e *ControlFlow) {
+tmp16023 := MakeNative(func(__e *ControlFlow) {
 V5266 := __e.Get(1)
 _ = V5266
 V5267 := __e.Get(2)
@@ -11875,16 +11901,16 @@ V5270 := __e.Get(5)
 _ = V5270
 V5271 := __e.Get(6)
 _ = V5271
-tmp16026 := Call(__e, PrimFunc(symshen_4unlocked_2), V5269)
+tmp16028 := Call(__e, PrimFunc(symshen_4unlocked_2), V5269)
 
 
-if True == tmp16026 {
-tmp16022 := Call(__e, PrimFunc(symshen_4incinfs))
+if True == tmp16028 {
+tmp16024 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16022
+_ = tmp16024
 
-tmp16023 := (func() Obj {
+tmp16025 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symvalue) {
 return PrimValue(symshen_4_dsigf_d)
 }
@@ -11892,10 +11918,10 @@ __typedArg0 := symshen_4_dsigf_d
 return Call(__e, PrimFunc(symvalue), __typedArg0)
 })()
 
-tmp16024 := Call(__e, PrimFunc(symassoc), V5266, tmp16023)
+tmp16026 := Call(__e, PrimFunc(symassoc), V5266, tmp16025)
 
 
-__e.TailApply(PrimFunc(symshen_4sigf), tmp16024, V5267, V5268, V5269, V5270, V5271)
+__e.TailApply(PrimFunc(symshen_4sigf), tmp16026, V5267, V5268, V5269, V5270, V5271)
 return
 
 
@@ -11907,12 +11933,12 @@ return
 
 }, 6)
 
-tmp16027 := Call(__e, ns2_1set, symshen_4lookupsig, tmp16021)
+tmp16029 := Call(__e, ns2_1set, symshen_4lookupsig, tmp16023)
 
 
-_ = tmp16027
+_ = tmp16029
 
-tmp16028 := MakeNative(func(__e *ControlFlow) {
+tmp16030 := MakeNative(func(__e *ControlFlow) {
 V5286 := __e.Get(1)
 _ = V5286
 V5287 := __e.Get(2)
@@ -11925,7 +11951,7 @@ V5290 := __e.Get(5)
 _ = V5290
 V5291 := __e.Get(6)
 _ = V5291
-tmp16035 := (func() Obj {
+tmp16037 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5286)
 }
@@ -11933,8 +11959,8 @@ __typedArg0 := V5286
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp16035 {
-tmp16029 := (func() Obj {
+if True == tmp16037 {
+tmp16031 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5286)
 }
@@ -11942,19 +11968,19 @@ __typedArg0 := V5286
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16030 := Call(__e, tmp16029, V5287)
+tmp16032 := Call(__e, tmp16031, V5287)
 
 
-tmp16031 := Call(__e, tmp16030, V5288)
+tmp16033 := Call(__e, tmp16032, V5288)
 
 
-tmp16032 := Call(__e, tmp16031, V5289)
+tmp16034 := Call(__e, tmp16033, V5289)
 
 
-tmp16033 := Call(__e, tmp16032, V5290)
+tmp16035 := Call(__e, tmp16034, V5290)
 
 
-__e.TailApply(tmp16033, V5291)
+__e.TailApply(tmp16035, V5291)
 return
 
 
@@ -11966,15 +11992,15 @@ return
 
 }, 6)
 
-tmp16036 := Call(__e, ns2_1set, symshen_4sigf, tmp16028)
+tmp16038 := Call(__e, ns2_1set, symshen_4sigf, tmp16030)
 
 
-_ = tmp16036
+_ = tmp16038
 
-tmp16037 := MakeNative(func(__e *ControlFlow) {
+tmp16039 := MakeNative(func(__e *ControlFlow) {
 V5292 := __e.Get(1)
 _ = V5292
-tmp16038 := (func() Obj {
+tmp16040 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symabsvector) {
 return PrimAbsvector(MakeInteger(3))
 }
@@ -11982,10 +12008,10 @@ __typedArg0 := MakeInteger(3)
 return Call(__e, PrimFunc(symabsvector), __typedArg0)
 })()
 
-let__14232 := tmp16038
+let__14232 := tmp16040
 _ = let__14232
 
-tmp16039 := (func() Obj {
+tmp16041 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symaddress_1_6) {
 return PrimVectorSet(let__14232, MakeInteger(0), symshen_4print_1freshterm)
 }
@@ -11995,10 +12021,10 @@ __typedArg2 := symshen_4print_1freshterm
 return Call(__e, PrimFunc(symaddress_1_6), __typedArg0, __typedArg1, __typedArg2)
 })()
 
-let__14233 := tmp16039
+let__14233 := tmp16041
 _ = let__14233
 
-tmp16040 := (func() Obj {
+tmp16042 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symaddress_1_6) {
 return PrimVectorSet(let__14233, MakeInteger(1), V5292)
 }
@@ -12008,10 +12034,10 @@ __typedArg2 := V5292
 return Call(__e, PrimFunc(symaddress_1_6), __typedArg0, __typedArg1, __typedArg2)
 })()
 
-let__14234 := tmp16040
+let__14234 := tmp16042
 _ = let__14234
 
-tmp16041 := (func() Obj {
+tmp16043 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symvalue) {
 return PrimValue(symshen_4_dgensym_d)
 }
@@ -12019,17 +12045,17 @@ __typedArg0 := symshen_4_dgensym_d
 return Call(__e, PrimFunc(symvalue), __typedArg0)
 })()
 
-tmp16043 := (func() Obj {
+tmp16045 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symset) {
 return PrimSet(symshen_4_dgensym_d, (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_7) {
 __typedN0, __typedOK0 := TypedFloat64(MakeNumber(1))
-__typedN1, __typedOK1 := TypedFloat64(tmp16041)
+__typedN1, __typedOK1 := TypedFloat64(tmp16043)
 if __typedOK0 && __typedOK1 && HasCanonicalPrimitiveBinding(sym_7) {
 return TypedMaterializeNumber((__typedN0 + __typedN1))
 }}
 __typedArg0 := MakeInteger(1)
-__typedArg1 := tmp16041
+__typedArg1 := tmp16043
 return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })())
 }
@@ -12037,28 +12063,28 @@ __typedArg0 := symshen_4_dgensym_d
 __typedArg1 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_7) {
 __typedN0, __typedOK0 := TypedFloat64(MakeNumber(1))
-__typedN1, __typedOK1 := TypedFloat64(tmp16041)
+__typedN1, __typedOK1 := TypedFloat64(tmp16043)
 if __typedOK0 && __typedOK1 && HasCanonicalPrimitiveBinding(sym_7) {
 return TypedMaterializeNumber((__typedN0 + __typedN1))
 }}
 __typedArg0 := MakeInteger(1)
-__typedArg1 := tmp16041
+__typedArg1 := tmp16043
 return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })()
 return Call(__e, PrimFunc(symset), __typedArg0, __typedArg1)
 })()
 
-tmp16044 := (func() Obj {
+tmp16046 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symaddress_1_6) {
-return PrimVectorSet(let__14234, MakeInteger(2), tmp16043)
+return PrimVectorSet(let__14234, MakeInteger(2), tmp16045)
 }
 __typedArg0 := let__14234
 __typedArg1 := MakeInteger(2)
-__typedArg2 := tmp16043
+__typedArg2 := tmp16045
 return Call(__e, PrimFunc(symaddress_1_6), __typedArg0, __typedArg1, __typedArg2)
 })()
 
-let__14235 := tmp16044
+let__14235 := tmp16046
 _ = let__14235
 
 __e.Return(let__14235)
@@ -12067,15 +12093,15 @@ return
 
 }, 1)
 
-tmp16045 := Call(__e, ns2_1set, symshen_4freshterm, tmp16037)
+tmp16047 := Call(__e, ns2_1set, symshen_4freshterm, tmp16039)
 
 
-_ = tmp16045
+_ = tmp16047
 
-tmp16046 := MakeNative(func(__e *ControlFlow) {
+tmp16048 := MakeNative(func(__e *ControlFlow) {
 V5297 := __e.Get(1)
 _ = V5297
-tmp16047 := (func() Obj {
+tmp16049 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_5_1address) {
 return PrimVectorGet(V5297, MakeInteger(1))
 }
@@ -12084,18 +12110,18 @@ __typedArg1 := MakeInteger(1)
 return Call(__e, PrimFunc(sym_5_1address), __typedArg0, __typedArg1)
 })()
 
-tmp16048 := Call(__e, PrimFunc(symshen_4app), tmp16047, MakeString(""), symshen_4a)
+tmp16050 := Call(__e, PrimFunc(symshen_4app), tmp16049, MakeString(""), symshen_4a)
 
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcn) {
 __typedS0, __typedOK0 := TypedString(MakeString("&&"))
-__typedS1, __typedOK1 := TypedString(tmp16048)
+__typedS1, __typedOK1 := TypedString(tmp16050)
 if __typedOK0 && __typedOK1 && HasCanonicalPrimitiveBinding(symcn) {
 return TypedMaterializeString((__typedS0 + __typedS1))
 }}
 __typedArg0 := MakeString("&&")
-__typedArg1 := tmp16048
+__typedArg1 := tmp16050
 return Call(__e, PrimFunc(symcn), __typedArg0, __typedArg1)
 })())
 return
@@ -12103,12 +12129,44 @@ return
 
 }, 1)
 
-tmp16049 := Call(__e, ns2_1set, symshen_4print_1freshterm, tmp16046)
+tmp16051 := Call(__e, ns2_1set, symshen_4print_1freshterm, tmp16048)
 
 
-_ = tmp16049
+_ = tmp16051
 
-tmp16050 := MakeNative(func(__e *ControlFlow) {
+tmp16052 := MakeNative(func(__e *ControlFlow) {
+V5318 := __e.Get(1)
+_ = V5318
+V5319 := __e.Get(2)
+_ = V5319
+V5320 := __e.Get(3)
+_ = V5320
+V5321 := __e.Get(4)
+_ = V5321
+V5322 := __e.Get(5)
+_ = V5322
+V5323 := __e.Get(6)
+_ = V5323
+V5324 := __e.Get(7)
+_ = V5324
+tmp16053 := Call(__e, PrimFunc(symshen_4deref), V5318, V5321)
+
+
+tmp16054 := Call(__e, PrimFunc(symshen_4deref), V5319, V5321)
+
+
+__e.TailApply(PrimFunc(symshen_4search_1user_1datatypes_1h), tmp16053, tmp16054, V5320, V5321, V5322, V5323, V5324)
+return
+
+
+}, 7)
+
+tmp16055 := Call(__e, ns2_1set, symshen_4search_1user_1datatypes, tmp16052)
+
+
+_ = tmp16055
+
+tmp16056 := MakeNative(func(__e *ControlFlow) {
 __self := __e.Get(0)
 __self1 := __e.Get(1)
 __self2 := __e.Get(2)
@@ -12118,33 +12176,33 @@ __self5 := __e.Get(5)
 __self6 := __e.Get(6)
 __self7 := __e.Get(7)
 __selftop:
-V5298 := __self1
-_ = V5298
-V5299 := __self2
-_ = V5299
-V5300 := __self3
-_ = V5300
-V5301 := __self4
-_ = V5301
-V5302 := __self5
-_ = V5302
-V5303 := __self6
-_ = V5303
-V5304 := __self7
-_ = V5304
-tmp16067 := Call(__e, PrimFunc(symshen_4unlocked_2), V5302)
+V5325 := __self1
+_ = V5325
+V5326 := __self2
+_ = V5326
+V5327 := __self3
+_ = V5327
+V5328 := __self4
+_ = V5328
+V5329 := __self5
+_ = V5329
+V5330 := __self6
+_ = V5330
+V5331 := __self7
+_ = V5331
+tmp16071 := Call(__e, PrimFunc(symshen_4unlocked_2), V5329)
 
 
-var ifres16051 Obj
+var ifres16057 Obj
 
-if True == tmp16067 {
-tmp16052 := Call(__e, PrimFunc(symshen_4lazyderef), V5300, V5301)
+if True == tmp16071 {
+tmp16058 := Call(__e, PrimFunc(symshen_4lazyderef), V5327, V5328)
 
 
-let__14237 := tmp16052
+let__14237 := tmp16058
 _ = let__14237
 
-tmp16066 := (func() Obj {
+tmp16070 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14237)
 }
@@ -12152,10 +12210,10 @@ __typedArg0 := let__14237
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16053 Obj
+var ifres16059 Obj
 
-if True == tmp16066 {
-tmp16054 := (func() Obj {
+if True == tmp16070 {
+tmp16060 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14237)
 }
@@ -12163,13 +12221,13 @@ __typedArg0 := let__14237
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16055 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16054, V5301)
+tmp16061 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16060, V5328)
 
 
-let__14238 := tmp16055
+let__14238 := tmp16061
 _ = let__14238
 
-tmp16065 := (func() Obj {
+tmp16069 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14238)
 }
@@ -12177,10 +12235,10 @@ __typedArg0 := let__14238
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16056 Obj
+var ifres16062 Obj
 
-if True == tmp16065 {
-tmp16057 := (func() Obj {
+if True == tmp16069 {
+tmp16063 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14238)
 }
@@ -12188,63 +12246,57 @@ __typedArg0 := let__14238
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14239 := tmp16057
+let__14239 := tmp16063
 _ = let__14239
 
-tmp16058 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16064 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16058
+_ = tmp16064
 
-tmp16059 := Call(__e, PrimFunc(symshen_4deref), let__14239, V5301)
-
-
-tmp16060 := Call(__e, PrimFunc(symshen_4deref), V5298, V5301)
+tmp16065 := Call(__e, PrimFunc(symshen_4deref), let__14239, V5328)
 
 
-tmp16061 := Call(__e, tmp16059, tmp16060)
+tmp16066 := Call(__e, tmp16065, V5325)
 
 
-tmp16062 := Call(__e, PrimFunc(symshen_4deref), V5299, V5301)
+tmp16067 := Call(__e, tmp16066, V5326)
 
 
-tmp16063 := Call(__e, tmp16061, tmp16062)
+tmp16068 := Call(__e, PrimFunc(symcall), tmp16067, V5328, V5329, V5330, V5331)
 
 
-tmp16064 := Call(__e, PrimFunc(symcall), tmp16063, V5301, V5302, V5303, V5304)
-
-
-ifres16056 = tmp16064
+ifres16062 = tmp16068
 
 
 } else {
-ifres16056 = False
+ifres16062 = False
 
 
 }
 
-ifres16053 = ifres16056
+ifres16059 = ifres16062
 
 
 } else {
-ifres16053 = False
+ifres16059 = False
 
 
 }
 
-ifres16051 = ifres16053
+ifres16057 = ifres16059
 
 
 } else {
-ifres16051 = False
+ifres16057 = False
 
 
 }
 
-let__14236 := ifres16051
+let__14236 := ifres16057
 _ = let__14236
 
-tmp16076 := (func() Obj {
+tmp16080 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14236, False)
 }
@@ -12253,18 +12305,18 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16076 {
-tmp16074 := Call(__e, PrimFunc(symshen_4unlocked_2), V5302)
+if True == tmp16080 {
+tmp16078 := Call(__e, PrimFunc(symshen_4unlocked_2), V5329)
 
 
-if True == tmp16074 {
-tmp16068 := Call(__e, PrimFunc(symshen_4lazyderef), V5300, V5301)
+if True == tmp16078 {
+tmp16072 := Call(__e, PrimFunc(symshen_4lazyderef), V5327, V5328)
 
 
-let__14240 := tmp16068
+let__14240 := tmp16072
 _ = let__14240
 
-tmp16072 := (func() Obj {
+tmp16076 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14240)
 }
@@ -12272,8 +12324,8 @@ __typedArg0 := let__14240
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp16072 {
-tmp16069 := (func() Obj {
+if True == tmp16076 {
+tmp16073 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14240)
 }
@@ -12281,20 +12333,20 @@ __typedArg0 := let__14240
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14241 := tmp16069
+let__14241 := tmp16073
 _ = let__14241
 
-tmp16070 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16074 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16070
+_ = tmp16074
 
-if PrimFunc(symshen_4search_1user_1datatypes) == __self {
-__self1, __self2, __self3, __self4, __self5, __self6, __self7 = V5298, V5299, let__14241, V5301, V5302, V5303, V5304
+if PrimFunc(symshen_4search_1user_1datatypes_1h) == __self {
+__self1, __self2, __self3, __self4, __self5, __self6, __self7 = V5325, V5326, let__14241, V5328, V5329, V5330, V5331
 __e.Tick()
 goto __selftop
 }
-__e.TailApply(PrimFunc(symshen_4search_1user_1datatypes), V5298, V5299, let__14241, V5301, V5302, V5303, V5304)
+__e.TailApply(PrimFunc(symshen_4search_1user_1datatypes_1h), V5325, V5326, let__14241, V5328, V5329, V5330, V5331)
 return
 
 
@@ -12318,12 +12370,12 @@ return
 
 }, 7)
 
-tmp16077 := Call(__e, ns2_1set, symshen_4search_1user_1datatypes, tmp16050)
+tmp16081 := Call(__e, ns2_1set, symshen_4search_1user_1datatypes_1h, tmp16056)
 
 
-_ = tmp16077
+_ = tmp16081
 
-tmp16078 := MakeNative(func(__e *ControlFlow) {
+tmp16082 := MakeNative(func(__e *ControlFlow) {
 V5311 := __e.Get(1)
 _ = V5311
 V5312 := __e.Get(2)
@@ -12351,19 +12403,19 @@ return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })()
 _ = let__14242
 
-tmp16090 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+tmp16094 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
 
 
-var ifres16080 Obj
+var ifres16084 Obj
 
-if True == tmp16090 {
-tmp16081 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
+if True == tmp16094 {
+tmp16085 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
 
 
-let__14244 := tmp16081
+let__14244 := tmp16085
 _ = let__14244
 
-tmp16089 := (func() Obj {
+tmp16093 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14244, Nil)
 }
@@ -12372,16 +12424,16 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16082 Obj
+var ifres16086 Obj
 
-if True == tmp16089 {
-tmp16083 := Call(__e, PrimFunc(symshen_4lazyderef), V5313, V5314)
+if True == tmp16093 {
+tmp16087 := Call(__e, PrimFunc(symshen_4lazyderef), V5313, V5314)
 
 
-let__14245 := tmp16083
+let__14245 := tmp16087
 _ = let__14245
 
-tmp16088 := (func() Obj {
+tmp16092 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14245, True)
 }
@@ -12390,23 +12442,41 @@ __typedArg1 := True
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16084 Obj
+var ifres16088 Obj
 
-if True == tmp16088 {
-tmp16085 := Call(__e, PrimFunc(symshen_4incinfs))
+if True == tmp16092 {
+tmp16089 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16085
+_ = tmp16089
 
-tmp16086 := MakeNative(func(__e *ControlFlow) {
+tmp16090 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symbind), V5312, Nil, V5314, V5315, let__14242, V5317)
 return
 }, 0)
 
-tmp16087 := Call(__e, PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16086)
+tmp16091 := Call(__e, PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16090)
 
 
-ifres16084 = tmp16087
+ifres16088 = tmp16091
+
+
+} else {
+ifres16088 = False
+
+
+}
+
+ifres16086 = ifres16088
+
+
+} else {
+ifres16086 = False
+
+
+}
+
+ifres16084 = ifres16086
 
 
 } else {
@@ -12415,28 +12485,10 @@ ifres16084 = False
 
 }
 
-ifres16082 = ifres16084
-
-
-} else {
-ifres16082 = False
-
-
-}
-
-ifres16080 = ifres16082
-
-
-} else {
-ifres16080 = False
-
-
-}
-
-let__14243 := ifres16080
+let__14243 := ifres16084
 _ = let__14243
 
-tmp16433 := (func() Obj {
+tmp16437 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14243, False)
 }
@@ -12445,20 +12497,20 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16433 {
-tmp16169 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+if True == tmp16437 {
+tmp16173 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
 
 
-var ifres16091 Obj
+var ifres16095 Obj
 
-if True == tmp16169 {
-tmp16092 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
+if True == tmp16173 {
+tmp16096 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
 
 
-let__14247 := tmp16092
+let__14247 := tmp16096
 _ = let__14247
 
-tmp16168 := (func() Obj {
+tmp16172 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14247)
 }
@@ -12466,10 +12518,10 @@ __typedArg0 := let__14247
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16093 Obj
+var ifres16097 Obj
 
-if True == tmp16168 {
-tmp16094 := (func() Obj {
+if True == tmp16172 {
+tmp16098 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14247)
 }
@@ -12477,13 +12529,13 @@ __typedArg0 := let__14247
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16095 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16094, V5314)
+tmp16099 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16098, V5314)
 
 
-let__14248 := tmp16095
+let__14248 := tmp16099
 _ = let__14248
 
-tmp16167 := (func() Obj {
+tmp16171 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14248)
 }
@@ -12491,10 +12543,10 @@ __typedArg0 := let__14248
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16096 Obj
+var ifres16100 Obj
 
-if True == tmp16167 {
-tmp16097 := (func() Obj {
+if True == tmp16171 {
+tmp16101 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14248)
 }
@@ -12502,13 +12554,13 @@ __typedArg0 := let__14248
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16098 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16097, V5314)
+tmp16102 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16101, V5314)
 
 
-let__14249 := tmp16098
+let__14249 := tmp16102
 _ = let__14249
 
-tmp16166 := (func() Obj {
+tmp16170 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14249)
 }
@@ -12516,10 +12568,10 @@ __typedArg0 := let__14249
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16099 Obj
+var ifres16103 Obj
 
-if True == tmp16166 {
-tmp16100 := (func() Obj {
+if True == tmp16170 {
+tmp16104 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14249)
 }
@@ -12527,13 +12579,13 @@ __typedArg0 := let__14249
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16101 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16100, V5314)
+tmp16105 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16104, V5314)
 
 
-let__14250 := tmp16101
+let__14250 := tmp16105
 _ = let__14250
 
-tmp16165 := (func() Obj {
+tmp16169 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14250, symcons)
 }
@@ -12542,10 +12594,10 @@ __typedArg1 := symcons
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16102 Obj
+var ifres16106 Obj
 
-if True == tmp16165 {
-tmp16103 := (func() Obj {
+if True == tmp16169 {
+tmp16107 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14249)
 }
@@ -12553,13 +12605,13 @@ __typedArg0 := let__14249
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16104 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16103, V5314)
+tmp16108 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16107, V5314)
 
 
-let__14251 := tmp16104
+let__14251 := tmp16108
 _ = let__14251
 
-tmp16164 := (func() Obj {
+tmp16168 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14251)
 }
@@ -12567,10 +12619,10 @@ __typedArg0 := let__14251
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16105 Obj
+var ifres16109 Obj
 
-if True == tmp16164 {
-tmp16106 := (func() Obj {
+if True == tmp16168 {
+tmp16110 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14251)
 }
@@ -12578,10 +12630,10 @@ __typedArg0 := let__14251
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14252 := tmp16106
+let__14252 := tmp16110
 _ = let__14252
 
-tmp16107 := (func() Obj {
+tmp16111 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14251)
 }
@@ -12589,13 +12641,13 @@ __typedArg0 := let__14251
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16108 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16107, V5314)
+tmp16112 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16111, V5314)
 
 
-let__14253 := tmp16108
+let__14253 := tmp16112
 _ = let__14253
 
-tmp16163 := (func() Obj {
+tmp16167 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14253)
 }
@@ -12603,10 +12655,10 @@ __typedArg0 := let__14253
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16109 Obj
+var ifres16113 Obj
 
-if True == tmp16163 {
-tmp16110 := (func() Obj {
+if True == tmp16167 {
+tmp16114 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14253)
 }
@@ -12614,10 +12666,10 @@ __typedArg0 := let__14253
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14254 := tmp16110
+let__14254 := tmp16114
 _ = let__14254
 
-tmp16111 := (func() Obj {
+tmp16115 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14253)
 }
@@ -12625,13 +12677,13 @@ __typedArg0 := let__14253
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16112 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16111, V5314)
+tmp16116 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16115, V5314)
 
 
-let__14255 := tmp16112
+let__14255 := tmp16116
 _ = let__14255
 
-tmp16162 := (func() Obj {
+tmp16166 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14255, Nil)
 }
@@ -12640,10 +12692,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16113 Obj
+var ifres16117 Obj
 
-if True == tmp16162 {
-tmp16114 := (func() Obj {
+if True == tmp16166 {
+tmp16118 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14248)
 }
@@ -12651,13 +12703,13 @@ __typedArg0 := let__14248
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16115 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16114, V5314)
+tmp16119 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16118, V5314)
 
 
-let__14256 := tmp16115
+let__14256 := tmp16119
 _ = let__14256
 
-tmp16161 := (func() Obj {
+tmp16165 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14256)
 }
@@ -12665,10 +12717,10 @@ __typedArg0 := let__14256
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16116 Obj
+var ifres16120 Obj
 
-if True == tmp16161 {
-tmp16117 := (func() Obj {
+if True == tmp16165 {
+tmp16121 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14256)
 }
@@ -12676,10 +12728,10 @@ __typedArg0 := let__14256
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14257 := tmp16117
+let__14257 := tmp16121
 _ = let__14257
 
-tmp16118 := (func() Obj {
+tmp16122 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14256)
 }
@@ -12687,13 +12739,13 @@ __typedArg0 := let__14256
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16119 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16118, V5314)
+tmp16123 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16122, V5314)
 
 
-let__14258 := tmp16119
+let__14258 := tmp16123
 _ = let__14258
 
-tmp16160 := (func() Obj {
+tmp16164 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14258)
 }
@@ -12701,10 +12753,10 @@ __typedArg0 := let__14258
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16120 Obj
+var ifres16124 Obj
 
-if True == tmp16160 {
-tmp16121 := (func() Obj {
+if True == tmp16164 {
+tmp16125 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14258)
 }
@@ -12712,13 +12764,13 @@ __typedArg0 := let__14258
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16122 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16121, V5314)
+tmp16126 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16125, V5314)
 
 
-let__14259 := tmp16122
+let__14259 := tmp16126
 _ = let__14259
 
-tmp16159 := (func() Obj {
+tmp16163 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14259)
 }
@@ -12726,10 +12778,10 @@ __typedArg0 := let__14259
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16123 Obj
+var ifres16127 Obj
 
-if True == tmp16159 {
-tmp16124 := (func() Obj {
+if True == tmp16163 {
+tmp16128 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14259)
 }
@@ -12737,13 +12789,13 @@ __typedArg0 := let__14259
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16125 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16124, V5314)
+tmp16129 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16128, V5314)
 
 
-let__14260 := tmp16125
+let__14260 := tmp16129
 _ = let__14260
 
-tmp16158 := (func() Obj {
+tmp16162 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14260, symlist)
 }
@@ -12752,10 +12804,10 @@ __typedArg1 := symlist
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16126 Obj
+var ifres16130 Obj
 
-if True == tmp16158 {
-tmp16127 := (func() Obj {
+if True == tmp16162 {
+tmp16131 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14259)
 }
@@ -12763,13 +12815,13 @@ __typedArg0 := let__14259
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16128 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16127, V5314)
+tmp16132 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16131, V5314)
 
 
-let__14261 := tmp16128
+let__14261 := tmp16132
 _ = let__14261
 
-tmp16157 := (func() Obj {
+tmp16161 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14261)
 }
@@ -12777,10 +12829,10 @@ __typedArg0 := let__14261
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16129 Obj
+var ifres16133 Obj
 
-if True == tmp16157 {
-tmp16130 := (func() Obj {
+if True == tmp16161 {
+tmp16134 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14261)
 }
@@ -12788,10 +12840,10 @@ __typedArg0 := let__14261
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14262 := tmp16130
+let__14262 := tmp16134
 _ = let__14262
 
-tmp16131 := (func() Obj {
+tmp16135 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14261)
 }
@@ -12799,13 +12851,13 @@ __typedArg0 := let__14261
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16132 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16131, V5314)
+tmp16136 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16135, V5314)
 
 
-let__14263 := tmp16132
+let__14263 := tmp16136
 _ = let__14263
 
-tmp16156 := (func() Obj {
+tmp16160 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14263, Nil)
 }
@@ -12814,10 +12866,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16133 Obj
+var ifres16137 Obj
 
-if True == tmp16156 {
-tmp16134 := (func() Obj {
+if True == tmp16160 {
+tmp16138 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14258)
 }
@@ -12825,13 +12877,13 @@ __typedArg0 := let__14258
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16135 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16134, V5314)
+tmp16139 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16138, V5314)
 
 
-let__14264 := tmp16135
+let__14264 := tmp16139
 _ = let__14264
 
-tmp16155 := (func() Obj {
+tmp16159 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14264, Nil)
 }
@@ -12840,10 +12892,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16136 Obj
+var ifres16140 Obj
 
-if True == tmp16155 {
-tmp16137 := (func() Obj {
+if True == tmp16159 {
+tmp16141 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14247)
 }
@@ -12851,18 +12903,18 @@ __typedArg0 := let__14247
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14265 := tmp16137
+let__14265 := tmp16141
 _ = let__14265
 
-tmp16138 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16142 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16138
+_ = tmp16142
 
-tmp16139 := Call(__e, PrimFunc(symshen_4deref), let__14257, V5314)
+tmp16143 := Call(__e, PrimFunc(symshen_4deref), let__14257, V5314)
 
 
-tmp16140 := (func() Obj {
+tmp16144 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -12870,132 +12922,141 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp16141 := (func() Obj {
+tmp16145 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp16139, tmp16140)
+return PrimEqual(tmp16143, tmp16144)
 }
-__typedArg0 := tmp16139
-__typedArg1 := tmp16140
+__typedArg0 := tmp16143
+__typedArg1 := tmp16144
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp16142 := MakeNative(func(__e *ControlFlow) {
-tmp16143 := MakeNative(func(__e *ControlFlow) {
-tmp16144 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14262, Nil)
-}
-__typedArg0 := let__14262
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16145 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14257, tmp16144)
-}
-__typedArg0 := let__14257
-__typedArg1 := tmp16144
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16146 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14252, tmp16145)
-}
-__typedArg0 := let__14252
-__typedArg1 := tmp16145
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16147 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14262, Nil)
-}
-__typedArg0 := let__14262
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
+tmp16146 := MakeNative(func(__e *ControlFlow) {
+tmp16147 := MakeNative(func(__e *ControlFlow) {
 tmp16148 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symlist, tmp16147)
+return PrimCons(let__14262, Nil)
 }
-__typedArg0 := symlist
-__typedArg1 := tmp16147
+__typedArg0 := let__14262
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16149 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16148, Nil)
+return PrimCons(let__14257, tmp16148)
 }
-__typedArg0 := tmp16148
-__typedArg1 := Nil
+__typedArg0 := let__14257
+__typedArg1 := tmp16148
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16150 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14257, tmp16149)
+return PrimCons(let__14252, tmp16149)
 }
-__typedArg0 := let__14257
+__typedArg0 := let__14252
 __typedArg1 := tmp16149
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16151 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14254, tmp16150)
+return PrimCons(let__14262, Nil)
 }
-__typedArg0 := let__14254
-__typedArg1 := tmp16150
+__typedArg0 := let__14262
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16152 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16151, let__14265)
+return PrimCons(symlist, tmp16151)
 }
-__typedArg0 := tmp16151
-__typedArg1 := let__14265
+__typedArg0 := symlist
+__typedArg1 := tmp16151
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16153 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16146, tmp16152)
+return PrimCons(tmp16152, Nil)
 }
-__typedArg0 := tmp16146
-__typedArg1 := tmp16152
+__typedArg0 := tmp16152
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16153, V5312, True, V5314, V5315, let__14242, V5317)
+tmp16154 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(let__14257, tmp16153)
+}
+__typedArg0 := let__14257
+__typedArg1 := tmp16153
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16155 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(let__14254, tmp16154)
+}
+__typedArg0 := let__14254
+__typedArg1 := tmp16154
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16156 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16155, let__14265)
+}
+__typedArg0 := tmp16155
+__typedArg1 := let__14265
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16157 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16150, tmp16156)
+}
+__typedArg0 := tmp16150
+__typedArg1 := tmp16156
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16157, V5312, True, V5314, V5315, let__14242, V5317)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16143)
+__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16147)
 return
 
 
 }, 0)
 
-tmp16154 := Call(__e, PrimFunc(symwhen), tmp16141, V5314, V5315, let__14242, tmp16142)
+tmp16158 := Call(__e, PrimFunc(symwhen), tmp16145, V5314, V5315, let__14242, tmp16146)
 
 
-ifres16136 = tmp16154
+ifres16140 = tmp16158
 
 
 } else {
-ifres16136 = False
+ifres16140 = False
 
 
 }
 
-ifres16133 = ifres16136
+ifres16137 = ifres16140
+
+
+} else {
+ifres16137 = False
+
+
+}
+
+ifres16133 = ifres16137
 
 
 } else {
@@ -13004,34 +13065,34 @@ ifres16133 = False
 
 }
 
-ifres16129 = ifres16133
+ifres16130 = ifres16133
 
 
 } else {
-ifres16129 = False
+ifres16130 = False
 
 
 }
 
-ifres16126 = ifres16129
+ifres16127 = ifres16130
 
 
 } else {
-ifres16126 = False
+ifres16127 = False
 
 
 }
 
-ifres16123 = ifres16126
+ifres16124 = ifres16127
 
 
 } else {
-ifres16123 = False
+ifres16124 = False
 
 
 }
 
-ifres16120 = ifres16123
+ifres16120 = ifres16124
 
 
 } else {
@@ -13040,16 +13101,16 @@ ifres16120 = False
 
 }
 
-ifres16116 = ifres16120
+ifres16117 = ifres16120
 
 
 } else {
-ifres16116 = False
+ifres16117 = False
 
 
 }
 
-ifres16113 = ifres16116
+ifres16113 = ifres16117
 
 
 } else {
@@ -13067,64 +13128,55 @@ ifres16109 = False
 
 }
 
-ifres16105 = ifres16109
+ifres16106 = ifres16109
 
 
 } else {
-ifres16105 = False
+ifres16106 = False
 
 
 }
 
-ifres16102 = ifres16105
+ifres16103 = ifres16106
 
 
 } else {
-ifres16102 = False
+ifres16103 = False
 
 
 }
 
-ifres16099 = ifres16102
+ifres16100 = ifres16103
 
 
 } else {
-ifres16099 = False
+ifres16100 = False
 
 
 }
 
-ifres16096 = ifres16099
+ifres16097 = ifres16100
 
 
 } else {
-ifres16096 = False
+ifres16097 = False
 
 
 }
 
-ifres16093 = ifres16096
+ifres16095 = ifres16097
 
 
 } else {
-ifres16093 = False
+ifres16095 = False
 
 
 }
 
-ifres16091 = ifres16093
-
-
-} else {
-ifres16091 = False
-
-
-}
-
-let__14246 := ifres16091
+let__14246 := ifres16095
 _ = let__14246
 
-tmp16431 := (func() Obj {
+tmp16435 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14246, False)
 }
@@ -13133,20 +13185,20 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16431 {
-tmp16251 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+if True == tmp16435 {
+tmp16255 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
 
 
-var ifres16170 Obj
+var ifres16174 Obj
 
-if True == tmp16251 {
-tmp16171 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
+if True == tmp16255 {
+tmp16175 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
 
 
-let__14267 := tmp16171
+let__14267 := tmp16175
 _ = let__14267
 
-tmp16250 := (func() Obj {
+tmp16254 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14267)
 }
@@ -13154,10 +13206,10 @@ __typedArg0 := let__14267
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16172 Obj
+var ifres16176 Obj
 
-if True == tmp16250 {
-tmp16173 := (func() Obj {
+if True == tmp16254 {
+tmp16177 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14267)
 }
@@ -13165,13 +13217,13 @@ __typedArg0 := let__14267
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16174 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16173, V5314)
+tmp16178 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16177, V5314)
 
 
-let__14268 := tmp16174
+let__14268 := tmp16178
 _ = let__14268
 
-tmp16249 := (func() Obj {
+tmp16253 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14268)
 }
@@ -13179,10 +13231,10 @@ __typedArg0 := let__14268
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16175 Obj
+var ifres16179 Obj
 
-if True == tmp16249 {
-tmp16176 := (func() Obj {
+if True == tmp16253 {
+tmp16180 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14268)
 }
@@ -13190,13 +13242,13 @@ __typedArg0 := let__14268
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16177 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16176, V5314)
+tmp16181 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16180, V5314)
 
 
-let__14269 := tmp16177
+let__14269 := tmp16181
 _ = let__14269
 
-tmp16248 := (func() Obj {
+tmp16252 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14269)
 }
@@ -13204,10 +13256,10 @@ __typedArg0 := let__14269
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16178 Obj
+var ifres16182 Obj
 
-if True == tmp16248 {
-tmp16179 := (func() Obj {
+if True == tmp16252 {
+tmp16183 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14269)
 }
@@ -13215,13 +13267,13 @@ __typedArg0 := let__14269
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16180 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16179, V5314)
+tmp16184 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16183, V5314)
 
 
-let__14270 := tmp16180
+let__14270 := tmp16184
 _ = let__14270
 
-tmp16247 := (func() Obj {
+tmp16251 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14270, sym_8p)
 }
@@ -13230,10 +13282,10 @@ __typedArg1 := sym_8p
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16181 Obj
+var ifres16185 Obj
 
-if True == tmp16247 {
-tmp16182 := (func() Obj {
+if True == tmp16251 {
+tmp16186 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14269)
 }
@@ -13241,13 +13293,13 @@ __typedArg0 := let__14269
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16183 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16182, V5314)
+tmp16187 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16186, V5314)
 
 
-let__14271 := tmp16183
+let__14271 := tmp16187
 _ = let__14271
 
-tmp16246 := (func() Obj {
+tmp16250 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14271)
 }
@@ -13255,10 +13307,10 @@ __typedArg0 := let__14271
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16184 Obj
+var ifres16188 Obj
 
-if True == tmp16246 {
-tmp16185 := (func() Obj {
+if True == tmp16250 {
+tmp16189 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14271)
 }
@@ -13266,10 +13318,10 @@ __typedArg0 := let__14271
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14272 := tmp16185
+let__14272 := tmp16189
 _ = let__14272
 
-tmp16186 := (func() Obj {
+tmp16190 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14271)
 }
@@ -13277,13 +13329,13 @@ __typedArg0 := let__14271
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16187 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16186, V5314)
+tmp16191 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16190, V5314)
 
 
-let__14273 := tmp16187
+let__14273 := tmp16191
 _ = let__14273
 
-tmp16245 := (func() Obj {
+tmp16249 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14273)
 }
@@ -13291,10 +13343,10 @@ __typedArg0 := let__14273
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16188 Obj
+var ifres16192 Obj
 
-if True == tmp16245 {
-tmp16189 := (func() Obj {
+if True == tmp16249 {
+tmp16193 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14273)
 }
@@ -13302,10 +13354,10 @@ __typedArg0 := let__14273
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14274 := tmp16189
+let__14274 := tmp16193
 _ = let__14274
 
-tmp16190 := (func() Obj {
+tmp16194 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14273)
 }
@@ -13313,13 +13365,13 @@ __typedArg0 := let__14273
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16191 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16190, V5314)
+tmp16195 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16194, V5314)
 
 
-let__14275 := tmp16191
+let__14275 := tmp16195
 _ = let__14275
 
-tmp16244 := (func() Obj {
+tmp16248 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14275, Nil)
 }
@@ -13328,10 +13380,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16192 Obj
+var ifres16196 Obj
 
-if True == tmp16244 {
-tmp16193 := (func() Obj {
+if True == tmp16248 {
+tmp16197 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14268)
 }
@@ -13339,13 +13391,13 @@ __typedArg0 := let__14268
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16194 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16193, V5314)
+tmp16198 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16197, V5314)
 
 
-let__14276 := tmp16194
+let__14276 := tmp16198
 _ = let__14276
 
-tmp16243 := (func() Obj {
+tmp16247 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14276)
 }
@@ -13353,10 +13405,10 @@ __typedArg0 := let__14276
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16195 Obj
+var ifres16199 Obj
 
-if True == tmp16243 {
-tmp16196 := (func() Obj {
+if True == tmp16247 {
+tmp16200 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14276)
 }
@@ -13364,10 +13416,10 @@ __typedArg0 := let__14276
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14277 := tmp16196
+let__14277 := tmp16200
 _ = let__14277
 
-tmp16197 := (func() Obj {
+tmp16201 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14276)
 }
@@ -13375,13 +13427,13 @@ __typedArg0 := let__14276
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16198 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16197, V5314)
+tmp16202 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16201, V5314)
 
 
-let__14278 := tmp16198
+let__14278 := tmp16202
 _ = let__14278
 
-tmp16242 := (func() Obj {
+tmp16246 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14278)
 }
@@ -13389,10 +13441,10 @@ __typedArg0 := let__14278
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16199 Obj
+var ifres16203 Obj
 
-if True == tmp16242 {
-tmp16200 := (func() Obj {
+if True == tmp16246 {
+tmp16204 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14278)
 }
@@ -13400,13 +13452,13 @@ __typedArg0 := let__14278
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16201 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16200, V5314)
+tmp16205 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16204, V5314)
 
 
-let__14279 := tmp16201
+let__14279 := tmp16205
 _ = let__14279
 
-tmp16241 := (func() Obj {
+tmp16245 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14279)
 }
@@ -13414,10 +13466,10 @@ __typedArg0 := let__14279
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16202 Obj
+var ifres16206 Obj
 
-if True == tmp16241 {
-tmp16203 := (func() Obj {
+if True == tmp16245 {
+tmp16207 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14279)
 }
@@ -13425,10 +13477,10 @@ __typedArg0 := let__14279
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14280 := tmp16203
+let__14280 := tmp16207
 _ = let__14280
 
-tmp16204 := (func() Obj {
+tmp16208 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14279)
 }
@@ -13436,13 +13488,13 @@ __typedArg0 := let__14279
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16205 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16204, V5314)
+tmp16209 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16208, V5314)
 
 
-let__14281 := tmp16205
+let__14281 := tmp16209
 _ = let__14281
 
-tmp16240 := (func() Obj {
+tmp16244 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14281)
 }
@@ -13450,10 +13502,10 @@ __typedArg0 := let__14281
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16206 Obj
+var ifres16210 Obj
 
-if True == tmp16240 {
-tmp16207 := (func() Obj {
+if True == tmp16244 {
+tmp16211 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14281)
 }
@@ -13461,13 +13513,13 @@ __typedArg0 := let__14281
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16208 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16207, V5314)
+tmp16212 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16211, V5314)
 
 
-let__14282 := tmp16208
+let__14282 := tmp16212
 _ = let__14282
 
-tmp16239 := (func() Obj {
+tmp16243 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14282, sym_d)
 }
@@ -13476,10 +13528,10 @@ __typedArg1 := sym_d
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16209 Obj
+var ifres16213 Obj
 
-if True == tmp16239 {
-tmp16210 := (func() Obj {
+if True == tmp16243 {
+tmp16214 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14281)
 }
@@ -13487,13 +13539,13 @@ __typedArg0 := let__14281
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16211 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16210, V5314)
+tmp16215 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16214, V5314)
 
 
-let__14283 := tmp16211
+let__14283 := tmp16215
 _ = let__14283
 
-tmp16238 := (func() Obj {
+tmp16242 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14283)
 }
@@ -13501,10 +13553,10 @@ __typedArg0 := let__14283
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16212 Obj
+var ifres16216 Obj
 
-if True == tmp16238 {
-tmp16213 := (func() Obj {
+if True == tmp16242 {
+tmp16217 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14283)
 }
@@ -13512,10 +13564,10 @@ __typedArg0 := let__14283
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14284 := tmp16213
+let__14284 := tmp16217
 _ = let__14284
 
-tmp16214 := (func() Obj {
+tmp16218 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14283)
 }
@@ -13523,13 +13575,13 @@ __typedArg0 := let__14283
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16215 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16214, V5314)
+tmp16219 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16218, V5314)
 
 
-let__14285 := tmp16215
+let__14285 := tmp16219
 _ = let__14285
 
-tmp16237 := (func() Obj {
+tmp16241 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14285, Nil)
 }
@@ -13538,10 +13590,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16216 Obj
+var ifres16220 Obj
 
-if True == tmp16237 {
-tmp16217 := (func() Obj {
+if True == tmp16241 {
+tmp16221 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14278)
 }
@@ -13549,13 +13601,13 @@ __typedArg0 := let__14278
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16218 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16217, V5314)
+tmp16222 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16221, V5314)
 
 
-let__14286 := tmp16218
+let__14286 := tmp16222
 _ = let__14286
 
-tmp16236 := (func() Obj {
+tmp16240 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14286, Nil)
 }
@@ -13564,10 +13616,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16219 Obj
+var ifres16223 Obj
 
-if True == tmp16236 {
-tmp16220 := (func() Obj {
+if True == tmp16240 {
+tmp16224 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14267)
 }
@@ -13575,18 +13627,18 @@ __typedArg0 := let__14267
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14287 := tmp16220
+let__14287 := tmp16224
 _ = let__14287
 
-tmp16221 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16225 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16221
+_ = tmp16225
 
-tmp16222 := Call(__e, PrimFunc(symshen_4deref), let__14277, V5314)
+tmp16226 := Call(__e, PrimFunc(symshen_4deref), let__14277, V5314)
 
 
-tmp16223 := (func() Obj {
+tmp16227 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -13594,18 +13646,18 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp16224 := (func() Obj {
+tmp16228 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp16222, tmp16223)
+return PrimEqual(tmp16226, tmp16227)
 }
-__typedArg0 := tmp16222
-__typedArg1 := tmp16223
+__typedArg0 := tmp16226
+__typedArg1 := tmp16227
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp16225 := MakeNative(func(__e *ControlFlow) {
-tmp16226 := MakeNative(func(__e *ControlFlow) {
-tmp16227 := (func() Obj {
+tmp16229 := MakeNative(func(__e *ControlFlow) {
+tmp16230 := MakeNative(func(__e *ControlFlow) {
+tmp16231 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14280, Nil)
 }
@@ -13614,25 +13666,25 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16228 := (func() Obj {
+tmp16232 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14277, tmp16227)
+return PrimCons(let__14277, tmp16231)
 }
 __typedArg0 := let__14277
-__typedArg1 := tmp16227
+__typedArg1 := tmp16231
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16229 := (func() Obj {
+tmp16233 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14272, tmp16228)
+return PrimCons(let__14272, tmp16232)
 }
 __typedArg0 := let__14272
-__typedArg1 := tmp16228
+__typedArg1 := tmp16232
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16230 := (func() Obj {
+tmp16234 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14284, Nil)
 }
@@ -13641,67 +13693,76 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16231 := (func() Obj {
+tmp16235 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14277, tmp16230)
+return PrimCons(let__14277, tmp16234)
 }
 __typedArg0 := let__14277
-__typedArg1 := tmp16230
+__typedArg1 := tmp16234
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16232 := (func() Obj {
+tmp16236 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14274, tmp16231)
+return PrimCons(let__14274, tmp16235)
 }
 __typedArg0 := let__14274
-__typedArg1 := tmp16231
+__typedArg1 := tmp16235
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16233 := (func() Obj {
+tmp16237 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16232, let__14287)
+return PrimCons(tmp16236, let__14287)
 }
-__typedArg0 := tmp16232
+__typedArg0 := tmp16236
 __typedArg1 := let__14287
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16234 := (func() Obj {
+tmp16238 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16229, tmp16233)
+return PrimCons(tmp16233, tmp16237)
 }
-__typedArg0 := tmp16229
-__typedArg1 := tmp16233
+__typedArg0 := tmp16233
+__typedArg1 := tmp16237
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16234, V5312, True, V5314, V5315, let__14242, V5317)
+__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16238, V5312, True, V5314, V5315, let__14242, V5317)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16226)
+__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16230)
 return
 
 
 }, 0)
 
-tmp16235 := Call(__e, PrimFunc(symwhen), tmp16224, V5314, V5315, let__14242, tmp16225)
+tmp16239 := Call(__e, PrimFunc(symwhen), tmp16228, V5314, V5315, let__14242, tmp16229)
 
 
-ifres16219 = tmp16235
+ifres16223 = tmp16239
 
 
 } else {
-ifres16219 = False
+ifres16223 = False
 
 
 }
 
-ifres16216 = ifres16219
+ifres16220 = ifres16223
+
+
+} else {
+ifres16220 = False
+
+
+}
+
+ifres16216 = ifres16220
 
 
 } else {
@@ -13710,25 +13771,25 @@ ifres16216 = False
 
 }
 
-ifres16212 = ifres16216
+ifres16213 = ifres16216
 
 
 } else {
-ifres16212 = False
+ifres16213 = False
 
 
 }
 
-ifres16209 = ifres16212
+ifres16210 = ifres16213
 
 
 } else {
-ifres16209 = False
+ifres16210 = False
 
 
 }
 
-ifres16206 = ifres16209
+ifres16206 = ifres16210
 
 
 } else {
@@ -13737,16 +13798,16 @@ ifres16206 = False
 
 }
 
-ifres16202 = ifres16206
+ifres16203 = ifres16206
 
 
 } else {
-ifres16202 = False
+ifres16203 = False
 
 
 }
 
-ifres16199 = ifres16202
+ifres16199 = ifres16203
 
 
 } else {
@@ -13755,16 +13816,16 @@ ifres16199 = False
 
 }
 
-ifres16195 = ifres16199
+ifres16196 = ifres16199
 
 
 } else {
-ifres16195 = False
+ifres16196 = False
 
 
 }
 
-ifres16192 = ifres16195
+ifres16192 = ifres16196
 
 
 } else {
@@ -13782,64 +13843,55 @@ ifres16188 = False
 
 }
 
-ifres16184 = ifres16188
+ifres16185 = ifres16188
 
 
 } else {
-ifres16184 = False
+ifres16185 = False
 
 
 }
 
-ifres16181 = ifres16184
+ifres16182 = ifres16185
 
 
 } else {
-ifres16181 = False
+ifres16182 = False
 
 
 }
 
-ifres16178 = ifres16181
+ifres16179 = ifres16182
 
 
 } else {
-ifres16178 = False
+ifres16179 = False
 
 
 }
 
-ifres16175 = ifres16178
+ifres16176 = ifres16179
 
 
 } else {
-ifres16175 = False
+ifres16176 = False
 
 
 }
 
-ifres16172 = ifres16175
+ifres16174 = ifres16176
 
 
 } else {
-ifres16172 = False
+ifres16174 = False
 
 
 }
 
-ifres16170 = ifres16172
-
-
-} else {
-ifres16170 = False
-
-
-}
-
-let__14266 := ifres16170
+let__14266 := ifres16174
 _ = let__14266
 
-tmp16429 := (func() Obj {
+tmp16433 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14266, False)
 }
@@ -13848,20 +13900,20 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16429 {
-tmp16315 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+if True == tmp16433 {
+tmp16319 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
 
 
-var ifres16252 Obj
+var ifres16256 Obj
 
-if True == tmp16315 {
-tmp16253 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
+if True == tmp16319 {
+tmp16257 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
 
 
-let__14289 := tmp16253
+let__14289 := tmp16257
 _ = let__14289
 
-tmp16314 := (func() Obj {
+tmp16318 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14289)
 }
@@ -13869,10 +13921,10 @@ __typedArg0 := let__14289
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16254 Obj
+var ifres16258 Obj
 
-if True == tmp16314 {
-tmp16255 := (func() Obj {
+if True == tmp16318 {
+tmp16259 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14289)
 }
@@ -13880,13 +13932,13 @@ __typedArg0 := let__14289
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16256 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16255, V5314)
+tmp16260 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16259, V5314)
 
 
-let__14290 := tmp16256
+let__14290 := tmp16260
 _ = let__14290
 
-tmp16313 := (func() Obj {
+tmp16317 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14290)
 }
@@ -13894,10 +13946,10 @@ __typedArg0 := let__14290
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16257 Obj
+var ifres16261 Obj
 
-if True == tmp16313 {
-tmp16258 := (func() Obj {
+if True == tmp16317 {
+tmp16262 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14290)
 }
@@ -13905,13 +13957,13 @@ __typedArg0 := let__14290
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16259 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16258, V5314)
+tmp16263 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16262, V5314)
 
 
-let__14291 := tmp16259
+let__14291 := tmp16263
 _ = let__14291
 
-tmp16312 := (func() Obj {
+tmp16316 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14291)
 }
@@ -13919,10 +13971,10 @@ __typedArg0 := let__14291
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16260 Obj
+var ifres16264 Obj
 
-if True == tmp16312 {
-tmp16261 := (func() Obj {
+if True == tmp16316 {
+tmp16265 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14291)
 }
@@ -13930,13 +13982,13 @@ __typedArg0 := let__14291
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16262 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16261, V5314)
+tmp16266 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16265, V5314)
 
 
-let__14292 := tmp16262
+let__14292 := tmp16266
 _ = let__14292
 
-tmp16311 := (func() Obj {
+tmp16315 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14292, sym_8s)
 }
@@ -13945,10 +13997,10 @@ __typedArg1 := sym_8s
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16263 Obj
+var ifres16267 Obj
 
-if True == tmp16311 {
-tmp16264 := (func() Obj {
+if True == tmp16315 {
+tmp16268 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14291)
 }
@@ -13956,13 +14008,13 @@ __typedArg0 := let__14291
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16265 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16264, V5314)
+tmp16269 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16268, V5314)
 
 
-let__14293 := tmp16265
+let__14293 := tmp16269
 _ = let__14293
 
-tmp16310 := (func() Obj {
+tmp16314 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14293)
 }
@@ -13970,10 +14022,10 @@ __typedArg0 := let__14293
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16266 Obj
+var ifres16270 Obj
 
-if True == tmp16310 {
-tmp16267 := (func() Obj {
+if True == tmp16314 {
+tmp16271 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14293)
 }
@@ -13981,10 +14033,10 @@ __typedArg0 := let__14293
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14294 := tmp16267
+let__14294 := tmp16271
 _ = let__14294
 
-tmp16268 := (func() Obj {
+tmp16272 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14293)
 }
@@ -13992,13 +14044,13 @@ __typedArg0 := let__14293
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16269 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16268, V5314)
+tmp16273 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16272, V5314)
 
 
-let__14295 := tmp16269
+let__14295 := tmp16273
 _ = let__14295
 
-tmp16309 := (func() Obj {
+tmp16313 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14295)
 }
@@ -14006,10 +14058,10 @@ __typedArg0 := let__14295
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16270 Obj
+var ifres16274 Obj
 
-if True == tmp16309 {
-tmp16271 := (func() Obj {
+if True == tmp16313 {
+tmp16275 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14295)
 }
@@ -14017,10 +14069,10 @@ __typedArg0 := let__14295
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14296 := tmp16271
+let__14296 := tmp16275
 _ = let__14296
 
-tmp16272 := (func() Obj {
+tmp16276 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14295)
 }
@@ -14028,13 +14080,13 @@ __typedArg0 := let__14295
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16273 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16272, V5314)
+tmp16277 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16276, V5314)
 
 
-let__14297 := tmp16273
+let__14297 := tmp16277
 _ = let__14297
 
-tmp16308 := (func() Obj {
+tmp16312 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14297, Nil)
 }
@@ -14043,10 +14095,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16274 Obj
+var ifres16278 Obj
 
-if True == tmp16308 {
-tmp16275 := (func() Obj {
+if True == tmp16312 {
+tmp16279 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14290)
 }
@@ -14054,13 +14106,13 @@ __typedArg0 := let__14290
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16276 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16275, V5314)
+tmp16280 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16279, V5314)
 
 
-let__14298 := tmp16276
+let__14298 := tmp16280
 _ = let__14298
 
-tmp16307 := (func() Obj {
+tmp16311 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14298)
 }
@@ -14068,10 +14120,10 @@ __typedArg0 := let__14298
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16277 Obj
+var ifres16281 Obj
 
-if True == tmp16307 {
-tmp16278 := (func() Obj {
+if True == tmp16311 {
+tmp16282 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14298)
 }
@@ -14079,10 +14131,10 @@ __typedArg0 := let__14298
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14299 := tmp16278
+let__14299 := tmp16282
 _ = let__14299
 
-tmp16279 := (func() Obj {
+tmp16283 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14298)
 }
@@ -14090,13 +14142,13 @@ __typedArg0 := let__14298
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16280 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16279, V5314)
+tmp16284 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16283, V5314)
 
 
-let__14300 := tmp16280
+let__14300 := tmp16284
 _ = let__14300
 
-tmp16306 := (func() Obj {
+tmp16310 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14300)
 }
@@ -14104,10 +14156,10 @@ __typedArg0 := let__14300
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16281 Obj
+var ifres16285 Obj
 
-if True == tmp16306 {
-tmp16282 := (func() Obj {
+if True == tmp16310 {
+tmp16286 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14300)
 }
@@ -14115,13 +14167,13 @@ __typedArg0 := let__14300
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16283 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16282, V5314)
+tmp16287 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16286, V5314)
 
 
-let__14301 := tmp16283
+let__14301 := tmp16287
 _ = let__14301
 
-tmp16305 := (func() Obj {
+tmp16309 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14301, symstring)
 }
@@ -14130,10 +14182,10 @@ __typedArg1 := symstring
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16284 Obj
+var ifres16288 Obj
 
-if True == tmp16305 {
-tmp16285 := (func() Obj {
+if True == tmp16309 {
+tmp16289 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14300)
 }
@@ -14141,13 +14193,13 @@ __typedArg0 := let__14300
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16286 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16285, V5314)
+tmp16290 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16289, V5314)
 
 
-let__14302 := tmp16286
+let__14302 := tmp16290
 _ = let__14302
 
-tmp16304 := (func() Obj {
+tmp16308 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14302, Nil)
 }
@@ -14156,10 +14208,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16287 Obj
+var ifres16291 Obj
 
-if True == tmp16304 {
-tmp16288 := (func() Obj {
+if True == tmp16308 {
+tmp16292 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14289)
 }
@@ -14167,18 +14219,18 @@ __typedArg0 := let__14289
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14303 := tmp16288
+let__14303 := tmp16292
 _ = let__14303
 
-tmp16289 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16293 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16289
+_ = tmp16293
 
-tmp16290 := Call(__e, PrimFunc(symshen_4deref), let__14299, V5314)
+tmp16294 := Call(__e, PrimFunc(symshen_4deref), let__14299, V5314)
 
 
-tmp16291 := (func() Obj {
+tmp16295 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -14186,123 +14238,132 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp16292 := (func() Obj {
+tmp16296 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp16290, tmp16291)
+return PrimEqual(tmp16294, tmp16295)
 }
-__typedArg0 := tmp16290
-__typedArg1 := tmp16291
+__typedArg0 := tmp16294
+__typedArg1 := tmp16295
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp16293 := MakeNative(func(__e *ControlFlow) {
-tmp16294 := MakeNative(func(__e *ControlFlow) {
-tmp16295 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symstring, Nil)
-}
-__typedArg0 := symstring
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16296 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14299, tmp16295)
-}
-__typedArg0 := let__14299
-__typedArg1 := tmp16295
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16297 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14294, tmp16296)
-}
-__typedArg0 := let__14294
-__typedArg1 := tmp16296
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16298 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symstring, Nil)
-}
-__typedArg0 := symstring
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
+tmp16297 := MakeNative(func(__e *ControlFlow) {
+tmp16298 := MakeNative(func(__e *ControlFlow) {
 tmp16299 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14299, tmp16298)
+return PrimCons(symstring, Nil)
 }
-__typedArg0 := let__14299
-__typedArg1 := tmp16298
+__typedArg0 := symstring
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16300 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14296, tmp16299)
+return PrimCons(let__14299, tmp16299)
 }
-__typedArg0 := let__14296
+__typedArg0 := let__14299
 __typedArg1 := tmp16299
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16301 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16300, let__14303)
+return PrimCons(let__14294, tmp16300)
 }
-__typedArg0 := tmp16300
-__typedArg1 := let__14303
+__typedArg0 := let__14294
+__typedArg1 := tmp16300
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16302 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16297, tmp16301)
+return PrimCons(symstring, Nil)
 }
-__typedArg0 := tmp16297
-__typedArg1 := tmp16301
+__typedArg0 := symstring
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16302, V5312, True, V5314, V5315, let__14242, V5317)
+tmp16303 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(let__14299, tmp16302)
+}
+__typedArg0 := let__14299
+__typedArg1 := tmp16302
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16304 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(let__14296, tmp16303)
+}
+__typedArg0 := let__14296
+__typedArg1 := tmp16303
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16305 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16304, let__14303)
+}
+__typedArg0 := tmp16304
+__typedArg1 := let__14303
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16306 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16301, tmp16305)
+}
+__typedArg0 := tmp16301
+__typedArg1 := tmp16305
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16306, V5312, True, V5314, V5315, let__14242, V5317)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16294)
+__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16298)
 return
 
 
 }, 0)
 
-tmp16303 := Call(__e, PrimFunc(symwhen), tmp16292, V5314, V5315, let__14242, tmp16293)
+tmp16307 := Call(__e, PrimFunc(symwhen), tmp16296, V5314, V5315, let__14242, tmp16297)
 
 
-ifres16287 = tmp16303
+ifres16291 = tmp16307
 
 
 } else {
-ifres16287 = False
+ifres16291 = False
 
 
 }
 
-ifres16284 = ifres16287
+ifres16288 = ifres16291
 
 
 } else {
-ifres16284 = False
+ifres16288 = False
 
 
 }
 
-ifres16281 = ifres16284
+ifres16285 = ifres16288
+
+
+} else {
+ifres16285 = False
+
+
+}
+
+ifres16281 = ifres16285
 
 
 } else {
@@ -14311,16 +14372,16 @@ ifres16281 = False
 
 }
 
-ifres16277 = ifres16281
+ifres16278 = ifres16281
 
 
 } else {
-ifres16277 = False
+ifres16278 = False
 
 
 }
 
-ifres16274 = ifres16277
+ifres16274 = ifres16278
 
 
 } else {
@@ -14338,64 +14399,55 @@ ifres16270 = False
 
 }
 
-ifres16266 = ifres16270
+ifres16267 = ifres16270
 
 
 } else {
-ifres16266 = False
+ifres16267 = False
 
 
 }
 
-ifres16263 = ifres16266
+ifres16264 = ifres16267
 
 
 } else {
-ifres16263 = False
+ifres16264 = False
 
 
 }
 
-ifres16260 = ifres16263
+ifres16261 = ifres16264
 
 
 } else {
-ifres16260 = False
+ifres16261 = False
 
 
 }
 
-ifres16257 = ifres16260
+ifres16258 = ifres16261
 
 
 } else {
-ifres16257 = False
+ifres16258 = False
 
 
 }
 
-ifres16254 = ifres16257
+ifres16256 = ifres16258
 
 
 } else {
-ifres16254 = False
+ifres16256 = False
 
 
 }
 
-ifres16252 = ifres16254
-
-
-} else {
-ifres16252 = False
-
-
-}
-
-let__14288 := ifres16252
+let__14288 := ifres16256
 _ = let__14288
 
-tmp16427 := (func() Obj {
+tmp16431 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14288, False)
 }
@@ -14404,20 +14456,20 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16427 {
-tmp16394 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+if True == tmp16431 {
+tmp16398 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
 
 
-var ifres16316 Obj
+var ifres16320 Obj
 
-if True == tmp16394 {
-tmp16317 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
+if True == tmp16398 {
+tmp16321 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
 
 
-let__14305 := tmp16317
+let__14305 := tmp16321
 _ = let__14305
 
-tmp16393 := (func() Obj {
+tmp16397 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14305)
 }
@@ -14425,10 +14477,10 @@ __typedArg0 := let__14305
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16318 Obj
+var ifres16322 Obj
 
-if True == tmp16393 {
-tmp16319 := (func() Obj {
+if True == tmp16397 {
+tmp16323 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14305)
 }
@@ -14436,13 +14488,13 @@ __typedArg0 := let__14305
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16320 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16319, V5314)
+tmp16324 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16323, V5314)
 
 
-let__14306 := tmp16320
+let__14306 := tmp16324
 _ = let__14306
 
-tmp16392 := (func() Obj {
+tmp16396 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14306)
 }
@@ -14450,10 +14502,10 @@ __typedArg0 := let__14306
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16321 Obj
+var ifres16325 Obj
 
-if True == tmp16392 {
-tmp16322 := (func() Obj {
+if True == tmp16396 {
+tmp16326 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14306)
 }
@@ -14461,13 +14513,13 @@ __typedArg0 := let__14306
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16323 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16322, V5314)
+tmp16327 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16326, V5314)
 
 
-let__14307 := tmp16323
+let__14307 := tmp16327
 _ = let__14307
 
-tmp16391 := (func() Obj {
+tmp16395 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14307)
 }
@@ -14475,10 +14527,10 @@ __typedArg0 := let__14307
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16324 Obj
+var ifres16328 Obj
 
-if True == tmp16391 {
-tmp16325 := (func() Obj {
+if True == tmp16395 {
+tmp16329 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14307)
 }
@@ -14486,13 +14538,13 @@ __typedArg0 := let__14307
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16326 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16325, V5314)
+tmp16330 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16329, V5314)
 
 
-let__14308 := tmp16326
+let__14308 := tmp16330
 _ = let__14308
 
-tmp16390 := (func() Obj {
+tmp16394 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14308, sym_8v)
 }
@@ -14501,10 +14553,10 @@ __typedArg1 := sym_8v
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16327 Obj
+var ifres16331 Obj
 
-if True == tmp16390 {
-tmp16328 := (func() Obj {
+if True == tmp16394 {
+tmp16332 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14307)
 }
@@ -14512,13 +14564,13 @@ __typedArg0 := let__14307
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16329 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16328, V5314)
+tmp16333 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16332, V5314)
 
 
-let__14309 := tmp16329
+let__14309 := tmp16333
 _ = let__14309
 
-tmp16389 := (func() Obj {
+tmp16393 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14309)
 }
@@ -14526,10 +14578,10 @@ __typedArg0 := let__14309
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16330 Obj
+var ifres16334 Obj
 
-if True == tmp16389 {
-tmp16331 := (func() Obj {
+if True == tmp16393 {
+tmp16335 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14309)
 }
@@ -14537,10 +14589,10 @@ __typedArg0 := let__14309
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14310 := tmp16331
+let__14310 := tmp16335
 _ = let__14310
 
-tmp16332 := (func() Obj {
+tmp16336 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14309)
 }
@@ -14548,13 +14600,13 @@ __typedArg0 := let__14309
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16333 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16332, V5314)
+tmp16337 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16336, V5314)
 
 
-let__14311 := tmp16333
+let__14311 := tmp16337
 _ = let__14311
 
-tmp16388 := (func() Obj {
+tmp16392 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14311)
 }
@@ -14562,10 +14614,10 @@ __typedArg0 := let__14311
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16334 Obj
+var ifres16338 Obj
 
-if True == tmp16388 {
-tmp16335 := (func() Obj {
+if True == tmp16392 {
+tmp16339 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14311)
 }
@@ -14573,10 +14625,10 @@ __typedArg0 := let__14311
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14312 := tmp16335
+let__14312 := tmp16339
 _ = let__14312
 
-tmp16336 := (func() Obj {
+tmp16340 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14311)
 }
@@ -14584,13 +14636,13 @@ __typedArg0 := let__14311
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16337 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16336, V5314)
+tmp16341 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16340, V5314)
 
 
-let__14313 := tmp16337
+let__14313 := tmp16341
 _ = let__14313
 
-tmp16387 := (func() Obj {
+tmp16391 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14313, Nil)
 }
@@ -14599,10 +14651,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16338 Obj
+var ifres16342 Obj
 
-if True == tmp16387 {
-tmp16339 := (func() Obj {
+if True == tmp16391 {
+tmp16343 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14306)
 }
@@ -14610,13 +14662,13 @@ __typedArg0 := let__14306
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16340 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16339, V5314)
+tmp16344 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16343, V5314)
 
 
-let__14314 := tmp16340
+let__14314 := tmp16344
 _ = let__14314
 
-tmp16386 := (func() Obj {
+tmp16390 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14314)
 }
@@ -14624,10 +14676,10 @@ __typedArg0 := let__14314
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16341 Obj
+var ifres16345 Obj
 
-if True == tmp16386 {
-tmp16342 := (func() Obj {
+if True == tmp16390 {
+tmp16346 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14314)
 }
@@ -14635,10 +14687,10 @@ __typedArg0 := let__14314
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14315 := tmp16342
+let__14315 := tmp16346
 _ = let__14315
 
-tmp16343 := (func() Obj {
+tmp16347 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14314)
 }
@@ -14646,13 +14698,13 @@ __typedArg0 := let__14314
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16344 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16343, V5314)
+tmp16348 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16347, V5314)
 
 
-let__14316 := tmp16344
+let__14316 := tmp16348
 _ = let__14316
 
-tmp16385 := (func() Obj {
+tmp16389 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14316)
 }
@@ -14660,10 +14712,10 @@ __typedArg0 := let__14316
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16345 Obj
+var ifres16349 Obj
 
-if True == tmp16385 {
-tmp16346 := (func() Obj {
+if True == tmp16389 {
+tmp16350 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14316)
 }
@@ -14671,13 +14723,13 @@ __typedArg0 := let__14316
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16347 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16346, V5314)
+tmp16351 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16350, V5314)
 
 
-let__14317 := tmp16347
+let__14317 := tmp16351
 _ = let__14317
 
-tmp16384 := (func() Obj {
+tmp16388 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14317)
 }
@@ -14685,10 +14737,10 @@ __typedArg0 := let__14317
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16348 Obj
+var ifres16352 Obj
 
-if True == tmp16384 {
-tmp16349 := (func() Obj {
+if True == tmp16388 {
+tmp16353 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14317)
 }
@@ -14696,13 +14748,13 @@ __typedArg0 := let__14317
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16350 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16349, V5314)
+tmp16354 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16353, V5314)
 
 
-let__14318 := tmp16350
+let__14318 := tmp16354
 _ = let__14318
 
-tmp16383 := (func() Obj {
+tmp16387 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14318, symvector)
 }
@@ -14711,10 +14763,10 @@ __typedArg1 := symvector
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16351 Obj
+var ifres16355 Obj
 
-if True == tmp16383 {
-tmp16352 := (func() Obj {
+if True == tmp16387 {
+tmp16356 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14317)
 }
@@ -14722,13 +14774,13 @@ __typedArg0 := let__14317
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16353 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16352, V5314)
+tmp16357 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16356, V5314)
 
 
-let__14319 := tmp16353
+let__14319 := tmp16357
 _ = let__14319
 
-tmp16382 := (func() Obj {
+tmp16386 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14319)
 }
@@ -14736,10 +14788,10 @@ __typedArg0 := let__14319
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16354 Obj
+var ifres16358 Obj
 
-if True == tmp16382 {
-tmp16355 := (func() Obj {
+if True == tmp16386 {
+tmp16359 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14319)
 }
@@ -14747,10 +14799,10 @@ __typedArg0 := let__14319
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14320 := tmp16355
+let__14320 := tmp16359
 _ = let__14320
 
-tmp16356 := (func() Obj {
+tmp16360 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14319)
 }
@@ -14758,13 +14810,13 @@ __typedArg0 := let__14319
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16357 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16356, V5314)
+tmp16361 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16360, V5314)
 
 
-let__14321 := tmp16357
+let__14321 := tmp16361
 _ = let__14321
 
-tmp16381 := (func() Obj {
+tmp16385 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14321, Nil)
 }
@@ -14773,10 +14825,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16358 Obj
+var ifres16362 Obj
 
-if True == tmp16381 {
-tmp16359 := (func() Obj {
+if True == tmp16385 {
+tmp16363 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14316)
 }
@@ -14784,13 +14836,13 @@ __typedArg0 := let__14316
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16360 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16359, V5314)
+tmp16364 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16363, V5314)
 
 
-let__14322 := tmp16360
+let__14322 := tmp16364
 _ = let__14322
 
-tmp16380 := (func() Obj {
+tmp16384 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14322, Nil)
 }
@@ -14799,10 +14851,10 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16361 Obj
+var ifres16365 Obj
 
-if True == tmp16380 {
-tmp16362 := (func() Obj {
+if True == tmp16384 {
+tmp16366 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14305)
 }
@@ -14810,18 +14862,18 @@ __typedArg0 := let__14305
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14323 := tmp16362
+let__14323 := tmp16366
 _ = let__14323
 
-tmp16363 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16367 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16363
+_ = tmp16367
 
-tmp16364 := Call(__e, PrimFunc(symshen_4deref), let__14315, V5314)
+tmp16368 := Call(__e, PrimFunc(symshen_4deref), let__14315, V5314)
 
 
-tmp16365 := (func() Obj {
+tmp16369 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -14829,132 +14881,141 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp16366 := (func() Obj {
+tmp16370 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp16364, tmp16365)
+return PrimEqual(tmp16368, tmp16369)
 }
-__typedArg0 := tmp16364
-__typedArg1 := tmp16365
+__typedArg0 := tmp16368
+__typedArg1 := tmp16369
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp16367 := MakeNative(func(__e *ControlFlow) {
-tmp16368 := MakeNative(func(__e *ControlFlow) {
-tmp16369 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14320, Nil)
-}
-__typedArg0 := let__14320
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16370 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14315, tmp16369)
-}
-__typedArg0 := let__14315
-__typedArg1 := tmp16369
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16371 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14310, tmp16370)
-}
-__typedArg0 := let__14310
-__typedArg1 := tmp16370
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16372 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14320, Nil)
-}
-__typedArg0 := let__14320
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
+tmp16371 := MakeNative(func(__e *ControlFlow) {
+tmp16372 := MakeNative(func(__e *ControlFlow) {
 tmp16373 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symvector, tmp16372)
+return PrimCons(let__14320, Nil)
 }
-__typedArg0 := symvector
-__typedArg1 := tmp16372
+__typedArg0 := let__14320
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16374 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16373, Nil)
+return PrimCons(let__14315, tmp16373)
 }
-__typedArg0 := tmp16373
-__typedArg1 := Nil
+__typedArg0 := let__14315
+__typedArg1 := tmp16373
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16375 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14315, tmp16374)
+return PrimCons(let__14310, tmp16374)
 }
-__typedArg0 := let__14315
+__typedArg0 := let__14310
 __typedArg1 := tmp16374
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16376 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14312, tmp16375)
+return PrimCons(let__14320, Nil)
 }
-__typedArg0 := let__14312
-__typedArg1 := tmp16375
+__typedArg0 := let__14320
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16377 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16376, let__14323)
+return PrimCons(symvector, tmp16376)
 }
-__typedArg0 := tmp16376
-__typedArg1 := let__14323
+__typedArg0 := symvector
+__typedArg1 := tmp16376
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16378 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16371, tmp16377)
+return PrimCons(tmp16377, Nil)
 }
-__typedArg0 := tmp16371
-__typedArg1 := tmp16377
+__typedArg0 := tmp16377
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16378, V5312, True, V5314, V5315, let__14242, V5317)
+tmp16379 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(let__14315, tmp16378)
+}
+__typedArg0 := let__14315
+__typedArg1 := tmp16378
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16380 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(let__14312, tmp16379)
+}
+__typedArg0 := let__14312
+__typedArg1 := tmp16379
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16381 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16380, let__14323)
+}
+__typedArg0 := tmp16380
+__typedArg1 := let__14323
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16382 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16375, tmp16381)
+}
+__typedArg0 := tmp16375
+__typedArg1 := tmp16381
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+__e.TailApply(PrimFunc(symshen_4l_1rules), tmp16382, V5312, True, V5314, V5315, let__14242, V5317)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16368)
+__e.TailApply(PrimFunc(symshen_4cut), V5314, V5315, let__14242, tmp16372)
 return
 
 
 }, 0)
 
-tmp16379 := Call(__e, PrimFunc(symwhen), tmp16366, V5314, V5315, let__14242, tmp16367)
+tmp16383 := Call(__e, PrimFunc(symwhen), tmp16370, V5314, V5315, let__14242, tmp16371)
 
 
-ifres16361 = tmp16379
+ifres16365 = tmp16383
 
 
 } else {
-ifres16361 = False
+ifres16365 = False
 
 
 }
 
-ifres16358 = ifres16361
+ifres16362 = ifres16365
+
+
+} else {
+ifres16362 = False
+
+
+}
+
+ifres16358 = ifres16362
 
 
 } else {
@@ -14963,34 +15024,34 @@ ifres16358 = False
 
 }
 
-ifres16354 = ifres16358
+ifres16355 = ifres16358
 
 
 } else {
-ifres16354 = False
+ifres16355 = False
 
 
 }
 
-ifres16351 = ifres16354
+ifres16352 = ifres16355
 
 
 } else {
-ifres16351 = False
+ifres16352 = False
 
 
 }
 
-ifres16348 = ifres16351
+ifres16349 = ifres16352
 
 
 } else {
-ifres16348 = False
+ifres16349 = False
 
 
 }
 
-ifres16345 = ifres16348
+ifres16345 = ifres16349
 
 
 } else {
@@ -14999,16 +15060,16 @@ ifres16345 = False
 
 }
 
-ifres16341 = ifres16345
+ifres16342 = ifres16345
 
 
 } else {
-ifres16341 = False
+ifres16342 = False
 
 
 }
 
-ifres16338 = ifres16341
+ifres16338 = ifres16342
 
 
 } else {
@@ -15026,64 +15087,55 @@ ifres16334 = False
 
 }
 
-ifres16330 = ifres16334
+ifres16331 = ifres16334
 
 
 } else {
-ifres16330 = False
+ifres16331 = False
 
 
 }
 
-ifres16327 = ifres16330
+ifres16328 = ifres16331
 
 
 } else {
-ifres16327 = False
+ifres16328 = False
 
 
 }
 
-ifres16324 = ifres16327
+ifres16325 = ifres16328
 
 
 } else {
-ifres16324 = False
+ifres16325 = False
 
 
 }
 
-ifres16321 = ifres16324
+ifres16322 = ifres16325
 
 
 } else {
-ifres16321 = False
+ifres16322 = False
 
 
 }
 
-ifres16318 = ifres16321
+ifres16320 = ifres16322
 
 
 } else {
-ifres16318 = False
+ifres16320 = False
 
 
 }
 
-ifres16316 = ifres16318
-
-
-} else {
-ifres16316 = False
-
-
-}
-
-let__14304 := ifres16316
+let__14304 := ifres16320
 _ = let__14304
 
-tmp16425 := (func() Obj {
+tmp16429 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14304, False)
 }
@@ -15092,20 +15144,20 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+if True == tmp16429 {
+tmp16425 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+
+
+var ifres16399 Obj
+
 if True == tmp16425 {
-tmp16421 := Call(__e, PrimFunc(symshen_4unlocked_2), V5315)
+tmp16400 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
 
 
-var ifres16395 Obj
-
-if True == tmp16421 {
-tmp16396 := Call(__e, PrimFunc(symshen_4lazyderef), V5311, V5314)
-
-
-let__14325 := tmp16396
+let__14325 := tmp16400
 _ = let__14325
 
-tmp16420 := (func() Obj {
+tmp16424 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14325)
 }
@@ -15113,10 +15165,10 @@ __typedArg0 := let__14325
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16397 Obj
+var ifres16401 Obj
 
-if True == tmp16420 {
-tmp16398 := (func() Obj {
+if True == tmp16424 {
+tmp16402 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14325)
 }
@@ -15124,10 +15176,10 @@ __typedArg0 := let__14325
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14326 := tmp16398
+let__14326 := tmp16402
 _ = let__14326
 
-tmp16399 := (func() Obj {
+tmp16403 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14325)
 }
@@ -15135,32 +15187,32 @@ __typedArg0 := let__14325
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14327 := tmp16399
+let__14327 := tmp16403
 _ = let__14327
 
-tmp16400 := Call(__e, PrimFunc(symshen_4lazyderef), V5312, V5314)
+tmp16404 := Call(__e, PrimFunc(symshen_4lazyderef), V5312, V5314)
 
 
-let__14328 := tmp16400
+let__14328 := tmp16404
 _ = let__14328
 
-tmp16401 := MakeNative(func(__e *ControlFlow) {
+tmp16405 := MakeNative(func(__e *ControlFlow) {
 Z5406 := __e.Get(1)
 _ = Z5406
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5407 := __e.Get(1)
 _ = Z5407
-tmp16402 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16406 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16402
+_ = tmp16406
 
-tmp16403 := MakeNative(func(__e *ControlFlow) {
+tmp16407 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4l_1rules), let__14327, Z5407, V5313, V5314, V5315, let__14242, V5317)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), Z5406, let__14326, V5314, V5315, let__14242, tmp16403)
+__e.TailApply(PrimFunc(symbind), Z5406, let__14326, V5314, V5315, let__14242, tmp16407)
 return
 
 
@@ -15168,10 +15220,10 @@ return
 return
 }, 1)
 
-let__14329 := tmp16401
+let__14329 := tmp16405
 _ = let__14329
 
-tmp16419 := (func() Obj {
+tmp16423 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14328)
 }
@@ -15179,10 +15231,10 @@ __typedArg0 := let__14328
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16404 Obj
+var ifres16408 Obj
 
-if True == tmp16419 {
-tmp16405 := (func() Obj {
+if True == tmp16423 {
+tmp16409 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14328)
 }
@@ -15190,10 +15242,10 @@ __typedArg0 := let__14328
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14330 := tmp16405
+let__14330 := tmp16409
 _ = let__14330
 
-tmp16406 := (func() Obj {
+tmp16410 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14328)
 }
@@ -15201,38 +15253,38 @@ __typedArg0 := let__14328
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14331 := tmp16406
+let__14331 := tmp16410
 _ = let__14331
 
-tmp16407 := Call(__e, let__14329, let__14330)
+tmp16411 := Call(__e, let__14329, let__14330)
 
 
-tmp16408 := Call(__e, tmp16407, let__14331)
+tmp16412 := Call(__e, tmp16411, let__14331)
 
 
-ifres16404 = tmp16408
+ifres16408 = tmp16412
 
 
 } else {
-tmp16418 := Call(__e, PrimFunc(symshen_4pvar_2), let__14328)
+tmp16422 := Call(__e, PrimFunc(symshen_4pvar_2), let__14328)
 
 
-var ifres16409 Obj
+var ifres16413 Obj
 
-if True == tmp16418 {
-tmp16410 := Call(__e, PrimFunc(symshen_4newpv), V5314)
+if True == tmp16422 {
+tmp16414 := Call(__e, PrimFunc(symshen_4newpv), V5314)
 
 
-let__14332 := tmp16410
+let__14332 := tmp16414
 _ = let__14332
 
-tmp16411 := Call(__e, PrimFunc(symshen_4newpv), V5314)
+tmp16415 := Call(__e, PrimFunc(symshen_4newpv), V5314)
 
 
-let__14333 := tmp16411
+let__14333 := tmp16415
 _ = let__14333
 
-tmp16412 := (func() Obj {
+tmp16416 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14332, let__14333)
 }
@@ -15241,61 +15293,61 @@ __typedArg1 := let__14333
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16413 := MakeNative(func(__e *ControlFlow) {
-tmp16414 := Call(__e, let__14329, let__14332)
+tmp16417 := MakeNative(func(__e *ControlFlow) {
+tmp16418 := Call(__e, let__14329, let__14332)
 
 
-__e.TailApply(tmp16414, let__14333)
+__e.TailApply(tmp16418, let__14333)
 return
 
 
 }, 0)
 
-tmp16415 := Call(__e, PrimFunc(symshen_4bind_b), let__14328, tmp16412, V5314, tmp16413)
+tmp16419 := Call(__e, PrimFunc(symshen_4bind_b), let__14328, tmp16416, V5314, tmp16417)
 
 
-tmp16416 := Call(__e, PrimFunc(symshen_4gc), V5314, tmp16415)
+tmp16420 := Call(__e, PrimFunc(symshen_4gc), V5314, tmp16419)
 
 
-tmp16417 := Call(__e, PrimFunc(symshen_4gc), V5314, tmp16416)
+tmp16421 := Call(__e, PrimFunc(symshen_4gc), V5314, tmp16420)
 
 
-ifres16409 = tmp16417
-
-
-} else {
-ifres16409 = False
-
-
-}
-
-ifres16404 = ifres16409
-
-
-}
-
-ifres16397 = ifres16404
+ifres16413 = tmp16421
 
 
 } else {
-ifres16397 = False
+ifres16413 = False
 
 
 }
 
-ifres16395 = ifres16397
+ifres16408 = ifres16413
+
+
+}
+
+ifres16401 = ifres16408
 
 
 } else {
-ifres16395 = False
+ifres16401 = False
 
 
 }
 
-let__14324 := ifres16395
+ifres16399 = ifres16401
+
+
+} else {
+ifres16399 = False
+
+
+}
+
+let__14324 := ifres16399
 _ = let__14324
 
-tmp16423 := (func() Obj {
+tmp16427 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14324, False)
 }
@@ -15304,7 +15356,7 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16423 {
+if True == tmp16427 {
 __e.TailApply(PrimFunc(symshen_4unlock), V5315, let__14242)
 return
 } else {
@@ -15345,12 +15397,12 @@ return
 
 }, 7)
 
-tmp16434 := Call(__e, ns2_1set, symshen_4l_1rules, tmp16078)
+tmp16438 := Call(__e, ns2_1set, symshen_4l_1rules, tmp16082)
 
 
-_ = tmp16434
+_ = tmp16438
 
-tmp16435 := MakeNative(func(__e *ControlFlow) {
+tmp16439 := MakeNative(func(__e *ControlFlow) {
 V5412 := __e.Get(1)
 _ = V5412
 V5413 := __e.Get(2)
@@ -15376,19 +15428,19 @@ return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })()
 _ = let__14334
 
-tmp16475 := Call(__e, PrimFunc(symshen_4unlocked_2), V5415)
+tmp16479 := Call(__e, PrimFunc(symshen_4unlocked_2), V5415)
 
 
-var ifres16437 Obj
+var ifres16441 Obj
 
-if True == tmp16475 {
-tmp16438 := Call(__e, PrimFunc(symshen_4lazyderef), V5412, V5414)
+if True == tmp16479 {
+tmp16442 := Call(__e, PrimFunc(symshen_4lazyderef), V5412, V5414)
 
 
-let__14336 := tmp16438
+let__14336 := tmp16442
 _ = let__14336
 
-tmp16474 := (func() Obj {
+tmp16478 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14336)
 }
@@ -15396,10 +15448,10 @@ __typedArg0 := let__14336
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16439 Obj
+var ifres16443 Obj
 
-if True == tmp16474 {
-tmp16440 := (func() Obj {
+if True == tmp16478 {
+tmp16444 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14336)
 }
@@ -15407,13 +15459,13 @@ __typedArg0 := let__14336
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16441 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16440, V5414)
+tmp16445 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16444, V5414)
 
 
-let__14337 := tmp16441
+let__14337 := tmp16445
 _ = let__14337
 
-tmp16473 := (func() Obj {
+tmp16477 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14337, symdefine)
 }
@@ -15422,10 +15474,10 @@ __typedArg1 := symdefine
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16442 Obj
+var ifres16446 Obj
 
-if True == tmp16473 {
-tmp16443 := (func() Obj {
+if True == tmp16477 {
+tmp16447 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14336)
 }
@@ -15433,13 +15485,13 @@ __typedArg0 := let__14336
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16444 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16443, V5414)
+tmp16448 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16447, V5414)
 
 
-let__14338 := tmp16444
+let__14338 := tmp16448
 _ = let__14338
 
-tmp16472 := (func() Obj {
+tmp16476 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14338)
 }
@@ -15447,10 +15499,10 @@ __typedArg0 := let__14338
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16445 Obj
+var ifres16449 Obj
 
-if True == tmp16472 {
-tmp16446 := (func() Obj {
+if True == tmp16476 {
+tmp16450 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14338)
 }
@@ -15458,10 +15510,10 @@ __typedArg0 := let__14338
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14339 := tmp16446
+let__14339 := tmp16450
 _ = let__14339
 
-tmp16447 := (func() Obj {
+tmp16451 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14338)
 }
@@ -15469,40 +15521,40 @@ __typedArg0 := let__14338
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14340 := tmp16447
+let__14340 := tmp16451
 _ = let__14340
 
-tmp16448 := Call(__e, PrimFunc(symshen_4newpv), V5414)
+tmp16452 := Call(__e, PrimFunc(symshen_4newpv), V5414)
 
 
-let__14341 := tmp16448
+let__14341 := tmp16452
 _ = let__14341
 
-tmp16449 := Call(__e, PrimFunc(symshen_4newpv), V5414)
+tmp16453 := Call(__e, PrimFunc(symshen_4newpv), V5414)
 
 
-let__14342 := tmp16449
+let__14342 := tmp16453
 _ = let__14342
 
-tmp16450 := Call(__e, PrimFunc(symshen_4newpv), V5414)
+tmp16454 := Call(__e, PrimFunc(symshen_4newpv), V5414)
 
 
-let__14343 := tmp16450
+let__14343 := tmp16454
 _ = let__14343
 
-tmp16451 := Call(__e, PrimFunc(symshen_4newpv), V5414)
+tmp16455 := Call(__e, PrimFunc(symshen_4newpv), V5414)
 
 
-let__14344 := tmp16451
+let__14344 := tmp16455
 _ = let__14344
 
-tmp16452 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16456 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16452
+_ = tmp16456
 
-tmp16453 := MakeNative(func(__e *ControlFlow) {
-tmp16454 := (func() Obj {
+tmp16457 := MakeNative(func(__e *ControlFlow) {
+tmp16458 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14339, let__14340)
 }
@@ -15511,121 +15563,121 @@ __typedArg1 := let__14340
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16455 := Call(__e, PrimFunc(symshen_4sigxrules), tmp16454)
+tmp16459 := Call(__e, PrimFunc(symshen_4sigxrules), tmp16458)
 
 
-tmp16456 := MakeNative(func(__e *ControlFlow) {
-tmp16457 := Call(__e, PrimFunc(symshen_4lazyderef), let__14341, V5414)
+tmp16460 := MakeNative(func(__e *ControlFlow) {
+tmp16461 := Call(__e, PrimFunc(symshen_4lazyderef), let__14341, V5414)
 
 
-tmp16458 := Call(__e, PrimFunc(symfst), tmp16457)
+tmp16462 := Call(__e, PrimFunc(symfst), tmp16461)
 
 
-tmp16459 := MakeNative(func(__e *ControlFlow) {
-tmp16460 := Call(__e, PrimFunc(symshen_4lazyderef), let__14341, V5414)
+tmp16463 := MakeNative(func(__e *ControlFlow) {
+tmp16464 := Call(__e, PrimFunc(symshen_4lazyderef), let__14341, V5414)
 
 
-tmp16461 := Call(__e, PrimFunc(symsnd), tmp16460)
+tmp16465 := Call(__e, PrimFunc(symsnd), tmp16464)
 
 
-tmp16462 := MakeNative(func(__e *ControlFlow) {
-tmp16463 := Call(__e, PrimFunc(symshen_4deref), let__14344, V5414)
-
-
-tmp16464 := Call(__e, PrimFunc(symshen_4freshen_1sig), tmp16463)
-
-
-tmp16465 := MakeNative(func(__e *ControlFlow) {
 tmp16466 := MakeNative(func(__e *ControlFlow) {
+tmp16467 := Call(__e, PrimFunc(symshen_4deref), let__14344, V5414)
+
+
+tmp16468 := Call(__e, PrimFunc(symshen_4freshen_1sig), tmp16467)
+
+
+tmp16469 := MakeNative(func(__e *ControlFlow) {
+tmp16470 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symis), let__14344, V5413, V5414, V5415, let__14334, V5417)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4t_d_1rules), let__14339, let__14342, let__14343, MakeInteger(1), V5414, V5415, let__14334, tmp16466)
+__e.TailApply(PrimFunc(symshen_4t_d_1rules), let__14339, let__14342, let__14343, MakeInteger(1), V5414, V5415, let__14334, tmp16470)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), let__14343, tmp16464, V5414, V5415, let__14334, tmp16465)
+__e.TailApply(PrimFunc(symbind), let__14343, tmp16468, V5414, V5415, let__14334, tmp16469)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), let__14342, tmp16461, V5414, V5415, let__14334, tmp16462)
+__e.TailApply(PrimFunc(symbind), let__14342, tmp16465, V5414, V5415, let__14334, tmp16466)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), let__14344, tmp16458, V5414, V5415, let__14334, tmp16459)
+__e.TailApply(PrimFunc(symbind), let__14344, tmp16462, V5414, V5415, let__14334, tmp16463)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), let__14341, tmp16455, V5414, V5415, let__14334, tmp16456)
+__e.TailApply(PrimFunc(symbind), let__14341, tmp16459, V5414, V5415, let__14334, tmp16460)
 return
 
 
 }, 0)
 
-tmp16467 := Call(__e, PrimFunc(symshen_4cut), V5414, V5415, let__14334, tmp16453)
+tmp16471 := Call(__e, PrimFunc(symshen_4cut), V5414, V5415, let__14334, tmp16457)
 
 
-tmp16468 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16467)
+tmp16472 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16471)
 
 
-tmp16469 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16468)
+tmp16473 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16472)
 
 
-tmp16470 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16469)
+tmp16474 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16473)
 
 
-tmp16471 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16470)
+tmp16475 := Call(__e, PrimFunc(symshen_4gc), V5414, tmp16474)
 
 
-ifres16445 = tmp16471
+ifres16449 = tmp16475
 
 
 } else {
-ifres16445 = False
+ifres16449 = False
 
 
 }
 
-ifres16442 = ifres16445
+ifres16446 = ifres16449
 
 
 } else {
-ifres16442 = False
+ifres16446 = False
 
 
 }
 
-ifres16439 = ifres16442
+ifres16443 = ifres16446
 
 
 } else {
-ifres16439 = False
+ifres16443 = False
 
 
 }
 
-ifres16437 = ifres16439
+ifres16441 = ifres16443
 
 
 } else {
-ifres16437 = False
+ifres16441 = False
 
 
 }
 
-let__14335 := ifres16437
+let__14335 := ifres16441
 _ = let__14335
 
-tmp16477 := (func() Obj {
+tmp16481 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14335, False)
 }
@@ -15634,7 +15686,7 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16477 {
+if True == tmp16481 {
 __e.TailApply(PrimFunc(symshen_4unlock), V5415, let__14334)
 return
 } else {
@@ -15645,78 +15697,78 @@ return
 
 }, 6)
 
-tmp16478 := Call(__e, ns2_1set, symshen_4t_d, tmp16435)
+tmp16482 := Call(__e, ns2_1set, symshen_4t_d, tmp16439)
 
 
-_ = tmp16478
+_ = tmp16482
 
-tmp16479 := MakeNative(func(__e *ControlFlow) {
+tmp16483 := MakeNative(func(__e *ControlFlow) {
 V5429 := __e.Get(1)
 _ = V5429
-tmp16480 := MakeNative(func(__e *ControlFlow) {
+tmp16484 := MakeNative(func(__e *ControlFlow) {
 Z5431 := __e.Get(1)
 _ = Z5431
 __e.TailApply(PrimFunc(symshen_4_5sig_drules_6), Z5431)
 return
 }, 1)
 
-tmp16481 := Call(__e, PrimFunc(symcompile), tmp16480, V5429)
+tmp16485 := Call(__e, PrimFunc(symcompile), tmp16484, V5429)
 
 
-let__14345 := tmp16481
+let__14345 := tmp16485
 _ = let__14345
 
-tmp16482 := Call(__e, PrimFunc(symfst), let__14345)
+tmp16486 := Call(__e, PrimFunc(symfst), let__14345)
 
 
-tmp16483 := MakeNative(func(__e *ControlFlow) {
+tmp16487 := MakeNative(func(__e *ControlFlow) {
 Z5432 := __e.Get(1)
 _ = Z5432
 __e.TailApply(PrimFunc(symshen_4unmark_1rule_1custom_1patterns), Z5432)
 return
 }, 1)
 
-tmp16484 := Call(__e, PrimFunc(symsnd), let__14345)
+tmp16488 := Call(__e, PrimFunc(symsnd), let__14345)
 
 
-tmp16485 := Call(__e, PrimFunc(symmap), tmp16483, tmp16484)
+tmp16489 := Call(__e, PrimFunc(symmap), tmp16487, tmp16488)
 
 
-__e.TailApply(PrimFunc(sym_8p), tmp16482, tmp16485)
+__e.TailApply(PrimFunc(sym_8p), tmp16486, tmp16489)
 return
 
 
 }, 1)
 
-tmp16486 := Call(__e, ns2_1set, symshen_4sigxrules, tmp16479)
+tmp16490 := Call(__e, ns2_1set, symshen_4sigxrules, tmp16483)
 
 
-_ = tmp16486
+_ = tmp16490
 
-tmp16487 := MakeNative(func(__e *ControlFlow) {
+tmp16491 := MakeNative(func(__e *ControlFlow) {
 V5433 := __e.Get(1)
 _ = V5433
-tmp16493 := Call(__e, PrimFunc(symtuple_2), V5433)
+tmp16497 := Call(__e, PrimFunc(symtuple_2), V5433)
 
 
-if True == tmp16493 {
-tmp16488 := MakeNative(func(__e *ControlFlow) {
+if True == tmp16497 {
+tmp16492 := MakeNative(func(__e *ControlFlow) {
 Z5434 := __e.Get(1)
 _ = Z5434
 __e.TailApply(PrimFunc(symshen_4unmark_1custom_1pattern), Z5434)
 return
 }, 1)
 
-tmp16489 := Call(__e, PrimFunc(symfst), V5433)
+tmp16493 := Call(__e, PrimFunc(symfst), V5433)
 
 
-tmp16490 := Call(__e, PrimFunc(symmap), tmp16488, tmp16489)
+tmp16494 := Call(__e, PrimFunc(symmap), tmp16492, tmp16493)
 
 
-tmp16491 := Call(__e, PrimFunc(symsnd), V5433)
+tmp16495 := Call(__e, PrimFunc(symsnd), V5433)
 
 
-__e.TailApply(PrimFunc(sym_8p), tmp16490, tmp16491)
+__e.TailApply(PrimFunc(sym_8p), tmp16494, tmp16495)
 return
 
 
@@ -15728,18 +15780,18 @@ return
 
 }, 1)
 
-tmp16494 := Call(__e, ns2_1set, symshen_4unmark_1rule_1custom_1patterns, tmp16487)
+tmp16498 := Call(__e, ns2_1set, symshen_4unmark_1rule_1custom_1patterns, tmp16491)
 
 
-_ = tmp16494
+_ = tmp16498
 
-tmp16495 := MakeNative(func(__e *ControlFlow) {
+tmp16499 := MakeNative(func(__e *ControlFlow) {
 __self := __e.Get(0)
 __self1 := __e.Get(1)
 __selftop:
 V5435 := __self1
 _ = V5435
-tmp16531 := (func() Obj {
+tmp16535 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5435)
 }
@@ -15747,10 +15799,10 @@ __typedArg0 := V5435
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16507 Obj
+var ifres16511 Obj
 
-if True == tmp16531 {
-tmp16529 := (func() Obj {
+if True == tmp16535 {
+tmp16533 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5435)
 }
@@ -15758,65 +15810,92 @@ __typedArg0 := V5435
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16530 := (func() Obj {
+tmp16534 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(sym_8p, tmp16529)
+return PrimEqual(sym_8p, tmp16533)
 }
 __typedArg0 := sym_8p
-__typedArg1 := tmp16529
-return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
-})()
-
-var ifres16509 Obj
-
-if True == tmp16530 {
-tmp16527 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5435)
-}
-__typedArg0 := V5435
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16528 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16527)
-}
-__typedArg0 := tmp16527
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-var ifres16511 Obj
-
-if True == tmp16528 {
-tmp16524 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5435)
-}
-__typedArg0 := V5435
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16525 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16524)
-}
-__typedArg0 := tmp16524
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
-tmp16526 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(symshen_4custom_1pattern, tmp16525)
-}
-__typedArg0 := symshen_4custom_1pattern
-__typedArg1 := tmp16525
+__typedArg1 := tmp16533
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
 var ifres16513 Obj
 
-if True == tmp16526 {
+if True == tmp16534 {
+tmp16531 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5435)
+}
+__typedArg0 := V5435
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16532 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16531)
+}
+__typedArg0 := tmp16531
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+var ifres16515 Obj
+
+if True == tmp16532 {
+tmp16528 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5435)
+}
+__typedArg0 := V5435
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16529 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16528)
+}
+__typedArg0 := tmp16528
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp16530 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
+return PrimEqual(symshen_4custom_1pattern, tmp16529)
+}
+__typedArg0 := symshen_4custom_1pattern
+__typedArg1 := tmp16529
+return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
+})()
+
+var ifres16517 Obj
+
+if True == tmp16530 {
+tmp16525 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5435)
+}
+__typedArg0 := V5435
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16526 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16525)
+}
+__typedArg0 := tmp16525
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16527 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16526)
+}
+__typedArg0 := tmp16526
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+var ifres16519 Obj
+
+if True == tmp16527 {
 tmp16521 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5435)
@@ -15834,52 +15913,67 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16523 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16522)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16522)
 }
 __typedArg0 := tmp16522
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-var ifres16515 Obj
-
-if True == tmp16523 {
-tmp16517 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5435)
-}
-__typedArg0 := V5435
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16518 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16517)
-}
-__typedArg0 := tmp16517
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16519 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16518)
-}
-__typedArg0 := tmp16518
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16520 := (func() Obj {
+tmp16524 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(Nil, tmp16519)
+return PrimEqual(Nil, tmp16523)
 }
 __typedArg0 := Nil
-__typedArg1 := tmp16519
+__typedArg1 := tmp16523
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+var ifres16520 Obj
+
+if True == tmp16524 {
+ifres16520 = True
+
+
+} else {
+ifres16520 = False
+
+
+}
+
+ifres16519 = ifres16520
+
+
+} else {
+ifres16519 = False
+
+
+}
+
+var ifres16518 Obj
+
+if True == ifres16519 {
+ifres16518 = True
+
+
+} else {
+ifres16518 = False
+
+
+}
+
+ifres16517 = ifres16518
+
+
+} else {
+ifres16517 = False
+
+
+}
+
 var ifres16516 Obj
 
-if True == tmp16520 {
+if True == ifres16517 {
 ifres16516 = True
 
 
@@ -15940,50 +16034,8 @@ ifres16511 = False
 
 }
 
-var ifres16510 Obj
-
 if True == ifres16511 {
-ifres16510 = True
-
-
-} else {
-ifres16510 = False
-
-
-}
-
-ifres16509 = ifres16510
-
-
-} else {
-ifres16509 = False
-
-
-}
-
-var ifres16508 Obj
-
-if True == ifres16509 {
-ifres16508 = True
-
-
-} else {
-ifres16508 = False
-
-
-}
-
-ifres16507 = ifres16508
-
-
-} else {
-ifres16507 = False
-
-
-}
-
-if True == ifres16507 {
-tmp16496 := (func() Obj {
+tmp16500 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5435)
 }
@@ -15991,36 +16043,36 @@ __typedArg0 := V5435
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16497 := (func() Obj {
+tmp16501 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16496)
+return PrimTail(tmp16500)
 }
-__typedArg0 := tmp16496
+__typedArg0 := tmp16500
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16498 := (func() Obj {
+tmp16502 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16497)
+return PrimHead(tmp16501)
 }
-__typedArg0 := tmp16497
+__typedArg0 := tmp16501
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16499 := Call(__e, PrimFunc(symshen_4curry), tmp16498)
+tmp16503 := Call(__e, PrimFunc(symshen_4curry), tmp16502)
 
 
 if PrimFunc(symshen_4unmark_1custom_1pattern) == __self {
-__self1 = tmp16499
+__self1 = tmp16503
 __e.Tick()
 goto __selftop
 }
-__e.TailApply(PrimFunc(symshen_4unmark_1custom_1pattern), tmp16499)
+__e.TailApply(PrimFunc(symshen_4unmark_1custom_1pattern), tmp16503)
 return
 
 
 } else {
-tmp16505 := (func() Obj {
+tmp16509 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5435)
 }
@@ -16028,8 +16080,8 @@ __typedArg0 := V5435
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp16505 {
-tmp16500 := (func() Obj {
+if True == tmp16509 {
+tmp16504 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5435)
 }
@@ -16037,10 +16089,10 @@ __typedArg0 := V5435
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16501 := Call(__e, PrimFunc(symshen_4unmark_1custom_1pattern), tmp16500)
+tmp16505 := Call(__e, PrimFunc(symshen_4unmark_1custom_1pattern), tmp16504)
 
 
-tmp16502 := (func() Obj {
+tmp16506 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5435)
 }
@@ -16048,15 +16100,15 @@ __typedArg0 := V5435
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16503 := Call(__e, PrimFunc(symshen_4unmark_1custom_1pattern), tmp16502)
+tmp16507 := Call(__e, PrimFunc(symshen_4unmark_1custom_1pattern), tmp16506)
 
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16501, tmp16503)
+return PrimCons(tmp16505, tmp16507)
 }
-__typedArg0 := tmp16501
-__typedArg1 := tmp16503
+__typedArg0 := tmp16505
+__typedArg1 := tmp16507
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
@@ -16073,15 +16125,15 @@ return
 
 }, 1)
 
-tmp16532 := Call(__e, ns2_1set, symshen_4unmark_1custom_1pattern, tmp16495)
+tmp16536 := Call(__e, ns2_1set, symshen_4unmark_1custom_1pattern, tmp16499)
 
 
-_ = tmp16532
+_ = tmp16536
 
-tmp16533 := MakeNative(func(__e *ControlFlow) {
+tmp16537 := MakeNative(func(__e *ControlFlow) {
 V5436 := __e.Get(1)
 _ = V5436
-tmp16560 := (func() Obj {
+tmp16564 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5436)
 }
@@ -16089,166 +16141,166 @@ __typedArg0 := V5436
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16534 Obj
+var ifres16538 Obj
 
-if True == tmp16560 {
-tmp16535 := Call(__e, PrimFunc(symtail), V5436)
+if True == tmp16564 {
+tmp16539 := Call(__e, PrimFunc(symtail), V5436)
 
 
-let__14347 := tmp16535
+let__14347 := tmp16539
 _ = let__14347
 
-tmp16558 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14347, sym_i)
+tmp16562 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14347, sym_i)
 
 
-var ifres16536 Obj
+var ifres16540 Obj
 
-if True == tmp16558 {
-tmp16537 := Call(__e, PrimFunc(symtail), let__14347)
+if True == tmp16562 {
+tmp16541 := Call(__e, PrimFunc(symtail), let__14347)
 
 
-let__14348 := tmp16537
+let__14348 := tmp16541
 _ = let__14348
 
-tmp16538 := Call(__e, PrimFunc(symshen_4_5signature_6), let__14348)
+tmp16542 := Call(__e, PrimFunc(symshen_4_5signature_6), let__14348)
 
 
-let__14349 := tmp16538
+let__14349 := tmp16542
 _ = let__14349
 
-tmp16556 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14349)
-
-
-var ifres16539 Obj
-
-if True == tmp16556 {
-tmp16540 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16539 = tmp16540
-
-
-} else {
-tmp16541 := Call(__e, PrimFunc(symshen_4_5_1out), let__14349)
-
-
-let__14350 := tmp16541
-_ = let__14350
-
-tmp16542 := Call(__e, PrimFunc(symshen_4in_1_6), let__14349)
-
-
-let__14351 := tmp16542
-_ = let__14351
-
-tmp16555 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14351, sym_j)
+tmp16560 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14349)
 
 
 var ifres16543 Obj
 
-if True == tmp16555 {
-tmp16544 := Call(__e, PrimFunc(symtail), let__14351)
+if True == tmp16560 {
+tmp16544 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14352 := tmp16544
+ifres16543 = tmp16544
+
+
+} else {
+tmp16545 := Call(__e, PrimFunc(symshen_4_5_1out), let__14349)
+
+
+let__14350 := tmp16545
+_ = let__14350
+
+tmp16546 := Call(__e, PrimFunc(symshen_4in_1_6), let__14349)
+
+
+let__14351 := tmp16546
+_ = let__14351
+
+tmp16559 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14351, sym_j)
+
+
+var ifres16547 Obj
+
+if True == tmp16559 {
+tmp16548 := Call(__e, PrimFunc(symtail), let__14351)
+
+
+let__14352 := tmp16548
 _ = let__14352
 
-tmp16545 := Call(__e, PrimFunc(symshen_4_5rules_d_6), let__14352)
+tmp16549 := Call(__e, PrimFunc(symshen_4_5rules_d_6), let__14352)
 
 
-let__14353 := tmp16545
+let__14353 := tmp16549
 _ = let__14353
 
-tmp16553 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14353)
+tmp16557 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14353)
 
 
-var ifres16546 Obj
+var ifres16550 Obj
 
-if True == tmp16553 {
-tmp16547 := Call(__e, PrimFunc(symshen_4parse_1failure))
+if True == tmp16557 {
+tmp16551 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16546 = tmp16547
+ifres16550 = tmp16551
 
 
 } else {
-tmp16548 := Call(__e, PrimFunc(symshen_4_5_1out), let__14353)
+tmp16552 := Call(__e, PrimFunc(symshen_4_5_1out), let__14353)
 
 
-let__14354 := tmp16548
+let__14354 := tmp16552
 _ = let__14354
 
-tmp16549 := Call(__e, PrimFunc(symshen_4in_1_6), let__14353)
+tmp16553 := Call(__e, PrimFunc(symshen_4in_1_6), let__14353)
 
 
-let__14355 := tmp16549
+let__14355 := tmp16553
 _ = let__14355
 
-tmp16550 := Call(__e, PrimFunc(symshen_4rectify_1type), let__14350)
+tmp16554 := Call(__e, PrimFunc(symshen_4rectify_1type), let__14350)
 
 
-let__14356 := tmp16550
+let__14356 := tmp16554
 _ = let__14356
 
-tmp16551 := Call(__e, PrimFunc(sym_8p), let__14356, let__14354)
+tmp16555 := Call(__e, PrimFunc(sym_8p), let__14356, let__14354)
 
 
-tmp16552 := Call(__e, PrimFunc(symshen_4comb), let__14355, tmp16551)
+tmp16556 := Call(__e, PrimFunc(symshen_4comb), let__14355, tmp16555)
 
 
-ifres16546 = tmp16552
+ifres16550 = tmp16556
 
 
 }
 
-ifres16543 = ifres16546
+ifres16547 = ifres16550
 
 
 } else {
-tmp16554 := Call(__e, PrimFunc(symshen_4parse_1failure))
+tmp16558 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16543 = tmp16554
-
-
-}
-
-ifres16539 = ifres16543
+ifres16547 = tmp16558
 
 
 }
 
-ifres16536 = ifres16539
+ifres16543 = ifres16547
+
+
+}
+
+ifres16540 = ifres16543
 
 
 } else {
-tmp16557 := Call(__e, PrimFunc(symshen_4parse_1failure))
+tmp16561 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16536 = tmp16557
+ifres16540 = tmp16561
 
 
 }
 
-ifres16534 = ifres16536
+ifres16538 = ifres16540
 
 
 } else {
-tmp16559 := Call(__e, PrimFunc(symshen_4parse_1failure))
+tmp16563 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16534 = tmp16559
+ifres16538 = tmp16563
 
 
 }
 
-let__14346 := ifres16534
+let__14346 := ifres16538
 _ = let__14346
 
-tmp16562 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14346)
+tmp16566 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14346)
 
 
-if True == tmp16562 {
+if True == tmp16566 {
 __e.TailApply(PrimFunc(symshen_4parse_1failure))
 return
 } else {
@@ -16259,35 +16311,35 @@ return
 
 }, 1)
 
-tmp16563 := Call(__e, ns2_1set, symshen_4_5sig_drules_6, tmp16533)
+tmp16567 := Call(__e, ns2_1set, symshen_4_5sig_drules_6, tmp16537)
 
 
-_ = tmp16563
+_ = tmp16567
 
-tmp16564 := MakeNative(func(__e *ControlFlow) {
+tmp16568 := MakeNative(func(__e *ControlFlow) {
 V5448 := __e.Get(1)
 _ = V5448
-tmp16565 := Call(__e, PrimFunc(symshen_4extract_1vars), V5448)
+tmp16569 := Call(__e, PrimFunc(symshen_4extract_1vars), V5448)
 
 
-let__14357 := tmp16565
+let__14357 := tmp16569
 _ = let__14357
 
-tmp16566 := MakeNative(func(__e *ControlFlow) {
+tmp16570 := MakeNative(func(__e *ControlFlow) {
 Z5451 := __e.Get(1)
 _ = Z5451
-tmp16567 := Call(__e, PrimFunc(symconcat), sym_e, Z5451)
+tmp16571 := Call(__e, PrimFunc(symconcat), sym_e, Z5451)
 
 
-tmp16568 := Call(__e, PrimFunc(symshen_4freshterm), tmp16567)
+tmp16572 := Call(__e, PrimFunc(symshen_4freshterm), tmp16571)
 
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(Z5451, tmp16568)
+return PrimCons(Z5451, tmp16572)
 }
 __typedArg0 := Z5451
-__typedArg1 := tmp16568
+__typedArg1 := tmp16572
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
@@ -16295,10 +16347,10 @@ return
 
 }, 1)
 
-tmp16569 := Call(__e, PrimFunc(symmap), tmp16566, let__14357)
+tmp16573 := Call(__e, PrimFunc(symmap), tmp16570, let__14357)
 
 
-let__14358 := tmp16569
+let__14358 := tmp16573
 _ = let__14358
 
 __e.TailApply(PrimFunc(symshen_4freshen_1type), let__14358, V5448)
@@ -16307,12 +16359,12 @@ return
 
 }, 1)
 
-tmp16570 := Call(__e, ns2_1set, symshen_4freshen_1sig, tmp16564)
+tmp16574 := Call(__e, ns2_1set, symshen_4freshen_1sig, tmp16568)
 
 
-_ = tmp16570
+_ = tmp16574
 
-tmp16571 := MakeNative(func(__e *ControlFlow) {
+tmp16575 := MakeNative(func(__e *ControlFlow) {
 __self := __e.Get(0)
 __self1 := __e.Get(1)
 __self2 := __e.Get(2)
@@ -16321,7 +16373,7 @@ V5452 := __self1
 _ = V5452
 V5453 := __self2
 _ = V5453
-tmp16585 := (func() Obj {
+tmp16589 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(Nil, V5452)
 }
@@ -16330,11 +16382,11 @@ __typedArg1 := V5452
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16585 {
+if True == tmp16589 {
 __e.Return(V5453)
 return
 } else {
-tmp16583 := (func() Obj {
+tmp16587 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5452)
 }
@@ -16342,10 +16394,10 @@ __typedArg0 := V5452
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16579 Obj
+var ifres16583 Obj
 
-if True == tmp16583 {
-tmp16581 := (func() Obj {
+if True == tmp16587 {
+tmp16585 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5452)
 }
@@ -16353,37 +16405,37 @@ __typedArg0 := V5452
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16582 := (func() Obj {
+tmp16586 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16581)
+return PrimIsPair(tmp16585)
 }
-__typedArg0 := tmp16581
+__typedArg0 := tmp16585
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16580 Obj
+var ifres16584 Obj
 
-if True == tmp16582 {
-ifres16580 = True
+if True == tmp16586 {
+ifres16584 = True
 
 
 } else {
-ifres16580 = False
+ifres16584 = False
 
 
 }
 
-ifres16579 = ifres16580
+ifres16583 = ifres16584
 
 
 } else {
-ifres16579 = False
+ifres16583 = False
 
 
 }
 
-if True == ifres16579 {
-tmp16572 := (func() Obj {
+if True == ifres16583 {
+tmp16576 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5452)
 }
@@ -16391,7 +16443,7 @@ __typedArg0 := V5452
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16573 := (func() Obj {
+tmp16577 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5452)
 }
@@ -16399,15 +16451,15 @@ __typedArg0 := V5452
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16574 := (func() Obj {
+tmp16578 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16573)
+return PrimTail(tmp16577)
 }
-__typedArg0 := tmp16573
+__typedArg0 := tmp16577
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16575 := (func() Obj {
+tmp16579 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5452)
 }
@@ -16415,23 +16467,23 @@ __typedArg0 := V5452
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16576 := (func() Obj {
+tmp16580 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16575)
+return PrimHead(tmp16579)
 }
-__typedArg0 := tmp16575
+__typedArg0 := tmp16579
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16577 := Call(__e, PrimFunc(symsubst), tmp16574, tmp16576, V5453)
+tmp16581 := Call(__e, PrimFunc(symsubst), tmp16578, tmp16580, V5453)
 
 
 if PrimFunc(symshen_4freshen_1type) == __self {
-__self1, __self2 = tmp16572, tmp16577
+__self1, __self2 = tmp16576, tmp16581
 __e.Tick()
 goto __selftop
 }
-__e.TailApply(PrimFunc(symshen_4freshen_1type), tmp16572, tmp16577)
+__e.TailApply(PrimFunc(symshen_4freshen_1type), tmp16576, tmp16581)
 return
 
 
@@ -16446,77 +16498,77 @@ return
 
 }, 2)
 
-tmp16586 := Call(__e, ns2_1set, symshen_4freshen_1type, tmp16571)
+tmp16590 := Call(__e, ns2_1set, symshen_4freshen_1type, tmp16575)
 
 
-_ = tmp16586
+_ = tmp16590
 
-tmp16587 := MakeNative(func(__e *ControlFlow) {
+tmp16591 := MakeNative(func(__e *ControlFlow) {
 V5454 := __e.Get(1)
 _ = V5454
-tmp16588 := Call(__e, PrimFunc(symshen_4_5rule_d_6), V5454)
+tmp16592 := Call(__e, PrimFunc(symshen_4_5rule_d_6), V5454)
 
 
-let__14360 := tmp16588
+let__14360 := tmp16592
 _ = let__14360
 
-tmp16601 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14360)
+tmp16605 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14360)
 
 
-var ifres16589 Obj
+var ifres16593 Obj
 
-if True == tmp16601 {
-tmp16590 := Call(__e, PrimFunc(symshen_4parse_1failure))
+if True == tmp16605 {
+tmp16594 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16589 = tmp16590
+ifres16593 = tmp16594
 
 
 } else {
-tmp16591 := Call(__e, PrimFunc(symshen_4_5_1out), let__14360)
+tmp16595 := Call(__e, PrimFunc(symshen_4_5_1out), let__14360)
 
 
-let__14361 := tmp16591
+let__14361 := tmp16595
 _ = let__14361
 
-tmp16592 := Call(__e, PrimFunc(symshen_4in_1_6), let__14360)
+tmp16596 := Call(__e, PrimFunc(symshen_4in_1_6), let__14360)
 
 
-let__14362 := tmp16592
+let__14362 := tmp16596
 _ = let__14362
 
-tmp16593 := Call(__e, PrimFunc(symshen_4_5rules_d_6), let__14362)
+tmp16597 := Call(__e, PrimFunc(symshen_4_5rules_d_6), let__14362)
 
 
-let__14363 := tmp16593
+let__14363 := tmp16597
 _ = let__14363
 
-tmp16600 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14363)
+tmp16604 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14363)
 
 
-var ifres16594 Obj
+var ifres16598 Obj
 
-if True == tmp16600 {
-tmp16595 := Call(__e, PrimFunc(symshen_4parse_1failure))
+if True == tmp16604 {
+tmp16599 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16594 = tmp16595
+ifres16598 = tmp16599
 
 
 } else {
-tmp16596 := Call(__e, PrimFunc(symshen_4_5_1out), let__14363)
+tmp16600 := Call(__e, PrimFunc(symshen_4_5_1out), let__14363)
 
 
-let__14364 := tmp16596
+let__14364 := tmp16600
 _ = let__14364
 
-tmp16597 := Call(__e, PrimFunc(symshen_4in_1_6), let__14363)
+tmp16601 := Call(__e, PrimFunc(symshen_4in_1_6), let__14363)
 
 
-let__14365 := tmp16597
+let__14365 := tmp16601
 _ = let__14365
 
-tmp16598 := (func() Obj {
+tmp16602 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14361, let__14364)
 }
@@ -16525,58 +16577,58 @@ __typedArg1 := let__14364
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16599 := Call(__e, PrimFunc(symshen_4comb), let__14365, tmp16598)
+tmp16603 := Call(__e, PrimFunc(symshen_4comb), let__14365, tmp16602)
 
 
-ifres16594 = tmp16599
-
-
-}
-
-ifres16589 = ifres16594
+ifres16598 = tmp16603
 
 
 }
 
-let__14359 := ifres16589
+ifres16593 = ifres16598
+
+
+}
+
+let__14359 := ifres16593
 _ = let__14359
 
-tmp16613 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14359)
+tmp16617 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14359)
 
 
-if True == tmp16613 {
-tmp16602 := Call(__e, PrimFunc(symshen_4_5rule_d_6), V5454)
+if True == tmp16617 {
+tmp16606 := Call(__e, PrimFunc(symshen_4_5rule_d_6), V5454)
 
 
-let__14367 := tmp16602
+let__14367 := tmp16606
 _ = let__14367
 
-tmp16609 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14367)
+tmp16613 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14367)
 
 
-var ifres16603 Obj
+var ifres16607 Obj
 
-if True == tmp16609 {
-tmp16604 := Call(__e, PrimFunc(symshen_4parse_1failure))
+if True == tmp16613 {
+tmp16608 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16603 = tmp16604
+ifres16607 = tmp16608
 
 
 } else {
-tmp16605 := Call(__e, PrimFunc(symshen_4_5_1out), let__14367)
+tmp16609 := Call(__e, PrimFunc(symshen_4_5_1out), let__14367)
 
 
-let__14368 := tmp16605
+let__14368 := tmp16609
 _ = let__14368
 
-tmp16606 := Call(__e, PrimFunc(symshen_4in_1_6), let__14367)
+tmp16610 := Call(__e, PrimFunc(symshen_4in_1_6), let__14367)
 
 
-let__14369 := tmp16606
+let__14369 := tmp16610
 _ = let__14369
 
-tmp16607 := (func() Obj {
+tmp16611 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14368, Nil)
 }
@@ -16585,21 +16637,21 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16608 := Call(__e, PrimFunc(symshen_4comb), let__14369, tmp16607)
+tmp16612 := Call(__e, PrimFunc(symshen_4comb), let__14369, tmp16611)
 
 
-ifres16603 = tmp16608
+ifres16607 = tmp16612
 
 
 }
 
-let__14366 := ifres16603
+let__14366 := ifres16607
 _ = let__14366
 
-tmp16611 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14366)
+tmp16615 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14366)
 
 
-if True == tmp16611 {
+if True == tmp16615 {
 __e.TailApply(PrimFunc(symshen_4parse_1failure))
 return
 } else {
@@ -16616,58 +16668,58 @@ return
 
 }, 1)
 
-tmp16614 := Call(__e, ns2_1set, symshen_4_5rules_d_6, tmp16587)
+tmp16618 := Call(__e, ns2_1set, symshen_4_5rules_d_6, tmp16591)
 
 
-_ = tmp16614
+_ = tmp16618
 
-tmp16615 := MakeNative(func(__e *ControlFlow) {
+tmp16619 := MakeNative(func(__e *ControlFlow) {
 V5466 := __e.Get(1)
 _ = V5466
-tmp16616 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
+tmp16620 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
 
 
-let__14371 := tmp16616
+let__14371 := tmp16620
 _ = let__14371
 
-tmp16644 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14371)
-
-
-var ifres16617 Obj
-
-if True == tmp16644 {
-tmp16618 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16617 = tmp16618
-
-
-} else {
-tmp16619 := Call(__e, PrimFunc(symshen_4_5_1out), let__14371)
-
-
-let__14372 := tmp16619
-_ = let__14372
-
-tmp16620 := Call(__e, PrimFunc(symshen_4in_1_6), let__14371)
-
-
-let__14373 := tmp16620
-_ = let__14373
-
-tmp16643 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14373, sym_1_6)
+tmp16648 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14371)
 
 
 var ifres16621 Obj
 
-if True == tmp16643 {
-tmp16622 := Call(__e, PrimFunc(symtail), let__14373)
+if True == tmp16648 {
+tmp16622 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14374 := tmp16622
+ifres16621 = tmp16622
+
+
+} else {
+tmp16623 := Call(__e, PrimFunc(symshen_4_5_1out), let__14371)
+
+
+let__14372 := tmp16623
+_ = let__14372
+
+tmp16624 := Call(__e, PrimFunc(symshen_4in_1_6), let__14371)
+
+
+let__14373 := tmp16624
+_ = let__14373
+
+tmp16647 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14373, sym_1_6)
+
+
+var ifres16625 Obj
+
+if True == tmp16647 {
+tmp16626 := Call(__e, PrimFunc(symtail), let__14373)
+
+
+let__14374 := tmp16626
 _ = let__14374
 
-tmp16641 := (func() Obj {
+tmp16645 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14374)
 }
@@ -16675,34 +16727,34 @@ __typedArg0 := let__14374
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16623 Obj
+var ifres16627 Obj
 
-if True == tmp16641 {
-tmp16624 := Call(__e, PrimFunc(symhead), let__14374)
+if True == tmp16645 {
+tmp16628 := Call(__e, PrimFunc(symhead), let__14374)
 
 
-let__14375 := tmp16624
+let__14375 := tmp16628
 _ = let__14375
 
-tmp16625 := Call(__e, PrimFunc(symtail), let__14374)
+tmp16629 := Call(__e, PrimFunc(symtail), let__14374)
 
 
-let__14376 := tmp16625
+let__14376 := tmp16629
 _ = let__14376
 
-tmp16639 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14376, symwhere)
+tmp16643 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14376, symwhere)
 
 
-var ifres16626 Obj
+var ifres16630 Obj
 
-if True == tmp16639 {
-tmp16627 := Call(__e, PrimFunc(symtail), let__14376)
+if True == tmp16643 {
+tmp16631 := Call(__e, PrimFunc(symtail), let__14376)
 
 
-let__14377 := tmp16627
+let__14377 := tmp16631
 _ = let__14377
 
-tmp16637 := (func() Obj {
+tmp16641 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14377)
 }
@@ -16710,22 +16762,22 @@ __typedArg0 := let__14377
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16628 Obj
+var ifres16632 Obj
 
-if True == tmp16637 {
-tmp16629 := Call(__e, PrimFunc(symhead), let__14377)
+if True == tmp16641 {
+tmp16633 := Call(__e, PrimFunc(symhead), let__14377)
 
 
-let__14378 := tmp16629
+let__14378 := tmp16633
 _ = let__14378
 
-tmp16630 := Call(__e, PrimFunc(symtail), let__14377)
+tmp16634 := Call(__e, PrimFunc(symtail), let__14377)
 
 
-let__14379 := tmp16630
+let__14379 := tmp16634
 _ = let__14379
 
-tmp16631 := (func() Obj {
+tmp16635 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14375, Nil)
 }
@@ -16734,134 +16786,134 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16632 := (func() Obj {
+tmp16636 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14378, tmp16631)
+return PrimCons(let__14378, tmp16635)
 }
 __typedArg0 := let__14378
-__typedArg1 := tmp16631
+__typedArg1 := tmp16635
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16633 := (func() Obj {
+tmp16637 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symwhere, tmp16632)
+return PrimCons(symwhere, tmp16636)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16632
+__typedArg1 := tmp16636
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16634 := Call(__e, PrimFunc(sym_8p), let__14372, tmp16633)
+tmp16638 := Call(__e, PrimFunc(sym_8p), let__14372, tmp16637)
 
 
-tmp16635 := Call(__e, PrimFunc(symshen_4comb), let__14379, tmp16634)
+tmp16639 := Call(__e, PrimFunc(symshen_4comb), let__14379, tmp16638)
 
 
-ifres16628 = tmp16635
-
-
-} else {
-tmp16636 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16628 = tmp16636
-
-
-}
-
-ifres16626 = ifres16628
-
-
-} else {
-tmp16638 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16626 = tmp16638
-
-
-}
-
-ifres16623 = ifres16626
+ifres16632 = tmp16639
 
 
 } else {
 tmp16640 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16623 = tmp16640
+ifres16632 = tmp16640
 
 
 }
 
-ifres16621 = ifres16623
+ifres16630 = ifres16632
 
 
 } else {
 tmp16642 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16621 = tmp16642
+ifres16630 = tmp16642
 
 
 }
 
-ifres16617 = ifres16621
-
-
-}
-
-let__14370 := ifres16617
-_ = let__14370
-
-tmp16717 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14370)
-
-
-if True == tmp16717 {
-tmp16645 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
-
-
-let__14381 := tmp16645
-_ = let__14381
-
-tmp16674 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14381)
-
-
-var ifres16646 Obj
-
-if True == tmp16674 {
-tmp16647 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16646 = tmp16647
+ifres16627 = ifres16630
 
 
 } else {
-tmp16648 := Call(__e, PrimFunc(symshen_4_5_1out), let__14381)
+tmp16644 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14382 := tmp16648
-_ = let__14382
-
-tmp16649 := Call(__e, PrimFunc(symshen_4in_1_6), let__14381)
+ifres16627 = tmp16644
 
 
-let__14383 := tmp16649
-_ = let__14383
+}
 
-tmp16673 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14383, sym_5_1)
+ifres16625 = ifres16627
+
+
+} else {
+tmp16646 := Call(__e, PrimFunc(symshen_4parse_1failure))
+
+
+ifres16625 = tmp16646
+
+
+}
+
+ifres16621 = ifres16625
+
+
+}
+
+let__14370 := ifres16621
+_ = let__14370
+
+tmp16721 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14370)
+
+
+if True == tmp16721 {
+tmp16649 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
+
+
+let__14381 := tmp16649
+_ = let__14381
+
+tmp16678 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14381)
 
 
 var ifres16650 Obj
 
-if True == tmp16673 {
-tmp16651 := Call(__e, PrimFunc(symtail), let__14383)
+if True == tmp16678 {
+tmp16651 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14384 := tmp16651
+ifres16650 = tmp16651
+
+
+} else {
+tmp16652 := Call(__e, PrimFunc(symshen_4_5_1out), let__14381)
+
+
+let__14382 := tmp16652
+_ = let__14382
+
+tmp16653 := Call(__e, PrimFunc(symshen_4in_1_6), let__14381)
+
+
+let__14383 := tmp16653
+_ = let__14383
+
+tmp16677 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14383, sym_5_1)
+
+
+var ifres16654 Obj
+
+if True == tmp16677 {
+tmp16655 := Call(__e, PrimFunc(symtail), let__14383)
+
+
+let__14384 := tmp16655
 _ = let__14384
 
-tmp16671 := (func() Obj {
+tmp16675 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14384)
 }
@@ -16869,34 +16921,34 @@ __typedArg0 := let__14384
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16652 Obj
+var ifres16656 Obj
 
-if True == tmp16671 {
-tmp16653 := Call(__e, PrimFunc(symhead), let__14384)
+if True == tmp16675 {
+tmp16657 := Call(__e, PrimFunc(symhead), let__14384)
 
 
-let__14385 := tmp16653
+let__14385 := tmp16657
 _ = let__14385
 
-tmp16654 := Call(__e, PrimFunc(symtail), let__14384)
+tmp16658 := Call(__e, PrimFunc(symtail), let__14384)
 
 
-let__14386 := tmp16654
+let__14386 := tmp16658
 _ = let__14386
 
-tmp16669 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14386, symwhere)
+tmp16673 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14386, symwhere)
 
 
-var ifres16655 Obj
+var ifres16659 Obj
 
-if True == tmp16669 {
-tmp16656 := Call(__e, PrimFunc(symtail), let__14386)
+if True == tmp16673 {
+tmp16660 := Call(__e, PrimFunc(symtail), let__14386)
 
 
-let__14387 := tmp16656
+let__14387 := tmp16660
 _ = let__14387
 
-tmp16667 := (func() Obj {
+tmp16671 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14387)
 }
@@ -16904,22 +16956,22 @@ __typedArg0 := let__14387
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16657 Obj
+var ifres16661 Obj
 
-if True == tmp16667 {
-tmp16658 := Call(__e, PrimFunc(symhead), let__14387)
+if True == tmp16671 {
+tmp16662 := Call(__e, PrimFunc(symhead), let__14387)
 
 
-let__14388 := tmp16658
+let__14388 := tmp16662
 _ = let__14388
 
-tmp16659 := Call(__e, PrimFunc(symtail), let__14387)
+tmp16663 := Call(__e, PrimFunc(symtail), let__14387)
 
 
-let__14389 := tmp16659
+let__14389 := tmp16663
 _ = let__14389
 
-tmp16660 := (func() Obj {
+tmp16664 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14385, Nil)
 }
@@ -16928,137 +16980,137 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16661 := (func() Obj {
+tmp16665 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14388, tmp16660)
+return PrimCons(let__14388, tmp16664)
 }
 __typedArg0 := let__14388
-__typedArg1 := tmp16660
+__typedArg1 := tmp16664
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16662 := (func() Obj {
+tmp16666 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symwhere, tmp16661)
+return PrimCons(symwhere, tmp16665)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16661
+__typedArg1 := tmp16665
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16663 := Call(__e, PrimFunc(symshen_4correct), tmp16662)
+tmp16667 := Call(__e, PrimFunc(symshen_4correct), tmp16666)
 
 
-tmp16664 := Call(__e, PrimFunc(sym_8p), let__14382, tmp16663)
+tmp16668 := Call(__e, PrimFunc(sym_8p), let__14382, tmp16667)
 
 
-tmp16665 := Call(__e, PrimFunc(symshen_4comb), let__14389, tmp16664)
+tmp16669 := Call(__e, PrimFunc(symshen_4comb), let__14389, tmp16668)
 
 
-ifres16657 = tmp16665
-
-
-} else {
-tmp16666 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16657 = tmp16666
-
-
-}
-
-ifres16655 = ifres16657
-
-
-} else {
-tmp16668 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16655 = tmp16668
-
-
-}
-
-ifres16652 = ifres16655
+ifres16661 = tmp16669
 
 
 } else {
 tmp16670 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16652 = tmp16670
+ifres16661 = tmp16670
 
 
 }
 
-ifres16650 = ifres16652
+ifres16659 = ifres16661
 
 
 } else {
 tmp16672 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16650 = tmp16672
+ifres16659 = tmp16672
 
 
 }
 
-ifres16646 = ifres16650
-
-
-}
-
-let__14380 := ifres16646
-_ = let__14380
-
-tmp16715 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14380)
-
-
-if True == tmp16715 {
-tmp16675 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
-
-
-let__14391 := tmp16675
-_ = let__14391
-
-tmp16692 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14391)
-
-
-var ifres16676 Obj
-
-if True == tmp16692 {
-tmp16677 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16676 = tmp16677
+ifres16656 = ifres16659
 
 
 } else {
-tmp16678 := Call(__e, PrimFunc(symshen_4_5_1out), let__14391)
+tmp16674 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14392 := tmp16678
-_ = let__14392
-
-tmp16679 := Call(__e, PrimFunc(symshen_4in_1_6), let__14391)
+ifres16656 = tmp16674
 
 
-let__14393 := tmp16679
-_ = let__14393
+}
 
-tmp16691 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14393, sym_5_1)
+ifres16654 = ifres16656
+
+
+} else {
+tmp16676 := Call(__e, PrimFunc(symshen_4parse_1failure))
+
+
+ifres16654 = tmp16676
+
+
+}
+
+ifres16650 = ifres16654
+
+
+}
+
+let__14380 := ifres16650
+_ = let__14380
+
+tmp16719 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14380)
+
+
+if True == tmp16719 {
+tmp16679 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
+
+
+let__14391 := tmp16679
+_ = let__14391
+
+tmp16696 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14391)
 
 
 var ifres16680 Obj
 
-if True == tmp16691 {
-tmp16681 := Call(__e, PrimFunc(symtail), let__14393)
+if True == tmp16696 {
+tmp16681 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14394 := tmp16681
+ifres16680 = tmp16681
+
+
+} else {
+tmp16682 := Call(__e, PrimFunc(symshen_4_5_1out), let__14391)
+
+
+let__14392 := tmp16682
+_ = let__14392
+
+tmp16683 := Call(__e, PrimFunc(symshen_4in_1_6), let__14391)
+
+
+let__14393 := tmp16683
+_ = let__14393
+
+tmp16695 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14393, sym_5_1)
+
+
+var ifres16684 Obj
+
+if True == tmp16695 {
+tmp16685 := Call(__e, PrimFunc(symtail), let__14393)
+
+
+let__14394 := tmp16685
 _ = let__14394
 
-tmp16689 := (func() Obj {
+tmp16693 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14394)
 }
@@ -17066,110 +17118,110 @@ __typedArg0 := let__14394
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16682 Obj
+var ifres16686 Obj
 
-if True == tmp16689 {
-tmp16683 := Call(__e, PrimFunc(symhead), let__14394)
+if True == tmp16693 {
+tmp16687 := Call(__e, PrimFunc(symhead), let__14394)
 
 
-let__14395 := tmp16683
+let__14395 := tmp16687
 _ = let__14395
 
-tmp16684 := Call(__e, PrimFunc(symtail), let__14394)
+tmp16688 := Call(__e, PrimFunc(symtail), let__14394)
 
 
-let__14396 := tmp16684
+let__14396 := tmp16688
 _ = let__14396
 
-tmp16685 := Call(__e, PrimFunc(symshen_4correct), let__14395)
+tmp16689 := Call(__e, PrimFunc(symshen_4correct), let__14395)
 
 
-tmp16686 := Call(__e, PrimFunc(sym_8p), let__14392, tmp16685)
+tmp16690 := Call(__e, PrimFunc(sym_8p), let__14392, tmp16689)
 
 
-tmp16687 := Call(__e, PrimFunc(symshen_4comb), let__14396, tmp16686)
+tmp16691 := Call(__e, PrimFunc(symshen_4comb), let__14396, tmp16690)
 
 
-ifres16682 = tmp16687
-
-
-} else {
-tmp16688 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16682 = tmp16688
-
-
-}
-
-ifres16680 = ifres16682
+ifres16686 = tmp16691
 
 
 } else {
-tmp16690 := Call(__e, PrimFunc(symshen_4parse_1failure))
+tmp16692 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16680 = tmp16690
-
-
-}
-
-ifres16676 = ifres16680
+ifres16686 = tmp16692
 
 
 }
 
-let__14390 := ifres16676
+ifres16684 = ifres16686
+
+
+} else {
+tmp16694 := Call(__e, PrimFunc(symshen_4parse_1failure))
+
+
+ifres16684 = tmp16694
+
+
+}
+
+ifres16680 = ifres16684
+
+
+}
+
+let__14390 := ifres16680
 _ = let__14390
 
-tmp16713 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14390)
+tmp16717 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14390)
 
 
-if True == tmp16713 {
-tmp16693 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
+if True == tmp16717 {
+tmp16697 := Call(__e, PrimFunc(symshen_4_5patterns_6), V5466)
 
 
-let__14398 := tmp16693
+let__14398 := tmp16697
 _ = let__14398
 
-tmp16709 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14398)
-
-
-var ifres16694 Obj
-
-if True == tmp16709 {
-tmp16695 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16694 = tmp16695
-
-
-} else {
-tmp16696 := Call(__e, PrimFunc(symshen_4_5_1out), let__14398)
-
-
-let__14399 := tmp16696
-_ = let__14399
-
-tmp16697 := Call(__e, PrimFunc(symshen_4in_1_6), let__14398)
-
-
-let__14400 := tmp16697
-_ = let__14400
-
-tmp16708 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14400, sym_1_6)
+tmp16713 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14398)
 
 
 var ifres16698 Obj
 
-if True == tmp16708 {
-tmp16699 := Call(__e, PrimFunc(symtail), let__14400)
+if True == tmp16713 {
+tmp16699 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-let__14401 := tmp16699
+ifres16698 = tmp16699
+
+
+} else {
+tmp16700 := Call(__e, PrimFunc(symshen_4_5_1out), let__14398)
+
+
+let__14399 := tmp16700
+_ = let__14399
+
+tmp16701 := Call(__e, PrimFunc(symshen_4in_1_6), let__14398)
+
+
+let__14400 := tmp16701
+_ = let__14400
+
+tmp16712 := Call(__e, PrimFunc(symshen_4hds_a_2), let__14400, sym_1_6)
+
+
+var ifres16702 Obj
+
+if True == tmp16712 {
+tmp16703 := Call(__e, PrimFunc(symtail), let__14400)
+
+
+let__14401 := tmp16703
 _ = let__14401
 
-tmp16706 := (func() Obj {
+tmp16710 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14401)
 }
@@ -17177,63 +17229,63 @@ __typedArg0 := let__14401
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16700 Obj
+var ifres16704 Obj
 
-if True == tmp16706 {
-tmp16701 := Call(__e, PrimFunc(symhead), let__14401)
+if True == tmp16710 {
+tmp16705 := Call(__e, PrimFunc(symhead), let__14401)
 
 
-let__14402 := tmp16701
+let__14402 := tmp16705
 _ = let__14402
 
-tmp16702 := Call(__e, PrimFunc(symtail), let__14401)
+tmp16706 := Call(__e, PrimFunc(symtail), let__14401)
 
 
-let__14403 := tmp16702
+let__14403 := tmp16706
 _ = let__14403
 
-tmp16703 := Call(__e, PrimFunc(sym_8p), let__14399, let__14402)
+tmp16707 := Call(__e, PrimFunc(sym_8p), let__14399, let__14402)
 
 
-tmp16704 := Call(__e, PrimFunc(symshen_4comb), let__14403, tmp16703)
+tmp16708 := Call(__e, PrimFunc(symshen_4comb), let__14403, tmp16707)
 
 
-ifres16700 = tmp16704
-
-
-} else {
-tmp16705 := Call(__e, PrimFunc(symshen_4parse_1failure))
-
-
-ifres16700 = tmp16705
-
-
-}
-
-ifres16698 = ifres16700
+ifres16704 = tmp16708
 
 
 } else {
-tmp16707 := Call(__e, PrimFunc(symshen_4parse_1failure))
+tmp16709 := Call(__e, PrimFunc(symshen_4parse_1failure))
 
 
-ifres16698 = tmp16707
-
-
-}
-
-ifres16694 = ifres16698
+ifres16704 = tmp16709
 
 
 }
 
-let__14397 := ifres16694
+ifres16702 = ifres16704
+
+
+} else {
+tmp16711 := Call(__e, PrimFunc(symshen_4parse_1failure))
+
+
+ifres16702 = tmp16711
+
+
+}
+
+ifres16698 = ifres16702
+
+
+}
+
+let__14397 := ifres16698
 _ = let__14397
 
-tmp16711 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14397)
+tmp16715 := Call(__e, PrimFunc(symshen_4parse_1failure_2), let__14397)
 
 
-if True == tmp16711 {
+if True == tmp16715 {
 __e.TailApply(PrimFunc(symshen_4parse_1failure))
 return
 } else {
@@ -17262,15 +17314,15 @@ return
 
 }, 1)
 
-tmp16718 := Call(__e, ns2_1set, symshen_4_5rule_d_6, tmp16615)
+tmp16722 := Call(__e, ns2_1set, symshen_4_5rule_d_6, tmp16619)
 
 
-_ = tmp16718
+_ = tmp16722
 
-tmp16719 := MakeNative(func(__e *ControlFlow) {
+tmp16723 := MakeNative(func(__e *ControlFlow) {
 V5501 := __e.Get(1)
 _ = V5501
-tmp16867 := (func() Obj {
+tmp16871 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5501)
 }
@@ -17278,10 +17330,10 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16811 Obj
+var ifres16815 Obj
 
-if True == tmp16867 {
-tmp16865 := (func() Obj {
+if True == tmp16871 {
+tmp16869 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5501)
 }
@@ -17289,19 +17341,19 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16866 := (func() Obj {
+tmp16870 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(symwhere, tmp16865)
+return PrimEqual(symwhere, tmp16869)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16865
+__typedArg1 := tmp16869
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16813 Obj
+var ifres16817 Obj
 
-if True == tmp16866 {
-tmp16863 := (func() Obj {
+if True == tmp16870 {
+tmp16867 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
@@ -17309,17 +17361,44 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16864 := (func() Obj {
+tmp16868 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16863)
+return PrimIsPair(tmp16867)
 }
-__typedArg0 := tmp16863
+__typedArg0 := tmp16867
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16815 Obj
+var ifres16819 Obj
 
-if True == tmp16864 {
+if True == tmp16868 {
+tmp16864 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
+}
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16865 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16864)
+}
+__typedArg0 := tmp16864
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16866 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16865)
+}
+__typedArg0 := tmp16865
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+var ifres16821 Obj
+
+if True == tmp16866 {
 tmp16860 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
@@ -17337,17 +17416,25 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16862 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16861)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16861)
 }
 __typedArg0 := tmp16861
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp16863 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16862)
+}
+__typedArg0 := tmp16862
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16817 Obj
+var ifres16823 Obj
 
-if True == tmp16862 {
-tmp16856 := (func() Obj {
+if True == tmp16863 {
+tmp16855 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
@@ -17355,12 +17442,20 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16857 := (func() Obj {
+tmp16856 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16856)
+return PrimTail(tmp16855)
+}
+__typedArg0 := tmp16855
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16857 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16856)
 }
 __typedArg0 := tmp16856
-return Call(__e, PrimFunc(symtl), __typedArg0)
+return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
 tmp16858 := (func() Obj {
@@ -17372,66 +17467,82 @@ return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
 tmp16859 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16858)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
+return PrimEqual(symfail_1if, tmp16858)
 }
-__typedArg0 := tmp16858
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
+__typedArg0 := symfail_1if
+__typedArg1 := tmp16858
+return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16819 Obj
+var ifres16825 Obj
 
 if True == tmp16859 {
-tmp16851 := (func() Obj {
+tmp16850 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
 __typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16851 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16850)
+}
+__typedArg0 := tmp16850
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16852 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16851)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16851)
 }
 __typedArg0 := tmp16851
-return Call(__e, PrimFunc(symtl), __typedArg0)
+return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
 tmp16853 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16852)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16852)
 }
 __typedArg0 := tmp16852
-return Call(__e, PrimFunc(symhd), __typedArg0)
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16854 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16853)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16853)
 }
 __typedArg0 := tmp16853
-return Call(__e, PrimFunc(symhd), __typedArg0)
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-tmp16855 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(symfail_1if, tmp16854)
-}
-__typedArg0 := symfail_1if
-__typedArg1 := tmp16854
-return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
-})()
+var ifres16827 Obj
 
-var ifres16821 Obj
-
-if True == tmp16855 {
-tmp16846 := (func() Obj {
+if True == tmp16854 {
+tmp16844 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
 __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16845 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16844)
+}
+__typedArg0 := tmp16844
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16846 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16845)
+}
+__typedArg0 := tmp16845
+return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
 tmp16847 := (func() Obj {
@@ -17443,37 +17554,53 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16848 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16847)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16847)
 }
 __typedArg0 := tmp16847
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
-tmp16849 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16848)
-}
-__typedArg0 := tmp16848
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16850 := (func() Obj {
+tmp16849 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16849)
+return PrimIsPair(tmp16848)
 }
-__typedArg0 := tmp16849
+__typedArg0 := tmp16848
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16823 Obj
+var ifres16829 Obj
 
-if True == tmp16850 {
-tmp16840 := (func() Obj {
+if True == tmp16849 {
+tmp16837 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
 __typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16838 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16837)
+}
+__typedArg0 := tmp16837
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16839 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16838)
+}
+__typedArg0 := tmp16838
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp16840 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16839)
+}
+__typedArg0 := tmp16839
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
@@ -17486,40 +17613,25 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16842 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16841)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16841)
 }
 __typedArg0 := tmp16841
-return Call(__e, PrimFunc(symhd), __typedArg0)
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16843 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16842)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
+return PrimEqual(Nil, tmp16842)
 }
-__typedArg0 := tmp16842
-return Call(__e, PrimFunc(symtl), __typedArg0)
+__typedArg0 := Nil
+__typedArg1 := tmp16842
+return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-tmp16844 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16843)
-}
-__typedArg0 := tmp16843
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
+var ifres16831 Obj
 
-tmp16845 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16844)
-}
-__typedArg0 := tmp16844
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-var ifres16825 Obj
-
-if True == tmp16845 {
+if True == tmp16843 {
 tmp16833 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
@@ -17537,85 +17649,67 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16835 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16834)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16834)
 }
 __typedArg0 := tmp16834
-return Call(__e, PrimFunc(symhd), __typedArg0)
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16836 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16835)
-}
-__typedArg0 := tmp16835
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16837 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16836)
-}
-__typedArg0 := tmp16836
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16838 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16837)
-}
-__typedArg0 := tmp16837
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16839 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(Nil, tmp16838)
+return PrimEqual(Nil, tmp16835)
 }
 __typedArg0 := Nil
-__typedArg1 := tmp16838
+__typedArg1 := tmp16835
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16827 Obj
+var ifres16832 Obj
 
-if True == tmp16839 {
-tmp16829 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
+if True == tmp16836 {
+ifres16832 = True
 
-tmp16830 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16829)
-}
-__typedArg0 := tmp16829
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
 
-tmp16831 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16830)
-}
-__typedArg0 := tmp16830
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
+} else {
+ifres16832 = False
 
-tmp16832 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(Nil, tmp16831)
+
 }
-__typedArg0 := Nil
-__typedArg1 := tmp16831
-return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
-})()
+
+ifres16831 = ifres16832
+
+
+} else {
+ifres16831 = False
+
+
+}
+
+var ifres16830 Obj
+
+if True == ifres16831 {
+ifres16830 = True
+
+
+} else {
+ifres16830 = False
+
+
+}
+
+ifres16829 = ifres16830
+
+
+} else {
+ifres16829 = False
+
+
+}
 
 var ifres16828 Obj
 
-if True == tmp16832 {
+if True == ifres16829 {
 ifres16828 = True
 
 
@@ -17760,143 +17854,101 @@ ifres16815 = False
 
 }
 
-var ifres16814 Obj
-
 if True == ifres16815 {
-ifres16814 = True
-
-
-} else {
-ifres16814 = False
-
-
-}
-
-ifres16813 = ifres16814
-
-
-} else {
-ifres16813 = False
-
-
-}
-
-var ifres16812 Obj
-
-if True == ifres16813 {
-ifres16812 = True
-
-
-} else {
-ifres16812 = False
-
-
-}
-
-ifres16811 = ifres16812
-
-
-} else {
-ifres16811 = False
-
-
-}
-
-if True == ifres16811 {
-tmp16720 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16721 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16720)
-}
-__typedArg0 := tmp16720
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
-tmp16722 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16723 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16722)
-}
-__typedArg0 := tmp16722
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
 tmp16724 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16723)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
 }
-__typedArg0 := tmp16723
-return Call(__e, PrimFunc(symhd), __typedArg0)
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16725 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16724)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16724)
 }
 __typedArg0 := tmp16724
-return Call(__e, PrimFunc(symtl), __typedArg0)
+return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
 tmp16726 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16725, Nil)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
 }
-__typedArg0 := tmp16725
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16727 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symnot, tmp16726)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16726)
 }
-__typedArg0 := symnot
-__typedArg1 := tmp16726
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+__typedArg0 := tmp16726
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16728 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16727, Nil)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16727)
 }
 __typedArg0 := tmp16727
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
 tmp16729 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16721, tmp16728)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16728)
 }
-__typedArg0 := tmp16721
-__typedArg1 := tmp16728
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+__typedArg0 := tmp16728
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16730 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symand, tmp16729)
+return PrimCons(tmp16729, Nil)
 }
-__typedArg0 := symand
-__typedArg1 := tmp16729
+__typedArg0 := tmp16729
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16731 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(symnot, tmp16730)
+}
+__typedArg0 := symnot
+__typedArg1 := tmp16730
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16732 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16731, Nil)
+}
+__typedArg0 := tmp16731
+__typedArg1 := Nil
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16733 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16725, tmp16732)
+}
+__typedArg0 := tmp16725
+__typedArg1 := tmp16732
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16734 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(symand, tmp16733)
+}
+__typedArg0 := symand
+__typedArg1 := tmp16733
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16735 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
@@ -17904,60 +17956,60 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16732 := (func() Obj {
+tmp16736 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16731)
+return PrimTail(tmp16735)
 }
-__typedArg0 := tmp16731
+__typedArg0 := tmp16735
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16733 := (func() Obj {
+tmp16737 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16732)
+return PrimHead(tmp16736)
 }
-__typedArg0 := tmp16732
+__typedArg0 := tmp16736
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16734 := (func() Obj {
+tmp16738 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16733)
+return PrimTail(tmp16737)
 }
-__typedArg0 := tmp16733
+__typedArg0 := tmp16737
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16735 := (func() Obj {
+tmp16739 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16734)
+return PrimTail(tmp16738)
+}
+__typedArg0 := tmp16738
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16740 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16734, tmp16739)
 }
 __typedArg0 := tmp16734
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16736 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16730, tmp16735)
-}
-__typedArg0 := tmp16730
-__typedArg1 := tmp16735
+__typedArg1 := tmp16739
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symwhere, tmp16736)
+return PrimCons(symwhere, tmp16740)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16736
+__typedArg1 := tmp16740
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
 
 
 } else {
-tmp16809 := (func() Obj {
+tmp16813 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5501)
 }
@@ -17965,10 +18017,10 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16790 Obj
+var ifres16794 Obj
 
-if True == tmp16809 {
-tmp16807 := (func() Obj {
+if True == tmp16813 {
+tmp16811 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5501)
 }
@@ -17976,19 +18028,19 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16808 := (func() Obj {
+tmp16812 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(symwhere, tmp16807)
+return PrimEqual(symwhere, tmp16811)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16807
+__typedArg1 := tmp16811
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16792 Obj
+var ifres16796 Obj
 
-if True == tmp16808 {
-tmp16805 := (func() Obj {
+if True == tmp16812 {
+tmp16809 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
@@ -17996,17 +18048,44 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16806 := (func() Obj {
+tmp16810 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16805)
+return PrimIsPair(tmp16809)
 }
-__typedArg0 := tmp16805
+__typedArg0 := tmp16809
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16794 Obj
+var ifres16798 Obj
 
-if True == tmp16806 {
+if True == tmp16810 {
+tmp16806 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
+}
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16807 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16806)
+}
+__typedArg0 := tmp16806
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16808 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16807)
+}
+__typedArg0 := tmp16807
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+var ifres16800 Obj
+
+if True == tmp16808 {
 tmp16802 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
@@ -18024,52 +18103,67 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16804 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16803)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16803)
 }
 __typedArg0 := tmp16803
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-var ifres16796 Obj
-
-if True == tmp16804 {
-tmp16798 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16799 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16798)
-}
-__typedArg0 := tmp16798
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16800 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16799)
-}
-__typedArg0 := tmp16799
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16801 := (func() Obj {
+tmp16805 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(Nil, tmp16800)
+return PrimEqual(Nil, tmp16804)
 }
 __typedArg0 := Nil
-__typedArg1 := tmp16800
+__typedArg1 := tmp16804
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+var ifres16801 Obj
+
+if True == tmp16805 {
+ifres16801 = True
+
+
+} else {
+ifres16801 = False
+
+
+}
+
+ifres16800 = ifres16801
+
+
+} else {
+ifres16800 = False
+
+
+}
+
+var ifres16799 Obj
+
+if True == ifres16800 {
+ifres16799 = True
+
+
+} else {
+ifres16799 = False
+
+
+}
+
+ifres16798 = ifres16799
+
+
+} else {
+ifres16798 = False
+
+
+}
+
 var ifres16797 Obj
 
-if True == tmp16801 {
+if True == ifres16798 {
 ifres16797 = True
 
 
@@ -18109,90 +18203,48 @@ ifres16794 = False
 
 }
 
-var ifres16793 Obj
-
 if True == ifres16794 {
-ifres16793 = True
-
-
-} else {
-ifres16793 = False
-
-
-}
-
-ifres16792 = ifres16793
-
-
-} else {
-ifres16792 = False
-
-
-}
-
-var ifres16791 Obj
-
-if True == ifres16792 {
-ifres16791 = True
-
-
-} else {
-ifres16791 = False
-
-
-}
-
-ifres16790 = ifres16791
-
-
-} else {
-ifres16790 = False
-
-
-}
-
-if True == ifres16790 {
-tmp16737 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16738 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16737)
-}
-__typedArg0 := tmp16737
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
-tmp16739 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16740 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16739)
-}
-__typedArg0 := tmp16739
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
 tmp16741 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16740)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
 }
-__typedArg0 := tmp16740
-return Call(__e, PrimFunc(symhd), __typedArg0)
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16742 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16741)
+}
+__typedArg0 := tmp16741
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp16743 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
+}
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16744 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16743)
+}
+__typedArg0 := tmp16743
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16745 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(tmp16744)
+}
+__typedArg0 := tmp16744
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp16746 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(symfail, Nil)
 }
@@ -18201,79 +18253,79 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16743 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16742, Nil)
-}
-__typedArg0 := tmp16742
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16744 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16741, tmp16743)
-}
-__typedArg0 := tmp16741
-__typedArg1 := tmp16743
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16745 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(sym_a_a, tmp16744)
-}
-__typedArg0 := sym_a_a
-__typedArg1 := tmp16744
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16746 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16745, Nil)
-}
-__typedArg0 := tmp16745
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
 tmp16747 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symnot, tmp16746)
+return PrimCons(tmp16746, Nil)
 }
-__typedArg0 := symnot
-__typedArg1 := tmp16746
+__typedArg0 := tmp16746
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16748 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16747, Nil)
+return PrimCons(tmp16745, tmp16747)
 }
-__typedArg0 := tmp16747
-__typedArg1 := Nil
+__typedArg0 := tmp16745
+__typedArg1 := tmp16747
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16749 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16738, tmp16748)
+return PrimCons(sym_a_a, tmp16748)
 }
-__typedArg0 := tmp16738
+__typedArg0 := sym_a_a
 __typedArg1 := tmp16748
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16750 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symand, tmp16749)
+return PrimCons(tmp16749, Nil)
 }
-__typedArg0 := symand
-__typedArg1 := tmp16749
+__typedArg0 := tmp16749
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16751 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(symnot, tmp16750)
+}
+__typedArg0 := symnot
+__typedArg1 := tmp16750
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16752 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16751, Nil)
+}
+__typedArg0 := tmp16751
+__typedArg1 := Nil
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16753 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16742, tmp16752)
+}
+__typedArg0 := tmp16742
+__typedArg1 := tmp16752
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16754 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(symand, tmp16753)
+}
+__typedArg0 := symand
+__typedArg1 := tmp16753
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16755 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
@@ -18281,36 +18333,36 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16752 := (func() Obj {
+tmp16756 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16751)
+return PrimTail(tmp16755)
 }
-__typedArg0 := tmp16751
+__typedArg0 := tmp16755
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16753 := (func() Obj {
+tmp16757 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16750, tmp16752)
+return PrimCons(tmp16754, tmp16756)
 }
-__typedArg0 := tmp16750
-__typedArg1 := tmp16752
+__typedArg0 := tmp16754
+__typedArg1 := tmp16756
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symwhere, tmp16753)
+return PrimCons(symwhere, tmp16757)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16753
+__typedArg1 := tmp16757
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
 
 
 } else {
-tmp16788 := (func() Obj {
+tmp16792 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5501)
 }
@@ -18318,10 +18370,10 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16769 Obj
+var ifres16773 Obj
 
-if True == tmp16788 {
-tmp16786 := (func() Obj {
+if True == tmp16792 {
+tmp16790 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5501)
 }
@@ -18329,19 +18381,19 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16787 := (func() Obj {
+tmp16791 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(symfail_1if, tmp16786)
+return PrimEqual(symfail_1if, tmp16790)
 }
 __typedArg0 := symfail_1if
-__typedArg1 := tmp16786
+__typedArg1 := tmp16790
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16771 Obj
+var ifres16775 Obj
 
-if True == tmp16787 {
-tmp16784 := (func() Obj {
+if True == tmp16791 {
+tmp16788 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
 }
@@ -18349,17 +18401,44 @@ __typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16785 := (func() Obj {
+tmp16789 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16784)
+return PrimIsPair(tmp16788)
 }
-__typedArg0 := tmp16784
+__typedArg0 := tmp16788
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16773 Obj
+var ifres16777 Obj
 
-if True == tmp16785 {
+if True == tmp16789 {
+tmp16785 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
+}
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16786 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16785)
+}
+__typedArg0 := tmp16785
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16787 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(tmp16786)
+}
+__typedArg0 := tmp16786
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+var ifres16779 Obj
+
+if True == tmp16787 {
 tmp16781 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5501)
@@ -18377,52 +18456,67 @@ return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16783 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16782)
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16782)
 }
 __typedArg0 := tmp16782
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-var ifres16775 Obj
-
-if True == tmp16783 {
-tmp16777 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16778 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16777)
-}
-__typedArg0 := tmp16777
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16779 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16778)
-}
-__typedArg0 := tmp16778
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16780 := (func() Obj {
+tmp16784 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(Nil, tmp16779)
+return PrimEqual(Nil, tmp16783)
 }
 __typedArg0 := Nil
-__typedArg1 := tmp16779
+__typedArg1 := tmp16783
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+var ifres16780 Obj
+
+if True == tmp16784 {
+ifres16780 = True
+
+
+} else {
+ifres16780 = False
+
+
+}
+
+ifres16779 = ifres16780
+
+
+} else {
+ifres16779 = False
+
+
+}
+
+var ifres16778 Obj
+
+if True == ifres16779 {
+ifres16778 = True
+
+
+} else {
+ifres16778 = False
+
+
+}
+
+ifres16777 = ifres16778
+
+
+} else {
+ifres16777 = False
+
+
+}
+
 var ifres16776 Obj
 
-if True == tmp16780 {
+if True == ifres16777 {
 ifres16776 = True
 
 
@@ -18462,113 +18556,71 @@ ifres16773 = False
 
 }
 
-var ifres16772 Obj
-
 if True == ifres16773 {
-ifres16772 = True
-
-
-} else {
-ifres16772 = False
-
-
-}
-
-ifres16771 = ifres16772
-
-
-} else {
-ifres16771 = False
-
-
-}
-
-var ifres16770 Obj
-
-if True == ifres16771 {
-ifres16770 = True
-
-
-} else {
-ifres16770 = False
-
-
-}
-
-ifres16769 = ifres16770
-
-
-} else {
-ifres16769 = False
-
-
-}
-
-if True == ifres16769 {
-tmp16754 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp16755 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16754, Nil)
-}
-__typedArg0 := tmp16754
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16756 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symnot, tmp16755)
-}
-__typedArg0 := symnot
-__typedArg1 := tmp16755
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16757 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5501)
-}
-__typedArg0 := V5501
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
 tmp16758 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16757)
+return PrimTail(V5501)
 }
-__typedArg0 := tmp16757
+__typedArg0 := V5501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
 tmp16759 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16756, tmp16758)
+return PrimCons(tmp16758, Nil)
 }
-__typedArg0 := tmp16756
-__typedArg1 := tmp16758
+__typedArg0 := tmp16758
+__typedArg1 := Nil
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16760 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(symnot, tmp16759)
+}
+__typedArg0 := symnot
+__typedArg1 := tmp16759
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16761 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5501)
+}
+__typedArg0 := V5501
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16762 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(tmp16761)
+}
+__typedArg0 := tmp16761
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp16763 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16760, tmp16762)
+}
+__typedArg0 := tmp16760
+__typedArg1 := tmp16762
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symwhere, tmp16759)
+return PrimCons(symwhere, tmp16763)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16759
+__typedArg1 := tmp16763
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
 
 
 } else {
-tmp16760 := (func() Obj {
+tmp16764 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(symfail, Nil)
 }
@@ -18577,52 +18629,52 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16761 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16760, Nil)
-}
-__typedArg0 := tmp16760
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16762 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(V5501, tmp16761)
-}
-__typedArg0 := V5501
-__typedArg1 := tmp16761
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16763 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(sym_a_a, tmp16762)
-}
-__typedArg0 := sym_a_a
-__typedArg1 := tmp16762
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
-tmp16764 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16763, Nil)
-}
-__typedArg0 := tmp16763
-__typedArg1 := Nil
-return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
-})()
-
 tmp16765 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symnot, tmp16764)
+return PrimCons(tmp16764, Nil)
 }
-__typedArg0 := symnot
-__typedArg1 := tmp16764
+__typedArg0 := tmp16764
+__typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 tmp16766 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(V5501, tmp16765)
+}
+__typedArg0 := V5501
+__typedArg1 := tmp16765
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16767 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(sym_a_a, tmp16766)
+}
+__typedArg0 := sym_a_a
+__typedArg1 := tmp16766
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16768 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(tmp16767, Nil)
+}
+__typedArg0 := tmp16767
+__typedArg1 := Nil
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16769 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
+return PrimCons(symnot, tmp16768)
+}
+__typedArg0 := symnot
+__typedArg1 := tmp16768
+return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
+})()
+
+tmp16770 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(V5501, Nil)
 }
@@ -18631,21 +18683,21 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp16767 := (func() Obj {
+tmp16771 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp16765, tmp16766)
+return PrimCons(tmp16769, tmp16770)
 }
-__typedArg0 := tmp16765
-__typedArg1 := tmp16766
+__typedArg0 := tmp16769
+__typedArg1 := tmp16770
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(symwhere, tmp16767)
+return PrimCons(symwhere, tmp16771)
 }
 __typedArg0 := symwhere
-__typedArg1 := tmp16767
+__typedArg1 := tmp16771
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
@@ -18662,12 +18714,12 @@ return
 
 }, 1)
 
-tmp16868 := Call(__e, ns2_1set, symshen_4correct, tmp16719)
+tmp16872 := Call(__e, ns2_1set, symshen_4correct, tmp16723)
 
 
-_ = tmp16868
+_ = tmp16872
 
-tmp16869 := MakeNative(func(__e *ControlFlow) {
+tmp16873 := MakeNative(func(__e *ControlFlow) {
 V5502 := __e.Get(1)
 _ = V5502
 V5503 := __e.Get(2)
@@ -18697,19 +18749,19 @@ return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })()
 _ = let__14404
 
-tmp16877 := Call(__e, PrimFunc(symshen_4unlocked_2), V5507)
+tmp16881 := Call(__e, PrimFunc(symshen_4unlocked_2), V5507)
 
 
-var ifres16871 Obj
+var ifres16875 Obj
 
-if True == tmp16877 {
-tmp16872 := Call(__e, PrimFunc(symshen_4lazyderef), V5503, V5506)
+if True == tmp16881 {
+tmp16876 := Call(__e, PrimFunc(symshen_4lazyderef), V5503, V5506)
 
 
-let__14406 := tmp16872
+let__14406 := tmp16876
 _ = let__14406
 
-tmp16876 := (func() Obj {
+tmp16880 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14406, Nil)
 }
@@ -18718,39 +18770,39 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16873 Obj
+var ifres16877 Obj
 
-if True == tmp16876 {
-tmp16874 := Call(__e, PrimFunc(symshen_4incinfs))
-
-
-_ = tmp16874
-
-tmp16875 := Call(__e, PrimFunc(symthaw), V5509)
+if True == tmp16880 {
+tmp16878 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-ifres16873 = tmp16875
+_ = tmp16878
+
+tmp16879 := Call(__e, PrimFunc(symthaw), V5509)
+
+
+ifres16877 = tmp16879
 
 
 } else {
-ifres16873 = False
+ifres16877 = False
 
 
 }
 
-ifres16871 = ifres16873
+ifres16875 = ifres16877
 
 
 } else {
-ifres16871 = False
+ifres16875 = False
 
 
 }
 
-let__14405 := ifres16871
+let__14405 := ifres16875
 _ = let__14405
 
-tmp16902 := (func() Obj {
+tmp16906 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14405, False)
 }
@@ -18759,20 +18811,20 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+if True == tmp16906 {
+tmp16902 := Call(__e, PrimFunc(symshen_4unlocked_2), V5507)
+
+
+var ifres16882 Obj
+
 if True == tmp16902 {
-tmp16898 := Call(__e, PrimFunc(symshen_4unlocked_2), V5507)
+tmp16883 := Call(__e, PrimFunc(symshen_4lazyderef), V5503, V5506)
 
 
-var ifres16878 Obj
-
-if True == tmp16898 {
-tmp16879 := Call(__e, PrimFunc(symshen_4lazyderef), V5503, V5506)
-
-
-let__14408 := tmp16879
+let__14408 := tmp16883
 _ = let__14408
 
-tmp16897 := (func() Obj {
+tmp16901 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14408)
 }
@@ -18780,10 +18832,10 @@ __typedArg0 := let__14408
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16880 Obj
+var ifres16884 Obj
 
-if True == tmp16897 {
-tmp16881 := (func() Obj {
+if True == tmp16901 {
+tmp16885 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14408)
 }
@@ -18791,10 +18843,10 @@ __typedArg0 := let__14408
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14409 := tmp16881
+let__14409 := tmp16885
 _ = let__14409
 
-tmp16882 := (func() Obj {
+tmp16886 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14408)
 }
@@ -18802,41 +18854,41 @@ __typedArg0 := let__14408
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14410 := tmp16882
+let__14410 := tmp16886
 _ = let__14410
 
-tmp16883 := Call(__e, PrimFunc(symshen_4newpv), V5506)
+tmp16887 := Call(__e, PrimFunc(symshen_4newpv), V5506)
 
 
-let__14411 := tmp16883
+let__14411 := tmp16887
 _ = let__14411
 
-tmp16884 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16888 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16884
+_ = tmp16888
 
-tmp16885 := Call(__e, PrimFunc(symshen_4deref), let__14409, V5506)
-
-
-tmp16886 := Call(__e, PrimFunc(symshen_4freshen_1rule), tmp16885)
+tmp16889 := Call(__e, PrimFunc(symshen_4deref), let__14409, V5506)
 
 
-tmp16887 := MakeNative(func(__e *ControlFlow) {
-tmp16888 := Call(__e, PrimFunc(symshen_4lazyderef), let__14411, V5506)
+tmp16890 := Call(__e, PrimFunc(symshen_4freshen_1rule), tmp16889)
 
 
-tmp16889 := Call(__e, PrimFunc(symfst), tmp16888)
+tmp16891 := MakeNative(func(__e *ControlFlow) {
+tmp16892 := Call(__e, PrimFunc(symshen_4lazyderef), let__14411, V5506)
 
 
-tmp16890 := Call(__e, PrimFunc(symshen_4lazyderef), let__14411, V5506)
+tmp16893 := Call(__e, PrimFunc(symfst), tmp16892)
 
 
-tmp16891 := Call(__e, PrimFunc(symsnd), tmp16890)
+tmp16894 := Call(__e, PrimFunc(symshen_4lazyderef), let__14411, V5506)
 
 
-tmp16892 := MakeNative(func(__e *ControlFlow) {
-tmp16893 := MakeNative(func(__e *ControlFlow) {
+tmp16895 := Call(__e, PrimFunc(symsnd), tmp16894)
+
+
+tmp16896 := MakeNative(func(__e *ControlFlow) {
+tmp16897 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4t_d_1rules), V5502, let__14410, V5504, (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_7) {
 __typedN0, __typedOK0 := TypedFloat64(V5505)
@@ -18853,46 +18905,46 @@ return
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5506, V5507, let__14404, tmp16893)
+__e.TailApply(PrimFunc(symshen_4cut), V5506, V5507, let__14404, tmp16897)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4t_d_1rule), V5502, V5505, tmp16889, tmp16891, V5504, V5506, V5507, let__14404, tmp16892)
+__e.TailApply(PrimFunc(symshen_4t_d_1rule), V5502, V5505, tmp16893, tmp16895, V5504, V5506, V5507, let__14404, tmp16896)
 return
 
 
 }, 0)
 
-tmp16895 := Call(__e, PrimFunc(symbind), let__14411, tmp16886, V5506, V5507, let__14404, tmp16887)
+tmp16899 := Call(__e, PrimFunc(symbind), let__14411, tmp16890, V5506, V5507, let__14404, tmp16891)
 
 
-tmp16896 := Call(__e, PrimFunc(symshen_4gc), V5506, tmp16895)
+tmp16900 := Call(__e, PrimFunc(symshen_4gc), V5506, tmp16899)
 
 
-ifres16880 = tmp16896
+ifres16884 = tmp16900
 
 
 } else {
-ifres16880 = False
+ifres16884 = False
 
 
 }
 
-ifres16878 = ifres16880
+ifres16882 = ifres16884
 
 
 } else {
-ifres16878 = False
+ifres16882 = False
 
 
 }
 
-let__14407 := ifres16878
+let__14407 := ifres16882
 _ = let__14407
 
-tmp16900 := (func() Obj {
+tmp16904 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14407, False)
 }
@@ -18901,7 +18953,7 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16900 {
+if True == tmp16904 {
 __e.TailApply(PrimFunc(symshen_4unlock), V5507, let__14404)
 return
 } else {
@@ -18918,39 +18970,39 @@ return
 
 }, 8)
 
-tmp16903 := Call(__e, ns2_1set, symshen_4t_d_1rules, tmp16869)
+tmp16907 := Call(__e, ns2_1set, symshen_4t_d_1rules, tmp16873)
 
 
-_ = tmp16903
+_ = tmp16907
 
-tmp16904 := MakeNative(func(__e *ControlFlow) {
+tmp16908 := MakeNative(func(__e *ControlFlow) {
 V5518 := __e.Get(1)
 _ = V5518
-tmp16915 := Call(__e, PrimFunc(symtuple_2), V5518)
+tmp16919 := Call(__e, PrimFunc(symtuple_2), V5518)
 
 
-if True == tmp16915 {
-tmp16905 := Call(__e, PrimFunc(symfst), V5518)
+if True == tmp16919 {
+tmp16909 := Call(__e, PrimFunc(symfst), V5518)
 
 
-tmp16906 := Call(__e, PrimFunc(symshen_4extract_1vars), tmp16905)
+tmp16910 := Call(__e, PrimFunc(symshen_4extract_1vars), tmp16909)
 
 
-let__14412 := tmp16906
+let__14412 := tmp16910
 _ = let__14412
 
-tmp16907 := MakeNative(func(__e *ControlFlow) {
+tmp16911 := MakeNative(func(__e *ControlFlow) {
 Z5521 := __e.Get(1)
 _ = Z5521
-tmp16908 := Call(__e, PrimFunc(symshen_4freshterm), Z5521)
+tmp16912 := Call(__e, PrimFunc(symshen_4freshterm), Z5521)
 
 
 __e.Return((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(Z5521, tmp16908)
+return PrimCons(Z5521, tmp16912)
 }
 __typedArg0 := Z5521
-__typedArg1 := tmp16908
+__typedArg1 := tmp16912
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })())
 return
@@ -18958,25 +19010,25 @@ return
 
 }, 1)
 
-tmp16909 := Call(__e, PrimFunc(symmap), tmp16907, let__14412)
+tmp16913 := Call(__e, PrimFunc(symmap), tmp16911, let__14412)
 
 
-let__14413 := tmp16909
+let__14413 := tmp16913
 _ = let__14413
 
-tmp16910 := Call(__e, PrimFunc(symfst), V5518)
+tmp16914 := Call(__e, PrimFunc(symfst), V5518)
 
 
-tmp16911 := Call(__e, PrimFunc(symshen_4freshen), let__14413, tmp16910)
+tmp16915 := Call(__e, PrimFunc(symshen_4freshen), let__14413, tmp16914)
 
 
-tmp16912 := Call(__e, PrimFunc(symsnd), V5518)
+tmp16916 := Call(__e, PrimFunc(symsnd), V5518)
 
 
-tmp16913 := Call(__e, PrimFunc(symshen_4freshen), let__14413, tmp16912)
+tmp16917 := Call(__e, PrimFunc(symshen_4freshen), let__14413, tmp16916)
 
 
-__e.TailApply(PrimFunc(sym_8p), tmp16911, tmp16913)
+__e.TailApply(PrimFunc(sym_8p), tmp16915, tmp16917)
 return
 
 
@@ -18988,12 +19040,12 @@ return
 
 }, 1)
 
-tmp16916 := Call(__e, ns2_1set, symshen_4freshen_1rule, tmp16904)
+tmp16920 := Call(__e, ns2_1set, symshen_4freshen_1rule, tmp16908)
 
 
-_ = tmp16916
+_ = tmp16920
 
-tmp16917 := MakeNative(func(__e *ControlFlow) {
+tmp16921 := MakeNative(func(__e *ControlFlow) {
 __self := __e.Get(0)
 __self1 := __e.Get(1)
 __self2 := __e.Get(2)
@@ -19002,7 +19054,7 @@ V5522 := __self1
 _ = V5522
 V5523 := __self2
 _ = V5523
-tmp16931 := (func() Obj {
+tmp16935 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(Nil, V5522)
 }
@@ -19011,11 +19063,11 @@ __typedArg1 := V5522
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16931 {
+if True == tmp16935 {
 __e.Return(V5523)
 return
 } else {
-tmp16929 := (func() Obj {
+tmp16933 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5522)
 }
@@ -19023,10 +19075,10 @@ __typedArg0 := V5522
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16925 Obj
+var ifres16929 Obj
 
-if True == tmp16929 {
-tmp16927 := (func() Obj {
+if True == tmp16933 {
+tmp16931 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5522)
 }
@@ -19034,37 +19086,37 @@ __typedArg0 := V5522
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16928 := (func() Obj {
+tmp16932 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp16927)
+return PrimIsPair(tmp16931)
 }
-__typedArg0 := tmp16927
+__typedArg0 := tmp16931
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16926 Obj
+var ifres16930 Obj
 
-if True == tmp16928 {
-ifres16926 = True
+if True == tmp16932 {
+ifres16930 = True
 
 
 } else {
-ifres16926 = False
+ifres16930 = False
 
 
 }
 
-ifres16925 = ifres16926
+ifres16929 = ifres16930
 
 
 } else {
-ifres16925 = False
+ifres16929 = False
 
 
 }
 
-if True == ifres16925 {
-tmp16918 := (func() Obj {
+if True == ifres16929 {
+tmp16922 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5522)
 }
@@ -19072,7 +19124,7 @@ __typedArg0 := V5522
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16919 := (func() Obj {
+tmp16923 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5522)
 }
@@ -19080,15 +19132,15 @@ __typedArg0 := V5522
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16920 := (func() Obj {
+tmp16924 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(tmp16919)
+return PrimHead(tmp16923)
 }
-__typedArg0 := tmp16919
+__typedArg0 := tmp16923
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16921 := (func() Obj {
+tmp16925 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5522)
 }
@@ -19096,23 +19148,23 @@ __typedArg0 := V5522
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16922 := (func() Obj {
+tmp16926 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(tmp16921)
+return PrimTail(tmp16925)
 }
-__typedArg0 := tmp16921
+__typedArg0 := tmp16925
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16923 := Call(__e, PrimFunc(symshen_4beta), tmp16920, tmp16922, V5523)
+tmp16927 := Call(__e, PrimFunc(symshen_4beta), tmp16924, tmp16926, V5523)
 
 
 if PrimFunc(symshen_4freshen) == __self {
-__self1, __self2 = tmp16918, tmp16923
+__self1, __self2 = tmp16922, tmp16927
 __e.Tick()
 goto __selftop
 }
-__e.TailApply(PrimFunc(symshen_4freshen), tmp16918, tmp16923)
+__e.TailApply(PrimFunc(symshen_4freshen), tmp16922, tmp16927)
 return
 
 
@@ -19127,12 +19179,12 @@ return
 
 }, 2)
 
-tmp16932 := Call(__e, ns2_1set, symshen_4freshen, tmp16917)
+tmp16936 := Call(__e, ns2_1set, symshen_4freshen, tmp16921)
 
 
-_ = tmp16932
+_ = tmp16936
 
-tmp16933 := MakeNative(func(__e *ControlFlow) {
+tmp16937 := MakeNative(func(__e *ControlFlow) {
 V5524 := __e.Get(1)
 _ = V5524
 V5525 := __e.Get(2)
@@ -19151,33 +19203,33 @@ V5531 := __e.Get(8)
 _ = V5531
 V5532 := __e.Get(9)
 _ = V5532
-tmp16937 := Call(__e, PrimFunc(symshen_4unlocked_2), V5530)
+tmp16941 := Call(__e, PrimFunc(symshen_4unlocked_2), V5530)
 
 
-var ifres16934 Obj
+var ifres16938 Obj
 
-if True == tmp16937 {
-tmp16935 := Call(__e, PrimFunc(symshen_4incinfs))
-
-
-_ = tmp16935
-
-tmp16936 := Call(__e, PrimFunc(symshen_4t_d_1rule_1h), V5526, V5527, V5528, V5529, V5530, V5531, V5532)
+if True == tmp16941 {
+tmp16939 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-ifres16934 = tmp16936
+_ = tmp16939
+
+tmp16940 := Call(__e, PrimFunc(symshen_4t_d_1rule_1h), V5526, V5527, V5528, V5529, V5530, V5531, V5532)
+
+
+ifres16938 = tmp16940
 
 
 } else {
-ifres16934 = False
+ifres16938 = False
 
 
 }
 
-let__14414 := ifres16934
+let__14414 := ifres16938
 _ = let__14414
 
-tmp16949 := (func() Obj {
+tmp16953 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14414, False)
 }
@@ -19186,70 +19238,70 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16949 {
-tmp16947 := Call(__e, PrimFunc(symshen_4unlocked_2), V5530)
+if True == tmp16953 {
+tmp16951 := Call(__e, PrimFunc(symshen_4unlocked_2), V5530)
 
 
-if True == tmp16947 {
-tmp16938 := Call(__e, PrimFunc(symshen_4newpv), V5529)
+if True == tmp16951 {
+tmp16942 := Call(__e, PrimFunc(symshen_4newpv), V5529)
 
 
-let__14415 := tmp16938
+let__14415 := tmp16942
 _ = let__14415
 
-tmp16939 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16943 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16939
+_ = tmp16943
 
-tmp16940 := Call(__e, PrimFunc(symshen_4app), V5524, MakeString("\n"), symshen_4a)
+tmp16944 := Call(__e, PrimFunc(symshen_4app), V5524, MakeString("\n"), symshen_4a)
 
 
-tmp16942 := Call(__e, PrimFunc(symshen_4app), V5525, (func() Obj {
+tmp16946 := Call(__e, PrimFunc(symshen_4app), V5525, (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcn) {
 __typedS0, __typedOK0 := TypedString(MakeString(" of "))
-__typedS1, __typedOK1 := TypedString(tmp16940)
+__typedS1, __typedOK1 := TypedString(tmp16944)
 if __typedOK0 && __typedOK1 && HasCanonicalPrimitiveBinding(symcn) {
 return TypedMaterializeString((__typedS0 + __typedS1))
 }}
 __typedArg0 := MakeString(" of ")
-__typedArg1 := tmp16940
+__typedArg1 := tmp16944
 return Call(__e, PrimFunc(symcn), __typedArg0, __typedArg1)
 })(), symshen_4a)
 
 
-tmp16944 := (func() Obj {
+tmp16948 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symsimple_1error) {
 return PrimSimpleError((func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcn) {
 __typedS0, __typedOK0 := TypedString(MakeString("type error in rule "))
-__typedS1, __typedOK1 := TypedString(tmp16942)
+__typedS1, __typedOK1 := TypedString(tmp16946)
 if __typedOK0 && __typedOK1 && HasCanonicalPrimitiveBinding(symcn) {
 return TypedMaterializeString((__typedS0 + __typedS1))
 }}
 __typedArg0 := MakeString("type error in rule ")
-__typedArg1 := tmp16942
+__typedArg1 := tmp16946
 return Call(__e, PrimFunc(symcn), __typedArg0, __typedArg1)
 })())
 }
 __typedArg0 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcn) {
 __typedS0, __typedOK0 := TypedString(MakeString("type error in rule "))
-__typedS1, __typedOK1 := TypedString(tmp16942)
+__typedS1, __typedOK1 := TypedString(tmp16946)
 if __typedOK0 && __typedOK1 && HasCanonicalPrimitiveBinding(symcn) {
 return TypedMaterializeString((__typedS0 + __typedS1))
 }}
 __typedArg0 := MakeString("type error in rule ")
-__typedArg1 := tmp16942
+__typedArg1 := tmp16946
 return Call(__e, PrimFunc(symcn), __typedArg0, __typedArg1)
 })()
 return Call(__e, PrimFunc(symsimple_1error), __typedArg0)
 })()
 
-tmp16945 := Call(__e, PrimFunc(symbind), let__14415, tmp16944, V5529, V5530, V5531, V5532)
+tmp16949 := Call(__e, PrimFunc(symbind), let__14415, tmp16948, V5529, V5530, V5531, V5532)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5529, tmp16945)
+__e.TailApply(PrimFunc(symshen_4gc), V5529, tmp16949)
 return
 
 
@@ -19267,12 +19319,12 @@ return
 
 }, 9)
 
-tmp16950 := Call(__e, ns2_1set, symshen_4t_d_1rule, tmp16933)
+tmp16954 := Call(__e, ns2_1set, symshen_4t_d_1rule, tmp16937)
 
 
-_ = tmp16950
+_ = tmp16954
 
-tmp16951 := MakeNative(func(__e *ControlFlow) {
+tmp16955 := MakeNative(func(__e *ControlFlow) {
 V5535 := __e.Get(1)
 _ = V5535
 V5536 := __e.Get(2)
@@ -19300,19 +19352,19 @@ return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })()
 _ = let__14416
 
-tmp16976 := Call(__e, PrimFunc(symshen_4unlocked_2), V5539)
+tmp16980 := Call(__e, PrimFunc(symshen_4unlocked_2), V5539)
 
 
-var ifres16953 Obj
+var ifres16957 Obj
 
-if True == tmp16976 {
-tmp16954 := Call(__e, PrimFunc(symshen_4lazyderef), V5535, V5538)
+if True == tmp16980 {
+tmp16958 := Call(__e, PrimFunc(symshen_4lazyderef), V5535, V5538)
 
 
-let__14418 := tmp16954
+let__14418 := tmp16958
 _ = let__14418
 
-tmp16975 := (func() Obj {
+tmp16979 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14418, Nil)
 }
@@ -19321,16 +19373,16 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16955 Obj
+var ifres16959 Obj
 
-if True == tmp16975 {
-tmp16956 := Call(__e, PrimFunc(symshen_4lazyderef), V5537, V5538)
+if True == tmp16979 {
+tmp16960 := Call(__e, PrimFunc(symshen_4lazyderef), V5537, V5538)
 
 
-let__14419 := tmp16956
+let__14419 := tmp16960
 _ = let__14419
 
-tmp16974 := (func() Obj {
+tmp16978 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14419)
 }
@@ -19338,10 +19390,10 @@ __typedArg0 := let__14419
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16957 Obj
+var ifres16961 Obj
 
-if True == tmp16974 {
-tmp16958 := (func() Obj {
+if True == tmp16978 {
+tmp16962 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14419)
 }
@@ -19349,13 +19401,13 @@ __typedArg0 := let__14419
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp16959 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16958, V5538)
+tmp16963 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16962, V5538)
 
 
-let__14420 := tmp16959
+let__14420 := tmp16963
 _ = let__14420
 
-tmp16973 := (func() Obj {
+tmp16977 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14420, sym_1_1_6)
 }
@@ -19364,10 +19416,10 @@ __typedArg1 := sym_1_1_6
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16960 Obj
+var ifres16964 Obj
 
-if True == tmp16973 {
-tmp16961 := (func() Obj {
+if True == tmp16977 {
+tmp16965 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14419)
 }
@@ -19375,13 +19427,13 @@ __typedArg0 := let__14419
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16962 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16961, V5538)
+tmp16966 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16965, V5538)
 
 
-let__14421 := tmp16962
+let__14421 := tmp16966
 _ = let__14421
 
-tmp16972 := (func() Obj {
+tmp16976 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14421)
 }
@@ -19389,10 +19441,10 @@ __typedArg0 := let__14421
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres16963 Obj
+var ifres16967 Obj
 
-if True == tmp16972 {
-tmp16964 := (func() Obj {
+if True == tmp16976 {
+tmp16968 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14421)
 }
@@ -19400,10 +19452,10 @@ __typedArg0 := let__14421
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14422 := tmp16964
+let__14422 := tmp16968
 _ = let__14422
 
-tmp16965 := (func() Obj {
+tmp16969 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14421)
 }
@@ -19411,13 +19463,13 @@ __typedArg0 := let__14421
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp16966 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16965, V5538)
+tmp16970 := Call(__e, PrimFunc(symshen_4lazyderef), tmp16969, V5538)
 
 
-let__14423 := tmp16966
+let__14423 := tmp16970
 _ = let__14423
 
-tmp16971 := (func() Obj {
+tmp16975 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14423, Nil)
 }
@@ -19426,23 +19478,32 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres16967 Obj
+var ifres16971 Obj
 
-if True == tmp16971 {
-tmp16968 := Call(__e, PrimFunc(symshen_4incinfs))
+if True == tmp16975 {
+tmp16972 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16968
+_ = tmp16972
 
-tmp16969 := MakeNative(func(__e *ControlFlow) {
+tmp16973 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4t_d_1correct), V5536, let__14422, Nil, V5538, V5539, let__14416, V5541)
 return
 }, 0)
 
-tmp16970 := Call(__e, PrimFunc(symshen_4cut), V5538, V5539, let__14416, tmp16969)
+tmp16974 := Call(__e, PrimFunc(symshen_4cut), V5538, V5539, let__14416, tmp16973)
 
 
-ifres16967 = tmp16970
+ifres16971 = tmp16974
+
+
+} else {
+ifres16971 = False
+
+
+}
+
+ifres16967 = ifres16971
 
 
 } else {
@@ -19451,25 +19512,34 @@ ifres16967 = False
 
 }
 
-ifres16963 = ifres16967
+ifres16964 = ifres16967
 
 
 } else {
-ifres16963 = False
+ifres16964 = False
 
 
 }
 
-ifres16960 = ifres16963
+ifres16961 = ifres16964
 
 
 } else {
-ifres16960 = False
+ifres16961 = False
 
 
 }
 
-ifres16957 = ifres16960
+ifres16959 = ifres16961
+
+
+} else {
+ifres16959 = False
+
+
+}
+
+ifres16957 = ifres16959
 
 
 } else {
@@ -19478,28 +19548,10 @@ ifres16957 = False
 
 }
 
-ifres16955 = ifres16957
-
-
-} else {
-ifres16955 = False
-
-
-}
-
-ifres16953 = ifres16955
-
-
-} else {
-ifres16953 = False
-
-
-}
-
-let__14417 := ifres16953
+let__14417 := ifres16957
 _ = let__14417
 
-tmp16995 := (func() Obj {
+tmp16999 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14417, False)
 }
@@ -19508,90 +19560,90 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+if True == tmp16999 {
+tmp16995 := Call(__e, PrimFunc(symshen_4unlocked_2), V5539)
+
+
+var ifres16981 Obj
+
 if True == tmp16995 {
-tmp16991 := Call(__e, PrimFunc(symshen_4unlocked_2), V5539)
+tmp16982 := Call(__e, PrimFunc(symshen_4newpv), V5538)
 
 
-var ifres16977 Obj
-
-if True == tmp16991 {
-tmp16978 := Call(__e, PrimFunc(symshen_4newpv), V5538)
-
-
-let__14425 := tmp16978
+let__14425 := tmp16982
 _ = let__14425
 
-tmp16979 := Call(__e, PrimFunc(symshen_4newpv), V5538)
+tmp16983 := Call(__e, PrimFunc(symshen_4newpv), V5538)
 
 
-let__14426 := tmp16979
+let__14426 := tmp16983
 _ = let__14426
 
-tmp16980 := Call(__e, PrimFunc(symshen_4newpv), V5538)
+tmp16984 := Call(__e, PrimFunc(symshen_4newpv), V5538)
 
 
-let__14427 := tmp16980
+let__14427 := tmp16984
 _ = let__14427
 
-tmp16981 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp16985 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp16981
+_ = tmp16985
 
-tmp16982 := Call(__e, PrimFunc(symshen_4freshterms), V5535)
+tmp16986 := Call(__e, PrimFunc(symshen_4freshterms), V5535)
 
 
-tmp16983 := MakeNative(func(__e *ControlFlow) {
-tmp16984 := MakeNative(func(__e *ControlFlow) {
-tmp16985 := MakeNative(func(__e *ControlFlow) {
-tmp16986 := MakeNative(func(__e *ControlFlow) {
+tmp16987 := MakeNative(func(__e *ControlFlow) {
+tmp16988 := MakeNative(func(__e *ControlFlow) {
+tmp16989 := MakeNative(func(__e *ControlFlow) {
+tmp16990 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4t_d_1correct), V5536, let__14426, let__14427, V5538, V5539, let__14416, V5541)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4myassume), V5535, V5537, let__14427, V5538, V5539, let__14416, tmp16986)
+__e.TailApply(PrimFunc(symshen_4myassume), V5535, V5537, let__14427, V5538, V5539, let__14416, tmp16990)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5538, V5539, let__14416, tmp16985)
+__e.TailApply(PrimFunc(symshen_4cut), V5538, V5539, let__14416, tmp16989)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4t_d_1integrity), V5535, V5537, let__14425, let__14426, V5538, V5539, let__14416, tmp16984)
+__e.TailApply(PrimFunc(symshen_4t_d_1integrity), V5535, V5537, let__14425, let__14426, V5538, V5539, let__14416, tmp16988)
 return
 
 
 }, 0)
 
-tmp16987 := Call(__e, PrimFunc(symshen_4p_1hyps), tmp16982, let__14425, V5538, V5539, let__14416, tmp16983)
+tmp16991 := Call(__e, PrimFunc(symshen_4p_1hyps), tmp16986, let__14425, V5538, V5539, let__14416, tmp16987)
 
 
-tmp16988 := Call(__e, PrimFunc(symshen_4gc), V5538, tmp16987)
+tmp16992 := Call(__e, PrimFunc(symshen_4gc), V5538, tmp16991)
 
 
-tmp16989 := Call(__e, PrimFunc(symshen_4gc), V5538, tmp16988)
+tmp16993 := Call(__e, PrimFunc(symshen_4gc), V5538, tmp16992)
 
 
-tmp16990 := Call(__e, PrimFunc(symshen_4gc), V5538, tmp16989)
+tmp16994 := Call(__e, PrimFunc(symshen_4gc), V5538, tmp16993)
 
 
-ifres16977 = tmp16990
+ifres16981 = tmp16994
 
 
 } else {
-ifres16977 = False
+ifres16981 = False
 
 
 }
 
-let__14424 := ifres16977
+let__14424 := ifres16981
 _ = let__14424
 
-tmp16993 := (func() Obj {
+tmp16997 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14424, False)
 }
@@ -19600,7 +19652,7 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp16993 {
+if True == tmp16997 {
 __e.TailApply(PrimFunc(symshen_4unlock), V5539, let__14416)
 return
 } else {
@@ -19617,12 +19669,12 @@ return
 
 }, 7)
 
-tmp16996 := Call(__e, ns2_1set, symshen_4t_d_1rule_1h, tmp16951)
+tmp17000 := Call(__e, ns2_1set, symshen_4t_d_1rule_1h, tmp16955)
 
 
-_ = tmp16996
+_ = tmp17000
 
-tmp16997 := MakeNative(func(__e *ControlFlow) {
+tmp17001 := MakeNative(func(__e *ControlFlow) {
 V5554 := __e.Get(1)
 _ = V5554
 V5555 := __e.Get(2)
@@ -19637,19 +19689,19 @@ V5559 := __e.Get(6)
 _ = V5559
 V5560 := __e.Get(7)
 _ = V5560
-tmp17011 := Call(__e, PrimFunc(symshen_4unlocked_2), V5558)
+tmp17015 := Call(__e, PrimFunc(symshen_4unlocked_2), V5558)
 
 
-var ifres16998 Obj
+var ifres17002 Obj
 
-if True == tmp17011 {
-tmp16999 := Call(__e, PrimFunc(symshen_4lazyderef), V5554, V5557)
+if True == tmp17015 {
+tmp17003 := Call(__e, PrimFunc(symshen_4lazyderef), V5554, V5557)
 
 
-let__14429 := tmp16999
+let__14429 := tmp17003
 _ = let__14429
 
-tmp17010 := (func() Obj {
+tmp17014 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14429, Nil)
 }
@@ -19658,20 +19710,20 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17000 Obj
+var ifres17004 Obj
 
-if True == tmp17010 {
-tmp17001 := Call(__e, PrimFunc(symshen_4lazyderef), V5556, V5557)
+if True == tmp17014 {
+tmp17005 := Call(__e, PrimFunc(symshen_4lazyderef), V5556, V5557)
 
 
-let__14430 := tmp17001
+let__14430 := tmp17005
 _ = let__14430
 
-tmp17002 := MakeNative(func(__e *ControlFlow) {
-tmp17003 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp17006 := MakeNative(func(__e *ControlFlow) {
+tmp17007 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp17003
+_ = tmp17007
 
 __e.TailApply(PrimFunc(symthaw), V5560)
 return
@@ -19679,10 +19731,10 @@ return
 
 }, 0)
 
-let__14431 := tmp17002
+let__14431 := tmp17006
 _ = let__14431
 
-tmp17009 := (func() Obj {
+tmp17013 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14430, Nil)
 }
@@ -19691,61 +19743,61 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17004 Obj
+var ifres17008 Obj
 
-if True == tmp17009 {
-tmp17005 := Call(__e, PrimFunc(symthaw), let__14431)
-
-
-ifres17004 = tmp17005
+if True == tmp17013 {
+tmp17009 := Call(__e, PrimFunc(symthaw), let__14431)
 
 
-} else {
-tmp17008 := Call(__e, PrimFunc(symshen_4pvar_2), let__14430)
-
-
-var ifres17006 Obj
-
-if True == tmp17008 {
-tmp17007 := Call(__e, PrimFunc(symshen_4bind_b), let__14430, Nil, V5557, let__14431)
-
-
-ifres17006 = tmp17007
+ifres17008 = tmp17009
 
 
 } else {
-ifres17006 = False
+tmp17012 := Call(__e, PrimFunc(symshen_4pvar_2), let__14430)
+
+
+var ifres17010 Obj
+
+if True == tmp17012 {
+tmp17011 := Call(__e, PrimFunc(symshen_4bind_b), let__14430, Nil, V5557, let__14431)
+
+
+ifres17010 = tmp17011
+
+
+} else {
+ifres17010 = False
 
 
 }
 
-ifres17004 = ifres17006
+ifres17008 = ifres17010
 
 
 }
 
-ifres17000 = ifres17004
+ifres17004 = ifres17008
 
 
 } else {
-ifres17000 = False
+ifres17004 = False
 
 
 }
 
-ifres16998 = ifres17000
+ifres17002 = ifres17004
 
 
 } else {
-ifres16998 = False
+ifres17002 = False
 
 
 }
 
-let__14428 := ifres16998
+let__14428 := ifres17002
 _ = let__14428
 
-tmp17130 := (func() Obj {
+tmp17134 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14428, False)
 }
@@ -19754,18 +19806,18 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17130 {
-tmp17128 := Call(__e, PrimFunc(symshen_4unlocked_2), V5558)
+if True == tmp17134 {
+tmp17132 := Call(__e, PrimFunc(symshen_4unlocked_2), V5558)
 
 
-if True == tmp17128 {
-tmp17012 := Call(__e, PrimFunc(symshen_4lazyderef), V5554, V5557)
+if True == tmp17132 {
+tmp17016 := Call(__e, PrimFunc(symshen_4lazyderef), V5554, V5557)
 
 
-let__14432 := tmp17012
+let__14432 := tmp17016
 _ = let__14432
 
-tmp17126 := (func() Obj {
+tmp17130 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14432)
 }
@@ -19773,8 +19825,8 @@ __typedArg0 := let__14432
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17126 {
-tmp17013 := (func() Obj {
+if True == tmp17130 {
+tmp17017 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14432)
 }
@@ -19782,10 +19834,10 @@ __typedArg0 := let__14432
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14433 := tmp17013
+let__14433 := tmp17017
 _ = let__14433
 
-tmp17014 := (func() Obj {
+tmp17018 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14432)
 }
@@ -19793,16 +19845,16 @@ __typedArg0 := let__14432
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14434 := tmp17014
+let__14434 := tmp17018
 _ = let__14434
 
-tmp17015 := Call(__e, PrimFunc(symshen_4lazyderef), V5555, V5557)
+tmp17019 := Call(__e, PrimFunc(symshen_4lazyderef), V5555, V5557)
 
 
-let__14435 := tmp17015
+let__14435 := tmp17019
 _ = let__14435
 
-tmp17124 := (func() Obj {
+tmp17128 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14435)
 }
@@ -19810,8 +19862,8 @@ __typedArg0 := let__14435
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17124 {
-tmp17016 := (func() Obj {
+if True == tmp17128 {
+tmp17020 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14435)
 }
@@ -19819,10 +19871,10 @@ __typedArg0 := let__14435
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14436 := tmp17016
+let__14436 := tmp17020
 _ = let__14436
 
-tmp17017 := (func() Obj {
+tmp17021 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14435)
 }
@@ -19830,13 +19882,13 @@ __typedArg0 := let__14435
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17018 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17017, V5557)
+tmp17022 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17021, V5557)
 
 
-let__14437 := tmp17018
+let__14437 := tmp17022
 _ = let__14437
 
-tmp17122 := (func() Obj {
+tmp17126 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14437)
 }
@@ -19844,8 +19896,8 @@ __typedArg0 := let__14437
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17122 {
-tmp17019 := (func() Obj {
+if True == tmp17126 {
+tmp17023 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14437)
 }
@@ -19853,13 +19905,13 @@ __typedArg0 := let__14437
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp17020 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17019, V5557)
+tmp17024 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17023, V5557)
 
 
-let__14438 := tmp17020
+let__14438 := tmp17024
 _ = let__14438
 
-tmp17120 := (func() Obj {
+tmp17124 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14438, sym_1_1_6)
 }
@@ -19868,8 +19920,8 @@ __typedArg1 := sym_1_1_6
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17120 {
-tmp17021 := (func() Obj {
+if True == tmp17124 {
+tmp17025 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14437)
 }
@@ -19877,13 +19929,13 @@ __typedArg0 := let__14437
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17022 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17021, V5557)
+tmp17026 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17025, V5557)
 
 
-let__14439 := tmp17022
+let__14439 := tmp17026
 _ = let__14439
 
-tmp17118 := (func() Obj {
+tmp17122 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14439)
 }
@@ -19891,8 +19943,8 @@ __typedArg0 := let__14439
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17118 {
-tmp17023 := (func() Obj {
+if True == tmp17122 {
+tmp17027 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14439)
 }
@@ -19900,10 +19952,10 @@ __typedArg0 := let__14439
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14440 := tmp17023
+let__14440 := tmp17027
 _ = let__14440
 
-tmp17024 := (func() Obj {
+tmp17028 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14439)
 }
@@ -19911,13 +19963,13 @@ __typedArg0 := let__14439
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17025 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17024, V5557)
+tmp17029 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17028, V5557)
 
 
-let__14441 := tmp17025
+let__14441 := tmp17029
 _ = let__14441
 
-tmp17116 := (func() Obj {
+tmp17120 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14441, Nil)
 }
@@ -19926,14 +19978,14 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17116 {
-tmp17026 := Call(__e, PrimFunc(symshen_4lazyderef), V5556, V5557)
+if True == tmp17120 {
+tmp17030 := Call(__e, PrimFunc(symshen_4lazyderef), V5556, V5557)
 
 
-let__14442 := tmp17026
+let__14442 := tmp17030
 _ = let__14442
 
-tmp17027 := MakeNative(func(__e *ControlFlow) {
+tmp17031 := MakeNative(func(__e *ControlFlow) {
 Z5577 := __e.Get(1)
 _ = Z5577
 __e.Return(MakeNative(func(__e *ControlFlow) {
@@ -19945,14 +19997,14 @@ _ = Z5579
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5580 := __e.Get(1)
 _ = Z5580
-tmp17028 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp17032 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp17028
+_ = tmp17032
 
-tmp17029 := MakeNative(func(__e *ControlFlow) {
-tmp17030 := MakeNative(func(__e *ControlFlow) {
-tmp17031 := (func() Obj {
+tmp17033 := MakeNative(func(__e *ControlFlow) {
+tmp17034 := MakeNative(func(__e *ControlFlow) {
+tmp17035 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -19960,24 +20012,24 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp17032 := MakeNative(func(__e *ControlFlow) {
+tmp17036 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4myassume), let__14434, let__14440, Z5580, V5557, V5558, V5559, V5560)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), Z5578, tmp17031, V5557, V5558, V5559, tmp17032)
+__e.TailApply(PrimFunc(symbind), Z5578, tmp17035, V5557, V5558, V5559, tmp17036)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symis_b), let__14433, Z5577, V5557, V5558, V5559, tmp17030)
+__e.TailApply(PrimFunc(symis_b), let__14433, Z5577, V5557, V5558, V5559, tmp17034)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symis_b), let__14436, Z5579, V5557, V5558, V5559, tmp17029)
+__e.TailApply(PrimFunc(symis_b), let__14436, Z5579, V5557, V5558, V5559, tmp17033)
 return
 
 
@@ -19989,10 +20041,10 @@ return
 return
 }, 1)
 
-let__14443 := tmp17027
+let__14443 := tmp17031
 _ = let__14443
 
-tmp17114 := (func() Obj {
+tmp17118 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14442)
 }
@@ -20000,8 +20052,8 @@ __typedArg0 := let__14442
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17114 {
-tmp17033 := (func() Obj {
+if True == tmp17118 {
+tmp17037 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14442)
 }
@@ -20009,13 +20061,13 @@ __typedArg0 := let__14442
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp17034 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17033, V5557)
+tmp17038 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17037, V5557)
 
 
-let__14444 := tmp17034
+let__14444 := tmp17038
 _ = let__14444
 
-tmp17035 := MakeNative(func(__e *ControlFlow) {
+tmp17039 := MakeNative(func(__e *ControlFlow) {
 Z5583 := __e.Get(1)
 _ = Z5583
 __e.Return(MakeNative(func(__e *ControlFlow) {
@@ -20024,7 +20076,7 @@ _ = Z5584
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5585 := __e.Get(1)
 _ = Z5585
-tmp17036 := (func() Obj {
+tmp17040 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14442)
 }
@@ -20032,19 +20084,19 @@ __typedArg0 := let__14442
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14446 := tmp17036
+let__14446 := tmp17040
 _ = let__14446
 
-tmp17037 := Call(__e, let__14443, Z5583)
+tmp17041 := Call(__e, let__14443, Z5583)
 
 
-tmp17038 := Call(__e, tmp17037, Z5584)
+tmp17042 := Call(__e, tmp17041, Z5584)
 
 
-tmp17039 := Call(__e, tmp17038, Z5585)
+tmp17043 := Call(__e, tmp17042, Z5585)
 
 
-__e.TailApply(tmp17039, let__14446)
+__e.TailApply(tmp17043, let__14446)
 return
 
 
@@ -20054,10 +20106,10 @@ return
 return
 }, 1)
 
-let__14445 := tmp17035
+let__14445 := tmp17039
 _ = let__14445
 
-tmp17094 := (func() Obj {
+tmp17098 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14444)
 }
@@ -20065,8 +20117,8 @@ __typedArg0 := let__14444
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17094 {
-tmp17040 := (func() Obj {
+if True == tmp17098 {
+tmp17044 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14444)
 }
@@ -20074,10 +20126,10 @@ __typedArg0 := let__14444
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14447 := tmp17040
+let__14447 := tmp17044
 _ = let__14447
 
-tmp17041 := (func() Obj {
+tmp17045 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14444)
 }
@@ -20085,25 +20137,25 @@ __typedArg0 := let__14444
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17042 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17041, V5557)
+tmp17046 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17045, V5557)
 
 
-let__14448 := tmp17042
+let__14448 := tmp17046
 _ = let__14448
 
-tmp17043 := MakeNative(func(__e *ControlFlow) {
+tmp17047 := MakeNative(func(__e *ControlFlow) {
 Z5590 := __e.Get(1)
 _ = Z5590
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5591 := __e.Get(1)
 _ = Z5591
-tmp17044 := Call(__e, let__14445, let__14447)
+tmp17048 := Call(__e, let__14445, let__14447)
 
 
-tmp17045 := Call(__e, tmp17044, Z5590)
+tmp17049 := Call(__e, tmp17048, Z5590)
 
 
-__e.TailApply(tmp17045, Z5591)
+__e.TailApply(tmp17049, Z5591)
 return
 
 
@@ -20111,10 +20163,10 @@ return
 return
 }, 1)
 
-let__14449 := tmp17043
+let__14449 := tmp17047
 _ = let__14449
 
-tmp17078 := (func() Obj {
+tmp17082 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14448)
 }
@@ -20122,8 +20174,8 @@ __typedArg0 := let__14448
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17078 {
-tmp17046 := (func() Obj {
+if True == tmp17082 {
+tmp17050 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14448)
 }
@@ -20131,10 +20183,10 @@ __typedArg0 := let__14448
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14450 := tmp17046
+let__14450 := tmp17050
 _ = let__14450
 
-tmp17047 := (func() Obj {
+tmp17051 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14448)
 }
@@ -20142,28 +20194,28 @@ __typedArg0 := let__14448
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17048 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17047, V5557)
+tmp17052 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17051, V5557)
 
 
-let__14451 := tmp17048
+let__14451 := tmp17052
 _ = let__14451
 
-tmp17049 := MakeNative(func(__e *ControlFlow) {
+tmp17053 := MakeNative(func(__e *ControlFlow) {
 Z5595 := __e.Get(1)
 _ = Z5595
-tmp17050 := Call(__e, let__14449, let__14450)
+tmp17054 := Call(__e, let__14449, let__14450)
 
 
-__e.TailApply(tmp17050, Z5595)
+__e.TailApply(tmp17054, Z5595)
 return
 
 
 }, 1)
 
-let__14452 := tmp17049
+let__14452 := tmp17053
 _ = let__14452
 
-tmp17066 := (func() Obj {
+tmp17070 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14451)
 }
@@ -20171,8 +20223,8 @@ __typedArg0 := let__14451
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17066 {
-tmp17051 := (func() Obj {
+if True == tmp17070 {
+tmp17055 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14451)
 }
@@ -20180,10 +20232,10 @@ __typedArg0 := let__14451
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14453 := tmp17051
+let__14453 := tmp17055
 _ = let__14453
 
-tmp17052 := (func() Obj {
+tmp17056 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14451)
 }
@@ -20191,21 +20243,21 @@ __typedArg0 := let__14451
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17053 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17052, V5557)
+tmp17057 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17056, V5557)
 
 
-let__14454 := tmp17053
+let__14454 := tmp17057
 _ = let__14454
 
-tmp17054 := MakeNative(func(__e *ControlFlow) {
+tmp17058 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(let__14452, let__14453)
 return
 }, 0)
 
-let__14455 := tmp17054
+let__14455 := tmp17058
 _ = let__14455
 
-tmp17058 := (func() Obj {
+tmp17062 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14454, Nil)
 }
@@ -20214,14 +20266,14 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17058 {
+if True == tmp17062 {
 __e.TailApply(PrimFunc(symthaw), let__14455)
 return
 } else {
-tmp17056 := Call(__e, PrimFunc(symshen_4pvar_2), let__14454)
+tmp17060 := Call(__e, PrimFunc(symshen_4pvar_2), let__14454)
 
 
-if True == tmp17056 {
+if True == tmp17060 {
 __e.TailApply(PrimFunc(symshen_4bind_b), let__14454, Nil, V5557, let__14455)
 return
 } else {
@@ -20234,17 +20286,17 @@ return
 
 
 } else {
-tmp17064 := Call(__e, PrimFunc(symshen_4pvar_2), let__14451)
+tmp17068 := Call(__e, PrimFunc(symshen_4pvar_2), let__14451)
 
 
-if True == tmp17064 {
-tmp17059 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+if True == tmp17068 {
+tmp17063 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14456 := tmp17059
+let__14456 := tmp17063
 _ = let__14456
 
-tmp17060 := (func() Obj {
+tmp17064 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14456, Nil)
 }
@@ -20253,15 +20305,15 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17061 := MakeNative(func(__e *ControlFlow) {
+tmp17065 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(let__14452, let__14456)
 return
 }, 0)
 
-tmp17062 := Call(__e, PrimFunc(symshen_4bind_b), let__14451, tmp17060, V5557, tmp17061)
+tmp17066 := Call(__e, PrimFunc(symshen_4bind_b), let__14451, tmp17064, V5557, tmp17065)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17062)
+__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17066)
 return
 
 
@@ -20275,23 +20327,23 @@ return
 
 
 } else {
-tmp17076 := Call(__e, PrimFunc(symshen_4pvar_2), let__14448)
+tmp17080 := Call(__e, PrimFunc(symshen_4pvar_2), let__14448)
 
 
-if True == tmp17076 {
-tmp17067 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+if True == tmp17080 {
+tmp17071 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14457 := tmp17067
+let__14457 := tmp17071
 _ = let__14457
 
-tmp17068 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+tmp17072 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14458 := tmp17068
+let__14458 := tmp17072
 _ = let__14458
 
-tmp17069 := (func() Obj {
+tmp17073 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14458, Nil)
 }
@@ -20300,32 +20352,32 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17070 := (func() Obj {
+tmp17074 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14457, tmp17069)
+return PrimCons(let__14457, tmp17073)
 }
 __typedArg0 := let__14457
-__typedArg1 := tmp17069
+__typedArg1 := tmp17073
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17071 := MakeNative(func(__e *ControlFlow) {
-tmp17072 := Call(__e, let__14449, let__14457)
+tmp17075 := MakeNative(func(__e *ControlFlow) {
+tmp17076 := Call(__e, let__14449, let__14457)
 
 
-__e.TailApply(tmp17072, let__14458)
+__e.TailApply(tmp17076, let__14458)
 return
 
 
 }, 0)
 
-tmp17073 := Call(__e, PrimFunc(symshen_4bind_b), let__14448, tmp17070, V5557, tmp17071)
+tmp17077 := Call(__e, PrimFunc(symshen_4bind_b), let__14448, tmp17074, V5557, tmp17075)
 
 
-tmp17074 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17073)
+tmp17078 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17077)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17074)
+__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17078)
 return
 
 
@@ -20339,29 +20391,29 @@ return
 
 
 } else {
-tmp17092 := Call(__e, PrimFunc(symshen_4pvar_2), let__14444)
+tmp17096 := Call(__e, PrimFunc(symshen_4pvar_2), let__14444)
 
 
-if True == tmp17092 {
-tmp17079 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+if True == tmp17096 {
+tmp17083 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14459 := tmp17079
+let__14459 := tmp17083
 _ = let__14459
 
-tmp17080 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+tmp17084 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14460 := tmp17080
+let__14460 := tmp17084
 _ = let__14460
 
-tmp17081 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+tmp17085 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14461 := tmp17081
+let__14461 := tmp17085
 _ = let__14461
 
-tmp17082 := (func() Obj {
+tmp17086 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14461, Nil)
 }
@@ -20370,47 +20422,47 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17083 := (func() Obj {
+tmp17087 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14460, tmp17082)
+return PrimCons(let__14460, tmp17086)
 }
 __typedArg0 := let__14460
-__typedArg1 := tmp17082
+__typedArg1 := tmp17086
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17084 := (func() Obj {
+tmp17088 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14459, tmp17083)
+return PrimCons(let__14459, tmp17087)
 }
 __typedArg0 := let__14459
-__typedArg1 := tmp17083
+__typedArg1 := tmp17087
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17085 := MakeNative(func(__e *ControlFlow) {
-tmp17086 := Call(__e, let__14445, let__14459)
+tmp17089 := MakeNative(func(__e *ControlFlow) {
+tmp17090 := Call(__e, let__14445, let__14459)
 
 
-tmp17087 := Call(__e, tmp17086, let__14460)
+tmp17091 := Call(__e, tmp17090, let__14460)
 
 
-__e.TailApply(tmp17087, let__14461)
+__e.TailApply(tmp17091, let__14461)
 return
 
 
 }, 0)
 
-tmp17088 := Call(__e, PrimFunc(symshen_4bind_b), let__14444, tmp17084, V5557, tmp17085)
+tmp17092 := Call(__e, PrimFunc(symshen_4bind_b), let__14444, tmp17088, V5557, tmp17089)
 
 
-tmp17089 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17088)
+tmp17093 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17092)
 
 
-tmp17090 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17089)
+tmp17094 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17093)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17090)
+__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17094)
 return
 
 
@@ -20424,35 +20476,35 @@ return
 
 
 } else {
-tmp17112 := Call(__e, PrimFunc(symshen_4pvar_2), let__14442)
+tmp17116 := Call(__e, PrimFunc(symshen_4pvar_2), let__14442)
 
 
-if True == tmp17112 {
-tmp17095 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+if True == tmp17116 {
+tmp17099 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14462 := tmp17095
+let__14462 := tmp17099
 _ = let__14462
 
-tmp17096 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+tmp17100 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14463 := tmp17096
+let__14463 := tmp17100
 _ = let__14463
 
-tmp17097 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+tmp17101 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14464 := tmp17097
+let__14464 := tmp17101
 _ = let__14464
 
-tmp17098 := Call(__e, PrimFunc(symshen_4newpv), V5557)
+tmp17102 := Call(__e, PrimFunc(symshen_4newpv), V5557)
 
 
-let__14465 := tmp17098
+let__14465 := tmp17102
 _ = let__14465
 
-tmp17099 := (func() Obj {
+tmp17103 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14464, Nil)
 }
@@ -20461,62 +20513,62 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17100 := (func() Obj {
+tmp17104 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14463, tmp17099)
+return PrimCons(let__14463, tmp17103)
 }
 __typedArg0 := let__14463
-__typedArg1 := tmp17099
+__typedArg1 := tmp17103
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17101 := (func() Obj {
+tmp17105 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14462, tmp17100)
+return PrimCons(let__14462, tmp17104)
 }
 __typedArg0 := let__14462
-__typedArg1 := tmp17100
+__typedArg1 := tmp17104
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17102 := (func() Obj {
+tmp17106 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp17101, let__14465)
+return PrimCons(tmp17105, let__14465)
 }
-__typedArg0 := tmp17101
+__typedArg0 := tmp17105
 __typedArg1 := let__14465
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17103 := MakeNative(func(__e *ControlFlow) {
-tmp17104 := Call(__e, let__14443, let__14462)
+tmp17107 := MakeNative(func(__e *ControlFlow) {
+tmp17108 := Call(__e, let__14443, let__14462)
 
 
-tmp17105 := Call(__e, tmp17104, let__14463)
+tmp17109 := Call(__e, tmp17108, let__14463)
 
 
-tmp17106 := Call(__e, tmp17105, let__14464)
+tmp17110 := Call(__e, tmp17109, let__14464)
 
 
-__e.TailApply(tmp17106, let__14465)
+__e.TailApply(tmp17110, let__14465)
 return
 
 
 }, 0)
 
-tmp17107 := Call(__e, PrimFunc(symshen_4bind_b), let__14442, tmp17102, V5557, tmp17103)
+tmp17111 := Call(__e, PrimFunc(symshen_4bind_b), let__14442, tmp17106, V5557, tmp17107)
 
 
-tmp17108 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17107)
+tmp17112 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17111)
 
 
-tmp17109 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17108)
+tmp17113 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17112)
 
 
-tmp17110 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17109)
+tmp17114 := Call(__e, PrimFunc(symshen_4gc), V5557, tmp17113)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17110)
+__e.TailApply(PrimFunc(symshen_4gc), V5557, tmp17114)
 return
 
 
@@ -20579,18 +20631,18 @@ return
 
 }, 7)
 
-tmp17131 := Call(__e, ns2_1set, symshen_4myassume, tmp16997)
+tmp17135 := Call(__e, ns2_1set, symshen_4myassume, tmp17001)
 
 
-_ = tmp17131
+_ = tmp17135
 
-tmp17132 := MakeNative(func(__e *ControlFlow) {
+tmp17136 := MakeNative(func(__e *ControlFlow) {
 __self := __e.Get(0)
 __self1 := __e.Get(1)
 __selftop:
 V5611 := __self1
 _ = V5611
-tmp17155 := (func() Obj {
+tmp17159 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(Nil, V5611)
 }
@@ -20599,11 +20651,11 @@ __typedArg1 := V5611
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17155 {
+if True == tmp17159 {
 __e.Return(Nil)
 return
 } else {
-tmp17153 := (func() Obj {
+tmp17157 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(V5611)
 }
@@ -20611,10 +20663,10 @@ __typedArg0 := V5611
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres17149 Obj
+var ifres17153 Obj
 
-if True == tmp17153 {
-tmp17151 := (func() Obj {
+if True == tmp17157 {
+tmp17155 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(V5611)
 }
@@ -20622,118 +20674,45 @@ __typedArg0 := V5611
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp17152 := (func() Obj {
+tmp17156 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(tmp17151)
+return PrimIsPair(tmp17155)
 }
-__typedArg0 := tmp17151
+__typedArg0 := tmp17155
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres17150 Obj
+var ifres17154 Obj
 
-if True == tmp17152 {
-ifres17150 = True
-
-
-} else {
-ifres17150 = False
-
-
-}
-
-ifres17149 = ifres17150
+if True == tmp17156 {
+ifres17154 = True
 
 
 } else {
-ifres17149 = False
+ifres17154 = False
 
 
 }
 
-if True == ifres17149 {
-tmp17133 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
-tmp17134 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
-
-tmp17135 := Call(__e, PrimFunc(symappend), tmp17133, tmp17134)
-
-
-if PrimFunc(symshen_4freshterms) == __self {
-__self1 = tmp17135
-__e.Tick()
-goto __selftop
-}
-__e.TailApply(PrimFunc(symshen_4freshterms), tmp17135)
-return
+ifres17153 = ifres17154
 
 
 } else {
-tmp17147 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-var ifres17143 Obj
-
-if True == tmp17147 {
-tmp17145 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
-tmp17146 := Call(__e, PrimFunc(symshen_4freshterm_2), tmp17145)
-
-
-var ifres17144 Obj
-
-if True == tmp17146 {
-ifres17144 = True
-
-
-} else {
-ifres17144 = False
+ifres17153 = False
 
 
 }
 
-ifres17143 = ifres17144
-
-
-} else {
-ifres17143 = False
-
-
-}
-
-if True == ifres17143 {
-tmp17136 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
-return PrimHead(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symhd), __typedArg0)
-})()
-
+if True == ifres17153 {
 tmp17137 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp17138 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(V5611)
 }
@@ -20741,30 +20720,8 @@ __typedArg0 := V5611
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17138 := Call(__e, PrimFunc(symshen_4freshterms), tmp17137)
+tmp17139 := Call(__e, PrimFunc(symappend), tmp17137, tmp17138)
 
-
-__e.TailApply(PrimFunc(symadjoin), tmp17136, tmp17138)
-return
-
-
-} else {
-tmp17141 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
-return PrimIsPair(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symcons_2), __typedArg0)
-})()
-
-if True == tmp17141 {
-tmp17139 := (func() Obj {
-if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
-return PrimTail(V5611)
-}
-__typedArg0 := V5611
-return Call(__e, PrimFunc(symtl), __typedArg0)
-})()
 
 if PrimFunc(symshen_4freshterms) == __self {
 __self1 = tmp17139
@@ -20772,6 +20729,101 @@ __e.Tick()
 goto __selftop
 }
 __e.TailApply(PrimFunc(symshen_4freshterms), tmp17139)
+return
+
+
+} else {
+tmp17151 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+var ifres17147 Obj
+
+if True == tmp17151 {
+tmp17149 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp17150 := Call(__e, PrimFunc(symshen_4freshterm_2), tmp17149)
+
+
+var ifres17148 Obj
+
+if True == tmp17150 {
+ifres17148 = True
+
+
+} else {
+ifres17148 = False
+
+
+}
+
+ifres17147 = ifres17148
+
+
+} else {
+ifres17147 = False
+
+
+}
+
+if True == ifres17147 {
+tmp17140 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
+return PrimHead(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symhd), __typedArg0)
+})()
+
+tmp17141 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+tmp17142 := Call(__e, PrimFunc(symshen_4freshterms), tmp17141)
+
+
+__e.TailApply(PrimFunc(symadjoin), tmp17140, tmp17142)
+return
+
+
+} else {
+tmp17145 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
+return PrimIsPair(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symcons_2), __typedArg0)
+})()
+
+if True == tmp17145 {
+tmp17143 := (func() Obj {
+if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
+return PrimTail(V5611)
+}
+__typedArg0 := V5611
+return Call(__e, PrimFunc(symtl), __typedArg0)
+})()
+
+if PrimFunc(symshen_4freshterms) == __self {
+__self1 = tmp17143
+__e.Tick()
+goto __selftop
+}
+__e.TailApply(PrimFunc(symshen_4freshterms), tmp17143)
 return
 
 
@@ -20792,12 +20844,12 @@ return
 
 }, 1)
 
-tmp17156 := Call(__e, ns2_1set, symshen_4freshterms, tmp17132)
+tmp17160 := Call(__e, ns2_1set, symshen_4freshterms, tmp17136)
 
 
-_ = tmp17156
+_ = tmp17160
 
-tmp17157 := MakeNative(func(__e *ControlFlow) {
+tmp17161 := MakeNative(func(__e *ControlFlow) {
 V5612 := __e.Get(1)
 _ = V5612
 V5613 := __e.Get(2)
@@ -20810,19 +20862,19 @@ V5616 := __e.Get(5)
 _ = V5616
 V5617 := __e.Get(6)
 _ = V5617
-tmp17171 := Call(__e, PrimFunc(symshen_4unlocked_2), V5615)
+tmp17175 := Call(__e, PrimFunc(symshen_4unlocked_2), V5615)
 
 
-var ifres17158 Obj
+var ifres17162 Obj
 
-if True == tmp17171 {
-tmp17159 := Call(__e, PrimFunc(symshen_4lazyderef), V5612, V5614)
+if True == tmp17175 {
+tmp17163 := Call(__e, PrimFunc(symshen_4lazyderef), V5612, V5614)
 
 
-let__14467 := tmp17159
+let__14467 := tmp17163
 _ = let__14467
 
-tmp17170 := (func() Obj {
+tmp17174 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14467, Nil)
 }
@@ -20831,20 +20883,20 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17160 Obj
+var ifres17164 Obj
 
-if True == tmp17170 {
-tmp17161 := Call(__e, PrimFunc(symshen_4lazyderef), V5613, V5614)
+if True == tmp17174 {
+tmp17165 := Call(__e, PrimFunc(symshen_4lazyderef), V5613, V5614)
 
 
-let__14468 := tmp17161
+let__14468 := tmp17165
 _ = let__14468
 
-tmp17162 := MakeNative(func(__e *ControlFlow) {
-tmp17163 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp17166 := MakeNative(func(__e *ControlFlow) {
+tmp17167 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp17163
+_ = tmp17167
 
 __e.TailApply(PrimFunc(symthaw), V5617)
 return
@@ -20852,10 +20904,10 @@ return
 
 }, 0)
 
-let__14469 := tmp17162
+let__14469 := tmp17166
 _ = let__14469
 
-tmp17169 := (func() Obj {
+tmp17173 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14468, Nil)
 }
@@ -20864,61 +20916,61 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17164 Obj
+var ifres17168 Obj
 
-if True == tmp17169 {
-tmp17165 := Call(__e, PrimFunc(symthaw), let__14469)
-
-
-ifres17164 = tmp17165
+if True == tmp17173 {
+tmp17169 := Call(__e, PrimFunc(symthaw), let__14469)
 
 
-} else {
-tmp17168 := Call(__e, PrimFunc(symshen_4pvar_2), let__14468)
-
-
-var ifres17166 Obj
-
-if True == tmp17168 {
-tmp17167 := Call(__e, PrimFunc(symshen_4bind_b), let__14468, Nil, V5614, let__14469)
-
-
-ifres17166 = tmp17167
+ifres17168 = tmp17169
 
 
 } else {
-ifres17166 = False
+tmp17172 := Call(__e, PrimFunc(symshen_4pvar_2), let__14468)
+
+
+var ifres17170 Obj
+
+if True == tmp17172 {
+tmp17171 := Call(__e, PrimFunc(symshen_4bind_b), let__14468, Nil, V5614, let__14469)
+
+
+ifres17170 = tmp17171
+
+
+} else {
+ifres17170 = False
 
 
 }
 
-ifres17164 = ifres17166
+ifres17168 = ifres17170
 
 
 }
 
-ifres17160 = ifres17164
+ifres17164 = ifres17168
 
 
 } else {
-ifres17160 = False
+ifres17164 = False
 
 
 }
 
-ifres17158 = ifres17160
+ifres17162 = ifres17164
 
 
 } else {
-ifres17158 = False
+ifres17162 = False
 
 
 }
 
-let__14466 := ifres17158
+let__14466 := ifres17162
 _ = let__14466
 
-tmp17268 := (func() Obj {
+tmp17272 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14466, False)
 }
@@ -20927,18 +20979,18 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17268 {
-tmp17266 := Call(__e, PrimFunc(symshen_4unlocked_2), V5615)
+if True == tmp17272 {
+tmp17270 := Call(__e, PrimFunc(symshen_4unlocked_2), V5615)
 
 
-if True == tmp17266 {
-tmp17172 := Call(__e, PrimFunc(symshen_4lazyderef), V5612, V5614)
+if True == tmp17270 {
+tmp17176 := Call(__e, PrimFunc(symshen_4lazyderef), V5612, V5614)
 
 
-let__14470 := tmp17172
+let__14470 := tmp17176
 _ = let__14470
 
-tmp17264 := (func() Obj {
+tmp17268 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14470)
 }
@@ -20946,8 +20998,8 @@ __typedArg0 := let__14470
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17264 {
-tmp17173 := (func() Obj {
+if True == tmp17268 {
+tmp17177 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14470)
 }
@@ -20955,10 +21007,10 @@ __typedArg0 := let__14470
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14471 := tmp17173
+let__14471 := tmp17177
 _ = let__14471
 
-tmp17174 := (func() Obj {
+tmp17178 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14470)
 }
@@ -20966,16 +21018,16 @@ __typedArg0 := let__14470
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14472 := tmp17174
+let__14472 := tmp17178
 _ = let__14472
 
-tmp17175 := Call(__e, PrimFunc(symshen_4lazyderef), V5613, V5614)
+tmp17179 := Call(__e, PrimFunc(symshen_4lazyderef), V5613, V5614)
 
 
-let__14473 := tmp17175
+let__14473 := tmp17179
 _ = let__14473
 
-tmp17176 := MakeNative(func(__e *ControlFlow) {
+tmp17180 := MakeNative(func(__e *ControlFlow) {
 Z5627 := __e.Get(1)
 _ = Z5627
 __e.Return(MakeNative(func(__e *ControlFlow) {
@@ -20987,13 +21039,13 @@ _ = Z5629
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5630 := __e.Get(1)
 _ = Z5630
-tmp17177 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp17181 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp17177
+_ = tmp17181
 
-tmp17178 := MakeNative(func(__e *ControlFlow) {
-tmp17179 := (func() Obj {
+tmp17182 := MakeNative(func(__e *ControlFlow) {
+tmp17183 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -21001,18 +21053,18 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp17180 := MakeNative(func(__e *ControlFlow) {
+tmp17184 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4p_1hyps), let__14472, Z5630, V5614, V5615, V5616, V5617)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), Z5628, tmp17179, V5614, V5615, V5616, tmp17180)
+__e.TailApply(PrimFunc(symbind), Z5628, tmp17183, V5614, V5615, V5616, tmp17184)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), Z5627, let__14471, V5614, V5615, V5616, tmp17178)
+__e.TailApply(PrimFunc(symbind), Z5627, let__14471, V5614, V5615, V5616, tmp17182)
 return
 
 
@@ -21024,10 +21076,10 @@ return
 return
 }, 1)
 
-let__14474 := tmp17176
+let__14474 := tmp17180
 _ = let__14474
 
-tmp17262 := (func() Obj {
+tmp17266 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14473)
 }
@@ -21035,8 +21087,8 @@ __typedArg0 := let__14473
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17262 {
-tmp17181 := (func() Obj {
+if True == tmp17266 {
+tmp17185 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14473)
 }
@@ -21044,13 +21096,13 @@ __typedArg0 := let__14473
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp17182 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17181, V5614)
+tmp17186 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17185, V5614)
 
 
-let__14475 := tmp17182
+let__14475 := tmp17186
 _ = let__14475
 
-tmp17183 := MakeNative(func(__e *ControlFlow) {
+tmp17187 := MakeNative(func(__e *ControlFlow) {
 Z5633 := __e.Get(1)
 _ = Z5633
 __e.Return(MakeNative(func(__e *ControlFlow) {
@@ -21059,7 +21111,7 @@ _ = Z5634
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5635 := __e.Get(1)
 _ = Z5635
-tmp17184 := (func() Obj {
+tmp17188 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14473)
 }
@@ -21067,19 +21119,19 @@ __typedArg0 := let__14473
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14477 := tmp17184
+let__14477 := tmp17188
 _ = let__14477
 
-tmp17185 := Call(__e, let__14474, Z5633)
+tmp17189 := Call(__e, let__14474, Z5633)
 
 
-tmp17186 := Call(__e, tmp17185, Z5634)
+tmp17190 := Call(__e, tmp17189, Z5634)
 
 
-tmp17187 := Call(__e, tmp17186, Z5635)
+tmp17191 := Call(__e, tmp17190, Z5635)
 
 
-__e.TailApply(tmp17187, let__14477)
+__e.TailApply(tmp17191, let__14477)
 return
 
 
@@ -21089,10 +21141,10 @@ return
 return
 }, 1)
 
-let__14476 := tmp17183
+let__14476 := tmp17187
 _ = let__14476
 
-tmp17242 := (func() Obj {
+tmp17246 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14475)
 }
@@ -21100,8 +21152,8 @@ __typedArg0 := let__14475
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17242 {
-tmp17188 := (func() Obj {
+if True == tmp17246 {
+tmp17192 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14475)
 }
@@ -21109,10 +21161,10 @@ __typedArg0 := let__14475
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14478 := tmp17188
+let__14478 := tmp17192
 _ = let__14478
 
-tmp17189 := (func() Obj {
+tmp17193 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14475)
 }
@@ -21120,25 +21172,25 @@ __typedArg0 := let__14475
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17190 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17189, V5614)
+tmp17194 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17193, V5614)
 
 
-let__14479 := tmp17190
+let__14479 := tmp17194
 _ = let__14479
 
-tmp17191 := MakeNative(func(__e *ControlFlow) {
+tmp17195 := MakeNative(func(__e *ControlFlow) {
 Z5640 := __e.Get(1)
 _ = Z5640
 __e.Return(MakeNative(func(__e *ControlFlow) {
 Z5641 := __e.Get(1)
 _ = Z5641
-tmp17192 := Call(__e, let__14476, let__14478)
+tmp17196 := Call(__e, let__14476, let__14478)
 
 
-tmp17193 := Call(__e, tmp17192, Z5640)
+tmp17197 := Call(__e, tmp17196, Z5640)
 
 
-__e.TailApply(tmp17193, Z5641)
+__e.TailApply(tmp17197, Z5641)
 return
 
 
@@ -21146,10 +21198,10 @@ return
 return
 }, 1)
 
-let__14480 := tmp17191
+let__14480 := tmp17195
 _ = let__14480
 
-tmp17226 := (func() Obj {
+tmp17230 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14479)
 }
@@ -21157,8 +21209,8 @@ __typedArg0 := let__14479
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17226 {
-tmp17194 := (func() Obj {
+if True == tmp17230 {
+tmp17198 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14479)
 }
@@ -21166,10 +21218,10 @@ __typedArg0 := let__14479
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14481 := tmp17194
+let__14481 := tmp17198
 _ = let__14481
 
-tmp17195 := (func() Obj {
+tmp17199 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14479)
 }
@@ -21177,28 +21229,28 @@ __typedArg0 := let__14479
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17196 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17195, V5614)
+tmp17200 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17199, V5614)
 
 
-let__14482 := tmp17196
+let__14482 := tmp17200
 _ = let__14482
 
-tmp17197 := MakeNative(func(__e *ControlFlow) {
+tmp17201 := MakeNative(func(__e *ControlFlow) {
 Z5645 := __e.Get(1)
 _ = Z5645
-tmp17198 := Call(__e, let__14480, let__14481)
+tmp17202 := Call(__e, let__14480, let__14481)
 
 
-__e.TailApply(tmp17198, Z5645)
+__e.TailApply(tmp17202, Z5645)
 return
 
 
 }, 1)
 
-let__14483 := tmp17197
+let__14483 := tmp17201
 _ = let__14483
 
-tmp17214 := (func() Obj {
+tmp17218 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14482)
 }
@@ -21206,8 +21258,8 @@ __typedArg0 := let__14482
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17214 {
-tmp17199 := (func() Obj {
+if True == tmp17218 {
+tmp17203 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14482)
 }
@@ -21215,10 +21267,10 @@ __typedArg0 := let__14482
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14484 := tmp17199
+let__14484 := tmp17203
 _ = let__14484
 
-tmp17200 := (func() Obj {
+tmp17204 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14482)
 }
@@ -21226,21 +21278,21 @@ __typedArg0 := let__14482
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17201 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17200, V5614)
+tmp17205 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17204, V5614)
 
 
-let__14485 := tmp17201
+let__14485 := tmp17205
 _ = let__14485
 
-tmp17202 := MakeNative(func(__e *ControlFlow) {
+tmp17206 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(let__14483, let__14484)
 return
 }, 0)
 
-let__14486 := tmp17202
+let__14486 := tmp17206
 _ = let__14486
 
-tmp17206 := (func() Obj {
+tmp17210 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14485, Nil)
 }
@@ -21249,14 +21301,14 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17206 {
+if True == tmp17210 {
 __e.TailApply(PrimFunc(symthaw), let__14486)
 return
 } else {
-tmp17204 := Call(__e, PrimFunc(symshen_4pvar_2), let__14485)
+tmp17208 := Call(__e, PrimFunc(symshen_4pvar_2), let__14485)
 
 
-if True == tmp17204 {
+if True == tmp17208 {
 __e.TailApply(PrimFunc(symshen_4bind_b), let__14485, Nil, V5614, let__14486)
 return
 } else {
@@ -21269,17 +21321,17 @@ return
 
 
 } else {
-tmp17212 := Call(__e, PrimFunc(symshen_4pvar_2), let__14482)
+tmp17216 := Call(__e, PrimFunc(symshen_4pvar_2), let__14482)
 
 
-if True == tmp17212 {
-tmp17207 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+if True == tmp17216 {
+tmp17211 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14487 := tmp17207
+let__14487 := tmp17211
 _ = let__14487
 
-tmp17208 := (func() Obj {
+tmp17212 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14487, Nil)
 }
@@ -21288,15 +21340,15 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17209 := MakeNative(func(__e *ControlFlow) {
+tmp17213 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(let__14483, let__14487)
 return
 }, 0)
 
-tmp17210 := Call(__e, PrimFunc(symshen_4bind_b), let__14482, tmp17208, V5614, tmp17209)
+tmp17214 := Call(__e, PrimFunc(symshen_4bind_b), let__14482, tmp17212, V5614, tmp17213)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17210)
+__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17214)
 return
 
 
@@ -21310,23 +21362,23 @@ return
 
 
 } else {
-tmp17224 := Call(__e, PrimFunc(symshen_4pvar_2), let__14479)
+tmp17228 := Call(__e, PrimFunc(symshen_4pvar_2), let__14479)
 
 
-if True == tmp17224 {
-tmp17215 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+if True == tmp17228 {
+tmp17219 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14488 := tmp17215
+let__14488 := tmp17219
 _ = let__14488
 
-tmp17216 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+tmp17220 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14489 := tmp17216
+let__14489 := tmp17220
 _ = let__14489
 
-tmp17217 := (func() Obj {
+tmp17221 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14489, Nil)
 }
@@ -21335,32 +21387,32 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17218 := (func() Obj {
+tmp17222 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14488, tmp17217)
+return PrimCons(let__14488, tmp17221)
 }
 __typedArg0 := let__14488
-__typedArg1 := tmp17217
+__typedArg1 := tmp17221
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17219 := MakeNative(func(__e *ControlFlow) {
-tmp17220 := Call(__e, let__14480, let__14488)
+tmp17223 := MakeNative(func(__e *ControlFlow) {
+tmp17224 := Call(__e, let__14480, let__14488)
 
 
-__e.TailApply(tmp17220, let__14489)
+__e.TailApply(tmp17224, let__14489)
 return
 
 
 }, 0)
 
-tmp17221 := Call(__e, PrimFunc(symshen_4bind_b), let__14479, tmp17218, V5614, tmp17219)
+tmp17225 := Call(__e, PrimFunc(symshen_4bind_b), let__14479, tmp17222, V5614, tmp17223)
 
 
-tmp17222 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17221)
+tmp17226 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17225)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17222)
+__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17226)
 return
 
 
@@ -21374,29 +21426,29 @@ return
 
 
 } else {
-tmp17240 := Call(__e, PrimFunc(symshen_4pvar_2), let__14475)
+tmp17244 := Call(__e, PrimFunc(symshen_4pvar_2), let__14475)
 
 
-if True == tmp17240 {
-tmp17227 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+if True == tmp17244 {
+tmp17231 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14490 := tmp17227
+let__14490 := tmp17231
 _ = let__14490
 
-tmp17228 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+tmp17232 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14491 := tmp17228
+let__14491 := tmp17232
 _ = let__14491
 
-tmp17229 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+tmp17233 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14492 := tmp17229
+let__14492 := tmp17233
 _ = let__14492
 
-tmp17230 := (func() Obj {
+tmp17234 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14492, Nil)
 }
@@ -21405,47 +21457,47 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17231 := (func() Obj {
+tmp17235 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14491, tmp17230)
+return PrimCons(let__14491, tmp17234)
 }
 __typedArg0 := let__14491
-__typedArg1 := tmp17230
+__typedArg1 := tmp17234
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17232 := (func() Obj {
+tmp17236 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14490, tmp17231)
+return PrimCons(let__14490, tmp17235)
 }
 __typedArg0 := let__14490
-__typedArg1 := tmp17231
+__typedArg1 := tmp17235
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17233 := MakeNative(func(__e *ControlFlow) {
-tmp17234 := Call(__e, let__14476, let__14490)
+tmp17237 := MakeNative(func(__e *ControlFlow) {
+tmp17238 := Call(__e, let__14476, let__14490)
 
 
-tmp17235 := Call(__e, tmp17234, let__14491)
+tmp17239 := Call(__e, tmp17238, let__14491)
 
 
-__e.TailApply(tmp17235, let__14492)
+__e.TailApply(tmp17239, let__14492)
 return
 
 
 }, 0)
 
-tmp17236 := Call(__e, PrimFunc(symshen_4bind_b), let__14475, tmp17232, V5614, tmp17233)
+tmp17240 := Call(__e, PrimFunc(symshen_4bind_b), let__14475, tmp17236, V5614, tmp17237)
 
 
-tmp17237 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17236)
+tmp17241 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17240)
 
 
-tmp17238 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17237)
+tmp17242 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17241)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17238)
+__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17242)
 return
 
 
@@ -21459,35 +21511,35 @@ return
 
 
 } else {
-tmp17260 := Call(__e, PrimFunc(symshen_4pvar_2), let__14473)
+tmp17264 := Call(__e, PrimFunc(symshen_4pvar_2), let__14473)
 
 
-if True == tmp17260 {
-tmp17243 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+if True == tmp17264 {
+tmp17247 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14493 := tmp17243
+let__14493 := tmp17247
 _ = let__14493
 
-tmp17244 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+tmp17248 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14494 := tmp17244
+let__14494 := tmp17248
 _ = let__14494
 
-tmp17245 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+tmp17249 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14495 := tmp17245
+let__14495 := tmp17249
 _ = let__14495
 
-tmp17246 := Call(__e, PrimFunc(symshen_4newpv), V5614)
+tmp17250 := Call(__e, PrimFunc(symshen_4newpv), V5614)
 
 
-let__14496 := tmp17246
+let__14496 := tmp17250
 _ = let__14496
 
-tmp17247 := (func() Obj {
+tmp17251 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(let__14495, Nil)
 }
@@ -21496,62 +21548,62 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17248 := (func() Obj {
+tmp17252 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14494, tmp17247)
+return PrimCons(let__14494, tmp17251)
 }
 __typedArg0 := let__14494
-__typedArg1 := tmp17247
+__typedArg1 := tmp17251
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17249 := (func() Obj {
+tmp17253 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14493, tmp17248)
+return PrimCons(let__14493, tmp17252)
 }
 __typedArg0 := let__14493
-__typedArg1 := tmp17248
+__typedArg1 := tmp17252
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17250 := (func() Obj {
+tmp17254 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp17249, let__14496)
+return PrimCons(tmp17253, let__14496)
 }
-__typedArg0 := tmp17249
+__typedArg0 := tmp17253
 __typedArg1 := let__14496
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17251 := MakeNative(func(__e *ControlFlow) {
-tmp17252 := Call(__e, let__14474, let__14493)
+tmp17255 := MakeNative(func(__e *ControlFlow) {
+tmp17256 := Call(__e, let__14474, let__14493)
 
 
-tmp17253 := Call(__e, tmp17252, let__14494)
+tmp17257 := Call(__e, tmp17256, let__14494)
 
 
-tmp17254 := Call(__e, tmp17253, let__14495)
+tmp17258 := Call(__e, tmp17257, let__14495)
 
 
-__e.TailApply(tmp17254, let__14496)
+__e.TailApply(tmp17258, let__14496)
 return
 
 
 }, 0)
 
-tmp17255 := Call(__e, PrimFunc(symshen_4bind_b), let__14473, tmp17250, V5614, tmp17251)
+tmp17259 := Call(__e, PrimFunc(symshen_4bind_b), let__14473, tmp17254, V5614, tmp17255)
 
 
-tmp17256 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17255)
+tmp17260 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17259)
 
 
-tmp17257 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17256)
+tmp17261 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17260)
 
 
-tmp17258 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17257)
+tmp17262 := Call(__e, PrimFunc(symshen_4gc), V5614, tmp17261)
 
 
-__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17258)
+__e.TailApply(PrimFunc(symshen_4gc), V5614, tmp17262)
 return
 
 
@@ -21584,12 +21636,12 @@ return
 
 }, 6)
 
-tmp17269 := Call(__e, ns2_1set, symshen_4p_1hyps, tmp17157)
+tmp17273 := Call(__e, ns2_1set, symshen_4p_1hyps, tmp17161)
 
 
-_ = tmp17269
+_ = tmp17273
 
-tmp17270 := MakeNative(func(__e *ControlFlow) {
+tmp17274 := MakeNative(func(__e *ControlFlow) {
 V5659 := __e.Get(1)
 _ = V5659
 V5660 := __e.Get(2)
@@ -21617,19 +21669,19 @@ return Call(__e, PrimFunc(sym_7), __typedArg0, __typedArg1)
 })()
 _ = let__14497
 
-tmp17308 := Call(__e, PrimFunc(symshen_4unlocked_2), V5663)
+tmp17312 := Call(__e, PrimFunc(symshen_4unlocked_2), V5663)
 
 
-var ifres17272 Obj
+var ifres17276 Obj
 
-if True == tmp17308 {
-tmp17273 := Call(__e, PrimFunc(symshen_4lazyderef), V5659, V5662)
+if True == tmp17312 {
+tmp17277 := Call(__e, PrimFunc(symshen_4lazyderef), V5659, V5662)
 
 
-let__14499 := tmp17273
+let__14499 := tmp17277
 _ = let__14499
 
-tmp17307 := (func() Obj {
+tmp17311 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14499)
 }
@@ -21637,10 +21689,10 @@ __typedArg0 := let__14499
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres17274 Obj
+var ifres17278 Obj
 
-if True == tmp17307 {
-tmp17275 := (func() Obj {
+if True == tmp17311 {
+tmp17279 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14499)
 }
@@ -21648,13 +21700,13 @@ __typedArg0 := let__14499
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp17276 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17275, V5662)
+tmp17280 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17279, V5662)
 
 
-let__14500 := tmp17276
+let__14500 := tmp17280
 _ = let__14500
 
-tmp17306 := (func() Obj {
+tmp17310 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14500, symwhere)
 }
@@ -21663,10 +21715,10 @@ __typedArg1 := symwhere
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17277 Obj
+var ifres17281 Obj
 
-if True == tmp17306 {
-tmp17278 := (func() Obj {
+if True == tmp17310 {
+tmp17282 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14499)
 }
@@ -21674,13 +21726,13 @@ __typedArg0 := let__14499
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17279 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17278, V5662)
+tmp17283 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17282, V5662)
 
 
-let__14501 := tmp17279
+let__14501 := tmp17283
 _ = let__14501
 
-tmp17305 := (func() Obj {
+tmp17309 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14501)
 }
@@ -21688,10 +21740,10 @@ __typedArg0 := let__14501
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres17280 Obj
+var ifres17284 Obj
 
-if True == tmp17305 {
-tmp17281 := (func() Obj {
+if True == tmp17309 {
+tmp17285 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14501)
 }
@@ -21699,10 +21751,10 @@ __typedArg0 := let__14501
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14502 := tmp17281
+let__14502 := tmp17285
 _ = let__14502
 
-tmp17282 := (func() Obj {
+tmp17286 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14501)
 }
@@ -21710,13 +21762,13 @@ __typedArg0 := let__14501
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17283 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17282, V5662)
+tmp17287 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17286, V5662)
 
 
-let__14503 := tmp17283
+let__14503 := tmp17287
 _ = let__14503
 
-tmp17304 := (func() Obj {
+tmp17308 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14503)
 }
@@ -21724,10 +21776,10 @@ __typedArg0 := let__14503
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-var ifres17284 Obj
+var ifres17288 Obj
 
-if True == tmp17304 {
-tmp17285 := (func() Obj {
+if True == tmp17308 {
+tmp17289 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14503)
 }
@@ -21735,10 +21787,10 @@ __typedArg0 := let__14503
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14504 := tmp17285
+let__14504 := tmp17289
 _ = let__14504
 
-tmp17286 := (func() Obj {
+tmp17290 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14503)
 }
@@ -21746,13 +21798,13 @@ __typedArg0 := let__14503
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17287 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17286, V5662)
+tmp17291 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17290, V5662)
 
 
-let__14505 := tmp17287
+let__14505 := tmp17291
 _ = let__14505
 
-tmp17303 := (func() Obj {
+tmp17307 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14505, Nil)
 }
@@ -21761,28 +21813,28 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17288 Obj
+var ifres17292 Obj
 
-if True == tmp17303 {
-tmp17289 := Call(__e, PrimFunc(symshen_4newpv), V5662)
+if True == tmp17307 {
+tmp17293 := Call(__e, PrimFunc(symshen_4newpv), V5662)
 
 
-let__14506 := tmp17289
+let__14506 := tmp17293
 _ = let__14506
 
-tmp17290 := Call(__e, PrimFunc(symshen_4incinfs))
+tmp17294 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp17290
+_ = tmp17294
 
-tmp17291 := MakeNative(func(__e *ControlFlow) {
-tmp17292 := Call(__e, PrimFunc(symshen_4curry), let__14502)
-
-
-tmp17293 := MakeNative(func(__e *ControlFlow) {
-tmp17294 := MakeNative(func(__e *ControlFlow) {
 tmp17295 := MakeNative(func(__e *ControlFlow) {
-tmp17296 := (func() Obj {
+tmp17296 := Call(__e, PrimFunc(symshen_4curry), let__14502)
+
+
+tmp17297 := MakeNative(func(__e *ControlFlow) {
+tmp17298 := MakeNative(func(__e *ControlFlow) {
+tmp17299 := MakeNative(func(__e *ControlFlow) {
+tmp17300 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symintern) {
 return PrimIntern(MakeString(":"))
 }
@@ -21790,7 +21842,7 @@ __typedArg0 := MakeString(":")
 return Call(__e, PrimFunc(symintern), __typedArg0)
 })()
 
-tmp17297 := (func() Obj {
+tmp17301 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
 return PrimCons(symverified, Nil)
 }
@@ -21799,64 +21851,73 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17298 := (func() Obj {
+tmp17302 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp17296, tmp17297)
+return PrimCons(tmp17300, tmp17301)
 }
-__typedArg0 := tmp17296
-__typedArg1 := tmp17297
+__typedArg0 := tmp17300
+__typedArg1 := tmp17301
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17299 := (func() Obj {
+tmp17303 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(let__14506, tmp17298)
+return PrimCons(let__14506, tmp17302)
 }
 __typedArg0 := let__14506
-__typedArg1 := tmp17298
+__typedArg1 := tmp17302
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-tmp17300 := (func() Obj {
+tmp17304 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(tmp17299, V5661)
+return PrimCons(tmp17303, V5661)
 }
-__typedArg0 := tmp17299
+__typedArg0 := tmp17303
 __typedArg1 := V5661
 return Call(__e, PrimFunc(symcons), __typedArg0, __typedArg1)
 })()
 
-__e.TailApply(PrimFunc(symshen_4t_d_1correct), let__14504, V5660, tmp17300, V5662, V5663, let__14497, V5665)
+__e.TailApply(PrimFunc(symshen_4t_d_1correct), let__14504, V5660, tmp17304, V5662, V5663, let__14497, V5665)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4cut), V5662, V5663, let__14497, tmp17295)
+__e.TailApply(PrimFunc(symshen_4cut), V5662, V5663, let__14497, tmp17299)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4system_1S_1h), let__14506, symboolean, V5661, V5662, V5663, let__14497, tmp17294)
+__e.TailApply(PrimFunc(symshen_4system_1S_1h), let__14506, symboolean, V5661, V5662, V5663, let__14497, tmp17298)
 return
 
 
 }, 0)
 
-__e.TailApply(PrimFunc(symbind), let__14506, tmp17292, V5662, V5663, let__14497, tmp17293)
+__e.TailApply(PrimFunc(symbind), let__14506, tmp17296, V5662, V5663, let__14497, tmp17297)
 return
 
 
 }, 0)
 
-tmp17301 := Call(__e, PrimFunc(symshen_4cut), V5662, V5663, let__14497, tmp17291)
+tmp17305 := Call(__e, PrimFunc(symshen_4cut), V5662, V5663, let__14497, tmp17295)
 
 
-tmp17302 := Call(__e, PrimFunc(symshen_4gc), V5662, tmp17301)
+tmp17306 := Call(__e, PrimFunc(symshen_4gc), V5662, tmp17305)
 
 
-ifres17288 = tmp17302
+ifres17292 = tmp17306
+
+
+} else {
+ifres17292 = False
+
+
+}
+
+ifres17288 = ifres17292
 
 
 } else {
@@ -21874,46 +21935,37 @@ ifres17284 = False
 
 }
 
-ifres17280 = ifres17284
+ifres17281 = ifres17284
 
 
 } else {
-ifres17280 = False
+ifres17281 = False
 
 
 }
 
-ifres17277 = ifres17280
+ifres17278 = ifres17281
 
 
 } else {
-ifres17277 = False
+ifres17278 = False
 
 
 }
 
-ifres17274 = ifres17277
+ifres17276 = ifres17278
 
 
 } else {
-ifres17274 = False
+ifres17276 = False
 
 
 }
 
-ifres17272 = ifres17274
-
-
-} else {
-ifres17272 = False
-
-
-}
-
-let__14498 := ifres17272
+let__14498 := ifres17276
 _ = let__14498
 
-tmp17317 := (func() Obj {
+tmp17321 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14498, False)
 }
@@ -21922,37 +21974,37 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
+if True == tmp17321 {
+tmp17317 := Call(__e, PrimFunc(symshen_4unlocked_2), V5663)
+
+
+var ifres17313 Obj
+
 if True == tmp17317 {
-tmp17313 := Call(__e, PrimFunc(symshen_4unlocked_2), V5663)
+tmp17314 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-var ifres17309 Obj
+_ = tmp17314
 
-if True == tmp17313 {
-tmp17310 := Call(__e, PrimFunc(symshen_4incinfs))
-
-
-_ = tmp17310
-
-tmp17311 := Call(__e, PrimFunc(symshen_4curry), V5659)
+tmp17315 := Call(__e, PrimFunc(symshen_4curry), V5659)
 
 
-tmp17312 := Call(__e, PrimFunc(symshen_4system_1S_1h), tmp17311, V5660, V5661, V5662, V5663, let__14497, V5665)
+tmp17316 := Call(__e, PrimFunc(symshen_4system_1S_1h), tmp17315, V5660, V5661, V5662, V5663, let__14497, V5665)
 
 
-ifres17309 = tmp17312
+ifres17313 = tmp17316
 
 
 } else {
-ifres17309 = False
+ifres17313 = False
 
 
 }
 
-let__14507 := ifres17309
+let__14507 := ifres17313
 _ = let__14507
 
-tmp17315 := (func() Obj {
+tmp17319 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14507, False)
 }
@@ -21961,7 +22013,7 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17315 {
+if True == tmp17319 {
 __e.TailApply(PrimFunc(symshen_4unlock), V5663, let__14497)
 return
 } else {
@@ -21978,12 +22030,12 @@ return
 
 }, 7)
 
-tmp17318 := Call(__e, ns2_1set, symshen_4t_d_1correct, tmp17270)
+tmp17322 := Call(__e, ns2_1set, symshen_4t_d_1correct, tmp17274)
 
 
-_ = tmp17318
+_ = tmp17322
 
-tmp17319 := MakeNative(func(__e *ControlFlow) {
+tmp17323 := MakeNative(func(__e *ControlFlow) {
 V5677 := __e.Get(1)
 _ = V5677
 V5678 := __e.Get(2)
@@ -22000,19 +22052,19 @@ V5683 := __e.Get(7)
 _ = V5683
 V5684 := __e.Get(8)
 _ = V5684
-tmp17326 := Call(__e, PrimFunc(symshen_4unlocked_2), V5682)
+tmp17330 := Call(__e, PrimFunc(symshen_4unlocked_2), V5682)
 
 
-var ifres17320 Obj
+var ifres17324 Obj
 
-if True == tmp17326 {
-tmp17321 := Call(__e, PrimFunc(symshen_4lazyderef), V5677, V5681)
+if True == tmp17330 {
+tmp17325 := Call(__e, PrimFunc(symshen_4lazyderef), V5677, V5681)
 
 
-let__14509 := tmp17321
+let__14509 := tmp17325
 _ = let__14509
 
-tmp17325 := (func() Obj {
+tmp17329 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14509, Nil)
 }
@@ -22021,39 +22073,39 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17322 Obj
+var ifres17326 Obj
 
-if True == tmp17325 {
-tmp17323 := Call(__e, PrimFunc(symshen_4incinfs))
-
-
-_ = tmp17323
-
-tmp17324 := Call(__e, PrimFunc(symis_b), V5678, V5680, V5681, V5682, V5683, V5684)
+if True == tmp17329 {
+tmp17327 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-ifres17322 = tmp17324
+_ = tmp17327
+
+tmp17328 := Call(__e, PrimFunc(symis_b), V5678, V5680, V5681, V5682, V5683, V5684)
+
+
+ifres17326 = tmp17328
 
 
 } else {
-ifres17322 = False
+ifres17326 = False
 
 
 }
 
-ifres17320 = ifres17322
+ifres17324 = ifres17326
 
 
 } else {
-ifres17320 = False
+ifres17324 = False
 
 
 }
 
-let__14508 := ifres17320
+let__14508 := ifres17324
 _ = let__14508
 
-tmp17358 := (func() Obj {
+tmp17362 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14508, False)
 }
@@ -22062,18 +22114,18 @@ __typedArg1 := False
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17358 {
-tmp17356 := Call(__e, PrimFunc(symshen_4unlocked_2), V5682)
+if True == tmp17362 {
+tmp17360 := Call(__e, PrimFunc(symshen_4unlocked_2), V5682)
 
 
-if True == tmp17356 {
-tmp17327 := Call(__e, PrimFunc(symshen_4lazyderef), V5677, V5681)
+if True == tmp17360 {
+tmp17331 := Call(__e, PrimFunc(symshen_4lazyderef), V5677, V5681)
 
 
-let__14510 := tmp17327
+let__14510 := tmp17331
 _ = let__14510
 
-tmp17354 := (func() Obj {
+tmp17358 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14510)
 }
@@ -22081,8 +22133,8 @@ __typedArg0 := let__14510
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17354 {
-tmp17328 := (func() Obj {
+if True == tmp17358 {
+tmp17332 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14510)
 }
@@ -22090,10 +22142,10 @@ __typedArg0 := let__14510
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14511 := tmp17328
+let__14511 := tmp17332
 _ = let__14511
 
-tmp17329 := (func() Obj {
+tmp17333 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14510)
 }
@@ -22101,16 +22153,16 @@ __typedArg0 := let__14510
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-let__14512 := tmp17329
+let__14512 := tmp17333
 _ = let__14512
 
-tmp17330 := Call(__e, PrimFunc(symshen_4lazyderef), V5678, V5681)
+tmp17334 := Call(__e, PrimFunc(symshen_4lazyderef), V5678, V5681)
 
 
-let__14513 := tmp17330
+let__14513 := tmp17334
 _ = let__14513
 
-tmp17352 := (func() Obj {
+tmp17356 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14513)
 }
@@ -22118,8 +22170,8 @@ __typedArg0 := let__14513
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17352 {
-tmp17331 := (func() Obj {
+if True == tmp17356 {
+tmp17335 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14513)
 }
@@ -22127,10 +22179,10 @@ __typedArg0 := let__14513
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14514 := tmp17331
+let__14514 := tmp17335
 _ = let__14514
 
-tmp17332 := (func() Obj {
+tmp17336 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14513)
 }
@@ -22138,13 +22190,13 @@ __typedArg0 := let__14513
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17333 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17332, V5681)
+tmp17337 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17336, V5681)
 
 
-let__14515 := tmp17333
+let__14515 := tmp17337
 _ = let__14515
 
-tmp17350 := (func() Obj {
+tmp17354 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14515)
 }
@@ -22152,8 +22204,8 @@ __typedArg0 := let__14515
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17350 {
-tmp17334 := (func() Obj {
+if True == tmp17354 {
+tmp17338 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14515)
 }
@@ -22161,13 +22213,13 @@ __typedArg0 := let__14515
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-tmp17335 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17334, V5681)
+tmp17339 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17338, V5681)
 
 
-let__14516 := tmp17335
+let__14516 := tmp17339
 _ = let__14516
 
-tmp17348 := (func() Obj {
+tmp17352 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14516, sym_1_1_6)
 }
@@ -22176,8 +22228,8 @@ __typedArg1 := sym_1_1_6
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17348 {
-tmp17336 := (func() Obj {
+if True == tmp17352 {
+tmp17340 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14515)
 }
@@ -22185,13 +22237,13 @@ __typedArg0 := let__14515
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17337 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17336, V5681)
+tmp17341 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17340, V5681)
 
 
-let__14517 := tmp17337
+let__14517 := tmp17341
 _ = let__14517
 
-tmp17346 := (func() Obj {
+tmp17350 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons_2) {
 return PrimIsPair(let__14517)
 }
@@ -22199,8 +22251,8 @@ __typedArg0 := let__14517
 return Call(__e, PrimFunc(symcons_2), __typedArg0)
 })()
 
-if True == tmp17346 {
-tmp17338 := (func() Obj {
+if True == tmp17350 {
+tmp17342 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symhd) {
 return PrimHead(let__14517)
 }
@@ -22208,10 +22260,10 @@ __typedArg0 := let__14517
 return Call(__e, PrimFunc(symhd), __typedArg0)
 })()
 
-let__14518 := tmp17338
+let__14518 := tmp17342
 _ = let__14518
 
-tmp17339 := (func() Obj {
+tmp17343 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symtl) {
 return PrimTail(let__14517)
 }
@@ -22219,13 +22271,13 @@ __typedArg0 := let__14517
 return Call(__e, PrimFunc(symtl), __typedArg0)
 })()
 
-tmp17340 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17339, V5681)
+tmp17344 := Call(__e, PrimFunc(symshen_4lazyderef), tmp17343, V5681)
 
 
-let__14519 := tmp17340
+let__14519 := tmp17344
 _ = let__14519
 
-tmp17344 := (func() Obj {
+tmp17348 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
 return PrimEqual(let__14519, Nil)
 }
@@ -22234,18 +22286,18 @@ __typedArg1 := Nil
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-if True == tmp17344 {
-tmp17341 := Call(__e, PrimFunc(symshen_4incinfs))
+if True == tmp17348 {
+tmp17345 := Call(__e, PrimFunc(symshen_4incinfs))
 
 
-_ = tmp17341
+_ = tmp17345
 
-tmp17342 := MakeNative(func(__e *ControlFlow) {
+tmp17346 := MakeNative(func(__e *ControlFlow) {
 __e.TailApply(PrimFunc(symshen_4t_d_1integrity), let__14512, let__14518, V5679, V5680, V5681, V5682, V5683, V5684)
 return
 }, 0)
 
-__e.TailApply(PrimFunc(symshen_4system_1S_1h), let__14511, let__14514, V5679, V5681, V5682, V5683, tmp17342)
+__e.TailApply(PrimFunc(symshen_4system_1S_1h), let__14511, let__14514, V5679, V5681, V5682, V5683, tmp17346)
 return
 
 
@@ -22299,15 +22351,15 @@ return
 
 }, 8)
 
-tmp17359 := Call(__e, ns2_1set, symshen_4t_d_1integrity, tmp17319)
+tmp17363 := Call(__e, ns2_1set, symshen_4t_d_1integrity, tmp17323)
 
 
-_ = tmp17359
+_ = tmp17363
 
-tmp17360 := MakeNative(func(__e *ControlFlow) {
+tmp17364 := MakeNative(func(__e *ControlFlow) {
 V5697 := __e.Get(1)
 _ = V5697
-tmp17369 := (func() Obj {
+tmp17373 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symabsvector_2) {
 return PrimIsVector(V5697)
 }
@@ -22315,8 +22367,8 @@ __typedArg0 := V5697
 return Call(__e, PrimFunc(symabsvector_2), __typedArg0)
 })()
 
-if True == tmp17369 {
-tmp17366 := (func() Obj {
+if True == tmp17373 {
+tmp17370 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symstring_2) {
 return PrimIsString(V5697)
 }
@@ -22324,20 +22376,20 @@ __typedArg0 := V5697
 return Call(__e, PrimFunc(symstring_2), __typedArg0)
 })()
 
-tmp17367 := (func() Obj {
+tmp17371 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symnot) {
-__typedB0, __typedOK0 := TypedBoolean(tmp17366)
+__typedB0, __typedOK0 := TypedBoolean(tmp17370)
 if __typedOK0 && HasCanonicalPrimitiveBinding(symnot) {
 return TypedMaterializeBoolean((!__typedB0))
 }}
-__typedArg0 := tmp17366
+__typedArg0 := tmp17370
 return Call(__e, PrimFunc(symnot), __typedArg0)
 })()
 
-var ifres17362 Obj
+var ifres17366 Obj
 
-if True == tmp17367 {
-tmp17364 := (func() Obj {
+if True == tmp17371 {
+tmp17368 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_5_1address) {
 return PrimVectorGet(V5697, MakeInteger(0))
 }
@@ -22346,37 +22398,37 @@ __typedArg1 := MakeInteger(0)
 return Call(__e, PrimFunc(sym_5_1address), __typedArg0, __typedArg1)
 })()
 
-tmp17365 := (func() Obj {
+tmp17369 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
-return PrimEqual(tmp17364, symshen_4print_1freshterm)
+return PrimEqual(tmp17368, symshen_4print_1freshterm)
 }
-__typedArg0 := tmp17364
+__typedArg0 := tmp17368
 __typedArg1 := symshen_4print_1freshterm
 return Call(__e, PrimFunc(sym_a), __typedArg0, __typedArg1)
 })()
 
-var ifres17363 Obj
+var ifres17367 Obj
 
-if True == tmp17365 {
-ifres17363 = True
+if True == tmp17369 {
+ifres17367 = True
 
 
 } else {
-ifres17363 = False
+ifres17367 = False
 
 
 }
 
-ifres17362 = ifres17363
+ifres17366 = ifres17367
 
 
 } else {
-ifres17362 = False
+ifres17366 = False
 
 
 }
 
-if True == ifres17362 {
+if True == ifres17366 {
 __e.Return(True)
 return
 } else {
@@ -22393,7 +22445,7 @@ return
 
 }, 1)
 
-__e.TailApply(ns2_1set, symshen_4freshterm_2, tmp17360)
+__e.TailApply(ns2_1set, symshen_4freshterm_2, tmp17364)
 return
 
 
