@@ -48,6 +48,16 @@ import (
 // faster overall. Tunable via -chunk-kb.
 var chunkTarget = 24 * 1024
 
+// certifiedKernel is the ShenOSKernel version this builder is tested against.
+// A slice of any other version is built with a warning, never refused.
+const certifiedKernel = "43.7"
+
+// knownManifestVersions are the manifest-version values this builder reads.
+// An unrecognised value is an error: the contract may have changed in a way
+// that ignoring unknown keys does not cover. A manifest with no
+// manifest-version line at all is still accepted.
+var knownManifestVersions = map[string]bool{"1": true, "2": true, "3": true, "4": true}
+
 type manifest struct {
 	kernel    string
 	init      string
@@ -79,8 +89,15 @@ func parseManifest(dir string) (*manifest, error) {
 			m.users = append(m.users, val)
 		case "needs-eval":
 			m.needsEval = val == "true"
-		case "manifest-version", "kernel-version", "primitive",
-			"primitive-optional", "global", "fn":
+		case "manifest-version":
+			if !knownManifestVersions[val] {
+				return nil, fmt.Errorf("unknown manifest-version %q (this builder reads 1, 2, 3 and 4)", val)
+			}
+		case "kernel-version":
+			if val != certifiedKernel {
+				fmt.Fprintf(os.Stderr, "yggdrasil-build: warning: kernel-version %s is not certified (certified: %s)\n", val, certifiedKernel)
+			}
+		case "primitive", "primitive-optional", "global", "fn":
 			// Informational. The kl runtime provides every KL primitive
 			// natively (registered in the kl package's init()), so the
 			// primitive= list needs no per-program action here.  fn= is
