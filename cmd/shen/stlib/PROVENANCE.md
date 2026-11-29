@@ -12,7 +12,8 @@ Canonical source (designated mirror of Tarver's uploads):
 - Repo: `pyrex41/shen-upstream` (formerly `pyrex41/shen-s41.1`; old URLs redirect)
 - Tag: `s42-pristine-20260825`
 - Archive SHA-256: `30abdc7e5a1e27b7a20109c1ed141e4712885e31f24d9710d16415fbbd4dfb23`
-- Files vendored from `Lib/StLib/` in that tag, byte-identical.
+- Files vendored from `Lib/StLib/` in that tag, byte-identical except as listed
+  under Patches.
 
 ## Why this exists
 
