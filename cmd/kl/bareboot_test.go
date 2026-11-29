@@ -61,8 +61,12 @@ func TestBareEvalLoopBootsKernel(t *testing.T) {
 	if len(lines) < 3 {
 		t.Fatalf("unexpected output:\n%s", got)
 	}
-	if v := lines[len(lines)-1]; !strings.HasSuffix(v, ` "43.7"`) {
-		t.Errorf("(version) line %q should end with \"43.7\"\n%s", v, got)
+	version, err := kl.KernelVersion()
+	if err != nil {
+		t.Fatal(err)
+	}
+	if v := lines[len(lines)-1]; !strings.HasSuffix(v, ` "`+version+`"`) {
+		t.Errorf("(version) line %q should end with %q\n%s", v, version, got)
 	}
 	for _, l := range lines[len(lines)-3 : len(lines)-1] {
 		if !strings.HasSuffix(l, " 2") {

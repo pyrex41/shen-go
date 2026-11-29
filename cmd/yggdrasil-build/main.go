@@ -31,6 +31,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -47,10 +48,6 @@ import (
 // printed through the kernel's string printer), so smaller chunks build
 // faster overall. Tunable via -chunk-kb.
 var chunkTarget = 24 * 1024
-
-// certifiedKernel is the ShenOSKernel version this builder is tested against.
-// A slice of any other version is built with a warning, never refused.
-const certifiedKernel = "43.7"
 
 // knownManifestVersions are the manifest-version values this builder reads.
 // An unrecognised value is an error: the contract may have changed in a way
@@ -94,8 +91,11 @@ func parseManifest(dir string) (*manifest, error) {
 				return nil, fmt.Errorf("unknown manifest-version %q (this builder reads 1, 2, 3 and 4)", val)
 			}
 		case "kernel-version":
-			if val != certifiedKernel {
-				fmt.Fprintf(os.Stderr, "yggdrasil-build: warning: kernel-version %s is not certified (certified: %s)\n", val, certifiedKernel)
+			// The builder is certified for every kernel in the tree. A
+			// slice of any other version is built with a warning, never
+			// refused.
+			if !slices.Contains(kl.SupportedKernels, val) {
+				fmt.Fprintf(os.Stderr, "yggdrasil-build: warning: kernel-version %s is not certified (certified: %s)\n", val, strings.Join(kl.SupportedKernels, ", "))
 			}
 		case "primitive", "primitive-optional", "global", "fn":
 			// Informational. The kl runtime provides every KL primitive
@@ -208,7 +208,13 @@ func evalKLValue(e *kl.ControlFlow, src string) (kl.Obj, error) {
 // put/get (issue #46: the interpreted put's tail call inside trap-error
 // escapes the interpreter's recover).
 func bootCompilerImage(e *kl.ControlFlow, root string) error {
-	if err := kl.BootKernel(e, filepath.Join(root, "kernel", "klambda")); err != nil {
+	// The compiler image runs on the selected kernel ($SHEN_KERNEL); the
+	// artifact runs on whatever kernel the slice carries.
+	kernelDir, err := kl.FindKernelDir(root)
+	if err != nil {
+		return err
+	}
+	if err := kl.BootKernel(e, kernelDir); err != nil {
 		return err
 	}
 	if err := evalKL(e, "(load "+klPath(filepath.Join(root, "src", "compiler.shen"))+")"); err != nil {

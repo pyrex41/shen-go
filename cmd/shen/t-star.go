@@ -1,3 +1,5 @@
+//go:build !shen43.4
+
 package main
 
 import . "github.com/pyrex41/shen-go/kl"

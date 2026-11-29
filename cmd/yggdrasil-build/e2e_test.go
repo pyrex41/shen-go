@@ -36,7 +36,7 @@ func TestArtifactBootsWithInitOnNatives(t *testing.T) {
 
 	var kernel strings.Builder
 	for _, f := range kl.KernelLoadOrder {
-		src, err := os.ReadFile(filepath.Join(root, "kernel", "klambda", f))
+		src, err := os.ReadFile(filepath.Join(root, "kernel", kl.BuildKernel, "klambda", f))
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -137,7 +137,7 @@ func TestArtifactBootsWithLoweredKernelDefuns(t *testing.T) {
 	var kernel strings.Builder
 	dropped := 0
 	for _, f := range kl.KernelLoadOrder {
-		src, err := os.ReadFile(filepath.Join(root, "kernel", "klambda", f))
+		src, err := os.ReadFile(filepath.Join(root, "kernel", kl.BuildKernel, "klambda", f))
 		if err != nil {
 			t.Fatal(err)
 		}

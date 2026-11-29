@@ -19,13 +19,37 @@ A standard library (filter, mapc, fold, sort, …) loads at startup from Tarver'
 
 StLib is compiled into the binary for faster startup. Regenerate it after changing the vendored sources or compiler with `python3 scripts/generate-stlib.py`. The source digest test detects stale artifacts. Set `SHEN_STDLIB_INTERPRETED=1` to compare with the original loader.
 
+## Kernels
+
+Shen/Go carries ShenOSKernel **43.7** (the default) and **43.4**, one directory each under `kernel/`. The kernel is compiled into `shen`, so it is chosen when building:
+
+```
+make shen                      # 43.7
+make shen SHEN_KERNEL=43.4     # 43.4
+go build -tags shen43.4 ./cmd/shen
+```
+
+`make test SHEN_KERNEL=43.4` and `make certify SHEN_KERNEL=43.4` run the tests and that kernel's own suites. Programs that load KLambda at boot (`cmd/yggdrasil-build`'s compiler image, `kl equiv-check`) also read the `SHEN_KERNEL` environment variable at run time. The built `shen` binary does not: its kernel is fixed. An unknown version is an error that lists the supported ones. Plain `go build` ignores `SHEN_KERNEL`; use the tag.
+
+Each build has the StLib of its kernel (`cmd/shen/stlib/PROVENANCE.md`). In the 43.7 build every StLib export is a system function, so a program cannot redefine names such as `filter` or `g` outside a package; the 43.4 build behaves as before.
+
+Where kernels differ, the Go natives look for the feature in the loaded kernel (such as `shen.dict-index`), not for a version number, so shaken slices of either kernel work.
+
+### Adding a kernel
+
+1. Add the version and archive SHA-256 to `scripts/fetch-kernel.sh`, run it, and write `kernel/<version>/klambda/PROVENANCE.md`.
+2. Put the version first in `SupportedKernels` (`kl/kernelversion.go`) and add it to `SUPPORTED_KERNELS` in the `Makefile`, the CI matrix and `suiteCounts` (`certification/`).
+3. Move the old default to its own tag: `kl/kernelversion_k*.go`, `cmd/shen/stlib_k*.go`, `cmd/shen/stlibcompiled/embed*.go`, and the default paths in `compiled/*.kl`.
+4. `make generate SHEN_KERNEL=<version>` for every version.
+5. Diff the new `klambda/` against the previous one and check each changed definition against the natives (`kl/kernelfast.go`, `kl/prologfast.go`, `codegen/`) and the StLib. `EQUIV_WRITE=1 go test ./kl -run TestEquivTable` regenerates the equivalence table.
+
 ## Tests
 
 Three layers, three questions:
 
 | Command | Question |
 |---------|----------|
-| `make certify` | Does this port implement Shen? Official ShenOSKernel 43.7 suite. |
+| `make certify` | Does this port implement Shen? Official ShenOSKernel suite of the selected kernel. |
 | `make test` | Do our VM/CLI internals work? Fast Go tests; skip cert with `-short`. |
 | `make test-all` | Both of the above. Prefer this over `go test ./...` (that would cache cert). |
 
@@ -57,17 +81,15 @@ A caught or uncaught Shen error leaves nothing on stdout. To see where the inter
 
 ## Bootstrap
 
-To regenerate `cmd/shen/*.go` from the KLambda kernel:
+To regenerate the modules and StLib compiled from a kernel:
 
 ```
-cd compiled
-kl
-(load-file "script.kl")
-cd ..
+make generate                      # 43.7: cmd/shen/*.go
+make generate SHEN_KERNEL=43.4     # 43.4: cmd/shen/*_k434.go
 make shen
 ```
 
-`kl` is a small KLambda interpreter. `script.kl` loads the ShenOSKernel 43.7 modules (shen-sources tag `shen-43.7`) (defuns only, so order does not matter), runs `shen.initialise`, then compiles Shen → KL → IR → Go, one Go file per module (`dict.go` and `init.go` included). At startup `regist` (`cmd/shen/main.go`) runs the module thunks, swaps in the native `hash`, installs the native kernel hot paths and calls `shen.initialise`. Provenance (tag, commit, SHA-256, lineage choice): `kernel/klambda/PROVENANCE.md`.
+`kl` is a small KLambda interpreter. `scripts/generate-kernel.py` runs `script.kl`, which loads the selected kernel's modules (defuns only, so order does not matter), runs `shen.initialise`, then compiles Shen → KL → IR → Go, one Go file per module (`dict.go` and `init.go` included). At startup `regist` (`cmd/shen/main.go`) runs the module thunks, swaps in the native `hash`, installs the native kernel hot paths and calls `shen.initialise`. Provenance (tag, commit, SHA-256, lineage choice): `kernel/<version>/klambda/PROVENANCE.md`.
 
 The generator named in `script.kl` must match the committed kernel: `cmd/shen/*.go` is the output of `make-code-generator` (unsealed: primitives go through the guarded helpers in `kl/guarded.go`, which honour a rebinding), and regenerating with `make-sealed-code-generator` rewrites every file. `script.kl` pins `shen.*gensym*` after loading `compiler.shen` because the `tmp`/`ifres` register names in the IR, and so in the Go, continue from wherever compiling `compiler.shen` left the counter; without the pin an edit to `compiler.shen` renames every register (the KL reader has no comment syntax, so the pin is explained here). Symbol declarations in `launcher.go` come out in map order, so a fresh regeneration reorders that block; the content is the same. `cmd/shen`'s `TestCompiledKernelHasNoFailDots` rejects a kernel whose IR went through the `~R` printer (issue #54).
 

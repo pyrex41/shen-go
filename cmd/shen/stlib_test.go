@@ -13,12 +13,13 @@ import (
 	"time"
 
 	"github.com/pyrex41/shen-go/cmd/shen/stlibcompiled"
+	"github.com/pyrex41/shen-go/kl"
 )
 
 func TestCompiledStdlibMatchesVendoredSources(t *testing.T) {
 	h := sha256.New()
 	for _, file := range stlibInstallOrder {
-		data, err := stlibFS.ReadFile(file)
+		data, err := stlibRead(file)
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -35,7 +36,7 @@ func TestCompiledStdlibMatchesGeneratorInputs(t *testing.T) {
 		"scripts/generate-stlib.py", "src/compiler.shen", "codegen/codegen.go",
 		"cmd/kl/codegen.go", "cmd/kl/plugin.go",
 	}
-	kernel, err := filepath.Glob("../../kernel/klambda/*.kl")
+	kernel, err := filepath.Glob("../../kernel/" + kl.BuildKernel + "/klambda/*.kl")
 	if err != nil {
 		t.Fatal(err)
 	}

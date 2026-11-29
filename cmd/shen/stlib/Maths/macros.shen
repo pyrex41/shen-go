@@ -4,8 +4,7 @@
                 tan120 sin135 cos135 cos150 tan150 cos210 tan210 sin225 cos225 sin240
                 tan240 sin300 tan300 sin315 cos315 cos330 tan330 sinh cosh tanh sech 
                 csch power factorial prime? unix div modf product summation set-tolerance tolerance
-                coth for sq cube newv abs approx log log2 loge log10 g
-                to stop step constructor end done]
+                coth for sq cube newv abs approx log log2 loge log10 g to stop done]
                 
 (defmacro maths-macro
   [log10 N] -> [log10 N [tolerance]]

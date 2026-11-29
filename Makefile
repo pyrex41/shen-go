@@ -1,6 +1,22 @@
-.PHONY: all kl shen shen-pgo docker test certify test-all precompile yggdrasil-build
+# The ShenOSKernel to build and test against: `make shen SHEN_KERNEL=43.4`.
+# Each has a directory under kernel/. 43.7 is the default.
+SHEN_KERNEL ?= 43.7
+SUPPORTED_KERNELS := 43.7 43.4
+ifneq ($(words $(SHEN_KERNEL))-$(filter $(SUPPORTED_KERNELS),$(SHEN_KERNEL)),1-$(SHEN_KERNEL))
+$(error unknown kernel SHEN_KERNEL=$(SHEN_KERNEL) (supported: $(SUPPORTED_KERNELS)))
+endif
+export SHEN_KERNEL
+# The tag selects the compiled-in kernel; it reaches the go commands tests run.
+export GOFLAGS := $(strip $(GOFLAGS) -tags=shen$(SHEN_KERNEL))
+
+.PHONY: generate all kl shen shen-pgo docker test certify test-all precompile yggdrasil-build
 
 all: kl shen
+
+# Regenerate the selected kernel's compiled modules and StLib.
+generate:
+	python3 scripts/generate-kernel.py
+	python3 scripts/generate-stlib.py
 
 kl:
 	go install github.com/pyrex41/shen-go/cmd/kl
@@ -45,7 +61,7 @@ precompile:
 	@go build -o klc ./cmd/kl
 	@rm -rf compiled/_in* compiled/plugintmp*
 	@cp "$(FILE)" compiled/_in.shen
-	@cd compiled && ../klc < precompile.kl > /tmp/shen-precompile.log 2>&1 || { cat /tmp/shen-precompile.log; exit 1; }
+	@cd compiled && sed "s|/kernel/43.7/|/kernel/$(SHEN_KERNEL)/|" precompile.kl | ../klc > /tmp/shen-precompile.log 2>&1 || { cat /tmp/shen-precompile.log; exit 1; }
 	@grep -q '\[go-build-plugin\]' /tmp/shen-precompile.log || { echo "precompile failed:"; cat /tmp/shen-precompile.log; exit 1; }
 	@mkdir -p "$(dir $(OUT))"
 	@mv compiled/_in.so "$(OUT)"
@@ -65,11 +81,12 @@ docker:
 	cp -a /tmp/shen ./shen
 
 # certify: run ONLY the canonical Shen kernel certification suite (the official
-# ShenOSKernel acceptance tests under kernel/tests). This is the external bar
+# ShenOSKernel acceptance tests under
+# kernel/<version>/tests). This is the external bar
 # for "Certified" — distinct from our own tests below.
 #
 # -count=1 disables Go's test result cache: the cert execs the freshly-built
-# binary against kernel/tests (inputs Go's cache can't see), so a cached PASS
+# binary against those tests (inputs Go's cache can't see), so a cached PASS
 # could be stale. Certification must always actually run.
 certify:
 	go test -v -count=1 ./certification/

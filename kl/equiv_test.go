@@ -952,8 +952,14 @@ func randomCases(row string, sig []kind) []EquivCase {
 	for i := 0; i < randomPerRow; i++ {
 		c := EquivCase{Name: fmt.Sprintf("random:%d", i)}
 		if propertyRows[row] {
-			// Size 1 puts every key in one bucket (usable since 43.5).
-			size := g.pick("1", "2", "3", "7")
+			// Size 1 puts every key in one bucket. It is usable only where
+			// the kernel has shen.dict-index (43.5 on): before that (hash N
+			// 1) is 1, one past the only bucket.
+			sizes := []string{"2", "3", "7"}
+			if kernelBound("shen.dict-index") != nil {
+				sizes = append([]string{"1"}, sizes...)
+			}
+			size := g.pick(sizes...)
 			c.Setup = append(c.Setup, "(set equiv.*pv* (shen.dict "+size+"))")
 			for n := g.r.Intn(4); n > 0; n-- {
 				c.Setup = append(c.Setup, "(put "+g.value(kPropKey)+" "+g.value(kPropKey)+" "+g.any(1)+" (value equiv.*pv*))")
@@ -997,6 +1003,15 @@ func bootEquivKernel(t *testing.T, names []string) *ControlFlow {
 	return &equivCF
 }
 
+func selectedKernel(t *testing.T) string {
+	t.Helper()
+	v, err := KernelVersion()
+	if err != nil {
+		t.Fatal(err)
+	}
+	return v
+}
+
 // rowNotes is prose attached to rows whose disagreement has a known origin.
 // It is data for the reader of equiv.json, not an excuse: the row stays
 // unverified.
@@ -1017,7 +1032,7 @@ func defunArity(t *testing.T, dir, name string) int {
 
 func equivHarnessDoc() EquivHarness {
 	return EquivHarness{
-		KLSide: "equiv.NAME is the kernel's own (defun NAME …) from kernel/klambda, run as KL bytecode. " +
+		KLSide: "equiv.NAME is the kernel's own (defun NAME …) from kernel/<version>/klambda, run as KL bytecode. " +
 			"Every kernel defun its body reaches is loaded the same way and is listed in kl_helpers, so no native under test runs on this side. " +
 			"One name stays native: hash, the port's native hash, which is installed at boot before any property vector exists.",
 		NativeSide: "NAME as bound after kl.InstallKernelFast. That is the Go function named in the native field.",
@@ -1043,7 +1058,14 @@ func equivHarnessDoc() EquivHarness {
 
 // ---- the test ----------------------------------------------------------------
 
-const equivJSONPath = "equiv.json"
+// equivJSONPath is the selected kernel's table: equiv.json for the default
+// kernel, equiv-<version>.json for an older one.
+var equivJSONPath = func() string {
+	if v, err := KernelVersion(); err == nil && v != SupportedKernels[0] {
+		return "equiv-" + v + ".json"
+	}
+	return "equiv.json"
+}()
 
 func buildEquivTable(t *testing.T) EquivTable {
 	t.Helper()
@@ -1083,7 +1105,7 @@ func buildEquivTable(t *testing.T) EquivTable {
 	}
 
 	e := bootEquivKernel(t, names)
-	table := EquivTable{Port: "shen-go", Kernel: "ShenOSKernel 43.7", Harness: equivHarnessDoc()}
+	table := EquivTable{Port: "shen-go", Kernel: "ShenOSKernel " + selectedKernel(t), Harness: equivHarnessDoc()}
 	for _, b := range bindings {
 		sig := rowSignature[b.kernelFn]
 		if len(sig) != b.arity {

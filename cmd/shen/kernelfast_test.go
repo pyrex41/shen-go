@@ -3,6 +3,8 @@ package main
 import (
 	"testing"
 	"time"
+
+	"github.com/pyrex41/shen-go/kl"
 )
 
 // End-to-end checks that InstallKernelFast's natives agree with the kernel
@@ -93,6 +95,10 @@ func TestNativePropertiesShareKernelBuckets(t *testing.T) {
 	bin := buildShen(t)
 	const keys = `[k1 k2 k3 k4 k5 k6 k7 k8 k9 k10 k11 k12]`
 	for _, size := range []string{"1", "2", "3", "20"} {
+		// Size 1 is usable only on a kernel with shen.dict-index.
+		if size == "1" && kl.BuildKernel == "43.4" {
+			continue
+		}
 		written := `(let D (shen.dict ` + size + `) (do (map (/. K (put K a K D)) ` + keys + `) `
 		// Native writes, kernel reads.
 		for _, check := range []string{

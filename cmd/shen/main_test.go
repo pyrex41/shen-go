@@ -13,6 +13,8 @@ import (
 	"sync"
 	"testing"
 	"time"
+
+	"github.com/pyrex41/shen-go/kl"
 )
 
 var (
@@ -71,7 +73,7 @@ func TestPipedStdinEOFExitsRepl(t *testing.T) {
 	}
 
 	out := string(output)
-	if !strings.Contains(out, "43.7") {
+	if !strings.Contains(out, kl.BuildKernel) {
 		t.Fatalf("expected version output, got:\n%s", out)
 	}
 	if strings.Contains(out, "error: empty stream") {
@@ -192,7 +194,7 @@ func TestLauncherVersionAndBadArgs(t *testing.T) {
 	if err != nil {
 		t.Fatalf("shen --version exited with error: %v\n%s", err, out)
 	}
-	if !strings.Contains(out, "43.7") {
+	if !strings.Contains(out, kl.BuildKernel) {
 		t.Fatalf("expected version string, got:\n%s", out)
 	}
 

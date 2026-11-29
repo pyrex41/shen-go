@@ -47,7 +47,7 @@ func TestManifestVersion(t *testing.T) {
 }
 
 func TestKernelVersionOnlyWarns(t *testing.T) {
-	for version, warns := range map[string]bool{"43.7": false, "43.4": true, "44.0": true} {
+	for version, warns := range map[string]bool{"43.7": false, "43.4": false, "43.2": true, "44.0": true} {
 		out, err := parseWithStderr(t, "kernel-version="+version+"\n")
 		if err != nil {
 			t.Errorf("kernel-version=%s: %v", version, err)

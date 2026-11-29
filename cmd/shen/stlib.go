@@ -20,39 +20,6 @@ import (
 //go:embed stlib
 var stlibFS embed.FS
 
-// stlibInstallOrder mirrors Lib/StLib/install.shen. Order is load-bearing:
-// each Maths/Strings/Vectors macros file and every .dtype must precede the
-// sources that use them, and package-stlib.shen (which unions the sub-package
-// externals into the `stlib` package) comes last.
-var stlibInstallOrder = []string{
-	"stlib/Data/data.shen",
-	"stlib/Symbols/symbols1.shen",
-	"stlib/Symbols/symbols2.shen",
-	"stlib/Maths/macros.shen",
-	"stlib/Maths/maths.shen",
-	"stlib/Maths/rationals.dtype",
-	"stlib/Maths/rationals.shen",
-	"stlib/Maths/complex.dtype",
-	"stlib/Maths/complex.shen",
-	"stlib/Maths/numerals.dtype",
-	"stlib/Maths/numerals.shen",
-	"stlib/Lists/lists.shen",
-	"stlib/Strings/macros.shen",
-	"stlib/Strings/strings.shen",
-	"stlib/Strings/smart.shen",
-	"stlib/Vectors/macros.shen",
-	"stlib/IO/prettyprint.shen",
-	"stlib/IO/delete-file.shen",
-	"stlib/IO/files.shen",
-	"stlib/Tuples/tuples.shen",
-	"stlib/package-stlib.shen",
-}
-
-// stlibSystemf registers every StLib export, functions and syntax tokens
-// alike (to, done, ...), so that packages leave their spelling alone. It is the
-// tail of ShenOSKernel 43.7's lib/stlib/install.shen.
-const stlibSystemf = "(map (fn systemf) (external stlib))"
-
 // loadStdlib installs the standard library into the running image. Normally it
 // uses source-bound generated Go and replays the reader's arity, package, and
 // macro effects. SHEN_STDLIB_INTERPRETED=1 selects the original load path for
@@ -66,7 +33,7 @@ const stlibSystemf = "(map (fn systemf) (external stlib))"
 func loadStdlib(e *kl.ControlFlow) {
 	var b strings.Builder
 	for _, f := range stlibInstallOrder {
-		data, err := stlibFS.ReadFile(f)
+		data, err := stlibRead(f)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "shen: stdlib embed read %s: %v\n", f, err)
 			return

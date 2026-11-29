@@ -31,7 +31,7 @@ import (
 func equivCheckMain(args []string, stdout, stderr io.Writer) int {
 	fs := flag.NewFlagSet("kl equiv-check", flag.ContinueOnError)
 	fs.SetOutput(stderr)
-	kernelDir := fs.String("kernel-dir", "", "kernel/klambda directory (default: found by walking up from the current directory)")
+	kernelDir := fs.String("kernel-dir", "", "kernel/<version>/klambda directory (default: found by walking up from the current directory)")
 	fs.Usage = func() {
 		fmt.Fprintf(stderr, "usage: kl equiv-check [-kernel-dir DIR] path/to/equiv.json\n")
 		fs.PrintDefaults()
