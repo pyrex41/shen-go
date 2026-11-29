@@ -108,6 +108,11 @@ func TestNativePropertiesShareKernelBuckets(t *testing.T) {
 		if got := evalBounded(t, bin, expr, 30*time.Second); got != "true" {
 			t.Errorf("size %s, kernel writes, native reads: got %q", size, got)
 		}
+		// arity reads the property vector natively too.
+		expr = `(do (set *property-vector* (shen.dict ` + size + `)) (map (/. K (shen.dict-> (value *property-vector*) K [[arity | 7]])) ` + keys + `) (= [7 7] [(arity k1) (arity k12)]))`
+		if got := evalBounded(t, bin, expr, 30*time.Second); got != "true" {
+			t.Errorf("size %s, kernel writes, native arity reads: got %q", size, got)
+		}
 	}
 }
 
