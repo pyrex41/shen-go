@@ -605,12 +605,9 @@ func main() {
 	try_1catch = PrimFunc(MakeSymbol("try-catch"))
 
 	var e ControlFlow
-	// Swap in the native hash BEFORE running any kernel chunk, so the hash is
-	// already its final form when the first dict is written -- by the
-	// manifest's init function (shen.initialise on 43.1) or, for a kernel
-	// that initialises inline, by a kernel chunk. Whatever hash is live when
-	// the first dict op runs stays live for every later read -- no mid-boot
-	// swap, so no mismatch.
+	// Swap in the native hash BEFORE running any kernel chunk, for a kernel
+	// that initialises inline and writes dicts from a chunk. A kernel with an
+	// init function has the native bound again after its chunks, below.
 	BindSymbolFunc(MakeSymbol("hash"), MakePrimitive("hash", 2, PrimHash))
 	// Swap interpreted kernel functions for natives (arity/fn, empty?, get/put,
 	// integer?, not, list/vector helpers, …) after every kernel chunk, the way
@@ -654,6 +651,11 @@ func main() {
 	runHelper("InstallIntegerGuard", InstallIntegerGuard)
 `)
 	if m.init != "" {
+		// A kernel chunk's own (defun hash ...) replaced the native bound
+		// above, and the native put/get/arity always hash with PrimHash, so
+		// the kernel's dict.kl must too. Chunks of a kernel with an init
+		// function are defuns only: no dictionary has been written yet.
+		b.WriteString("\tBindSymbolFunc(MakeSymbol(\"hash\"), MakePrimitive(\"hash\", 2, PrimHash))\n")
 		fmt.Fprintf(&b, "\trun(&e, %q, PrimFunc(MakeSymbol(%q)))\n", m.init, m.init)
 	}
 	if m.needsEval {
