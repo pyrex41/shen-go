@@ -75,7 +75,7 @@ shen-exe:
 
 
 docker:
-	docker build -t shen-go .
+	docker build --build-arg SHEN_KERNEL=$(SHEN_KERNEL) -t shen-go .
 	docker run -i -t --rm -v /tmp:/tmp shen-go \
 		/bin/sh -c 'cp -a /usr/local/bin/shen /tmp/'
 	cp -a /tmp/shen ./shen
