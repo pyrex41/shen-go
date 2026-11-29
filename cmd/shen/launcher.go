@@ -5,119 +5,119 @@ import . "github.com/pyrex41/shen-go/kl"
 var LauncherMain = MakeNative0(func(__e *ControlFlow) Obj {
 _ = MakeString("Copyright (c) 2019 Bruno Deferrari.\nBSD 3-Clause License: http://opensource.org/licenses/BSD-3-Clause")
 
-tmp21142 := MakeNative1(func(__e *ControlFlow, V7374 Obj) Obj {
-tmp21143 := Call1(__e, SymFn(symread_1file), V7374)
+tmp21152 := MakeNative1(func(__e *ControlFlow, V7380 Obj) Obj {
+tmp21153 := Call1(__e, SymFn(symread_1file), V7380)
 
 
-let__21138 := tmp21143
-_ = let__21138
+let__21148 := tmp21153
+_ = let__21148
 
-tmp21144 := MakeNative1(func(__e *ControlFlow, Z7376 Obj) Obj {
-return TailCall1(__e, SymFn(symeval), Z7376)
+tmp21154 := MakeNative1(func(__e *ControlFlow, Z7382 Obj) Obj {
+return TailCall1(__e, SymFn(symeval), Z7382)
 panic("unreachable")
 })
 
-return TailCall2(__e, SymFn(symmap), tmp21144, let__21138)
-
-
-panic("unreachable")
-})
-
-tmp21145 := Call2(__e, ns2_1set, symshen_4x_4launcher_4quiet_1load, tmp21142)
-
-
-_ = tmp21145
-
-tmp21146 := MakeNative0(func(__e *ControlFlow) Obj {
-tmp21147 := Call0(__e, SymFn(symversion))
-
-
-tmp21148 := Call0(__e, SymFn(symlanguage))
-
-
-tmp21149 := Call0(__e, SymFn(symport))
-
-
-tmp21150 := GCons(__e, tmp21149, Nil)
-
-tmp21151 := GCons(__e, tmp21148, tmp21150)
-
-tmp21152 := Call0(__e, SymFn(symimplementation))
-
-
-tmp21153 := Call0(__e, SymFn(symrelease))
-
-
-tmp21154 := GCons(__e, tmp21153, Nil)
-
-tmp21155 := GCons(__e, tmp21152, tmp21154)
-
-tmp21156 := GCons(__e, tmp21155, Nil)
-
-tmp21157 := GCons(__e, symimplementation, tmp21156)
-
-tmp21158 := GCons(__e, tmp21151, tmp21157)
-
-tmp21159 := GCons(__e, symport, tmp21158)
-
-tmp21160 := Call3(__e, SymFn(symshen_4app), tmp21159, MakeString("\n"), symshen_4r)
-
-
-return TailCall3(__e, SymFn(symshen_4app), tmp21147, PrimGuard2(__e, symcn, PrimStringConcat, MakeString(" "), tmp21160), symshen_4a)
+return TailCall2(__e, SymFn(symmap), tmp21154, let__21148)
 
 
 panic("unreachable")
 })
 
-tmp21162 := Call2(__e, ns2_1set, symshen_4x_4launcher_4version_1string, tmp21146)
+tmp21155 := Call2(__e, ns2_1set, symshen_4x_4launcher_4quiet_1load, tmp21152)
 
 
-_ = tmp21162
+_ = tmp21155
 
-tmp21163 := MakeNative1(func(__e *ControlFlow, V7377 Obj) Obj {
-tmp21164 := Call3(__e, SymFn(symshen_4app), V7377, MakeString(" [--version] [--help] <COMMAND> [<ARGS>]\n\ncommands:\n    repl\n        Launches the interactive REPL.\n        Default action if no command is supplied.\n\n    script <FILE> [<ARGS>]\n        Runs the script in FILE. *argv* is set to [FILE | ARGS].\n\n    eval <ARGS>\n        Evaluates expressions and files. ARGS are evaluated from\n        left to right and can be a combination of:\n            -e, --eval <EXPR>\n                Evaluates EXPR and prints result.\n            -l, --load <FILE>\n                Reads and evaluates FILE.\n            -q, --quiet\n                Silences interactive output.\n            -s, --set <KEY> <VALUE>\n                Evaluates KEY, VALUE and sets as global.\n            -r, --repl\n                Launches the interactive REPL after evaluating\n                all the previous expresions."), symshen_4a)
+tmp21156 := MakeNative0(func(__e *ControlFlow) Obj {
+tmp21157 := Call0(__e, SymFn(symversion))
 
 
-return PrimGuard2(__e, symcn, PrimStringConcat, MakeString("Usage: "), tmp21164)
+tmp21158 := Call0(__e, SymFn(symlanguage))
+
+
+tmp21159 := Call0(__e, SymFn(symport))
+
+
+tmp21160 := GCons(__e, tmp21159, Nil)
+
+tmp21161 := GCons(__e, tmp21158, tmp21160)
+
+tmp21162 := Call0(__e, SymFn(symimplementation))
+
+
+tmp21163 := Call0(__e, SymFn(symrelease))
+
+
+tmp21164 := GCons(__e, tmp21163, Nil)
+
+tmp21165 := GCons(__e, tmp21162, tmp21164)
+
+tmp21166 := GCons(__e, tmp21165, Nil)
+
+tmp21167 := GCons(__e, symimplementation, tmp21166)
+
+tmp21168 := GCons(__e, tmp21161, tmp21167)
+
+tmp21169 := GCons(__e, symport, tmp21168)
+
+tmp21170 := Call3(__e, SymFn(symshen_4app), tmp21169, MakeString("\n"), symshen_4r)
+
+
+return TailCall3(__e, SymFn(symshen_4app), tmp21157, PrimGuard2(__e, symcn, PrimStringConcat, MakeString(" "), tmp21170), symshen_4a)
 
 
 panic("unreachable")
 })
 
-tmp21165 := Call2(__e, ns2_1set, symshen_4x_4launcher_4help_1text, tmp21163)
+tmp21172 := Call2(__e, ns2_1set, symshen_4x_4launcher_4version_1string, tmp21156)
 
 
-_ = tmp21165
+_ = tmp21172
 
-tmp21166 := (func() Obj {
+tmp21173 := MakeNative1(func(__e *ControlFlow, V7383 Obj) Obj {
+tmp21174 := Call3(__e, SymFn(symshen_4app), V7383, MakeString(" [--version] [--help] <COMMAND> [<ARGS>]\n\ncommands:\n    repl\n        Launches the interactive REPL.\n        Default action if no command is supplied.\n\n    script <FILE> [<ARGS>]\n        Runs the script in FILE. *argv* is set to [FILE | ARGS].\n\n    eval <ARGS>\n        Evaluates expressions and files. ARGS are evaluated from\n        left to right and can be a combination of:\n            -e, --eval <EXPR>\n                Evaluates EXPR and prints result.\n            -l, --load <FILE>\n                Reads and evaluates FILE.\n            -q, --quiet\n                Silences interactive output.\n            -s, --set <KEY> <VALUE>\n                Evaluates KEY, VALUE and sets as global.\n            -r, --repl\n                Launches the interactive REPL after evaluating\n                all the previous expresions."), symshen_4a)
+
+
+return PrimGuard2(__e, symcn, PrimStringConcat, MakeString("Usage: "), tmp21174)
+
+
+panic("unreachable")
+})
+
+tmp21175 := Call2(__e, ns2_1set, symshen_4x_4launcher_4help_1text, tmp21173)
+
+
+_ = tmp21175
+
+tmp21176 := (func() Obj {
 var __self Obj
 __self = MakeNative1(func(__e *ControlFlow, __self1 Obj) Obj {
 __selftop:
-V7378 := __self1
-_ = V7378
-tmp21173 := GEq(__e, Nil, V7378)
+V7384 := __self1
+_ = V7384
+tmp21183 := GEq(__e, Nil, V7384)
 
-if True == tmp21173 {
+if True == tmp21183 {
 return GCons(__e, symsuccess, Nil)
 } else {
-tmp21171 := GConsP(__e, V7378)
+tmp21181 := GConsP(__e, V7384)
 
-if True == tmp21171 {
-tmp21167 := GHd(__e, V7378)
+if True == tmp21181 {
+tmp21177 := GHd(__e, V7384)
 
-tmp21168 := Call1(__e, SymFn(symthaw), tmp21167)
+tmp21178 := Call1(__e, SymFn(symthaw), tmp21177)
 
 
-_ = tmp21168
+_ = tmp21178
 
-tmp21169 := GTl(__e, V7378)
+tmp21179 := GTl(__e, V7384)
 
 if SymFn(symshen_4x_4launcher_4execute_1all) == __self {
-__self1 = tmp21169
+__self1 = tmp21179
 __e.Tick()
 goto __selftop
 }
-return TailCall1(__e, SymFn(symshen_4x_4launcher_4execute_1all), tmp21169)
+return TailCall1(__e, SymFn(symshen_4x_4launcher_4execute_1all), tmp21179)
 
 
 } else {
@@ -133,53 +133,53 @@ panic("unreachable")
 return __self
 })()
 
-tmp21174 := Call2(__e, ns2_1set, symshen_4x_4launcher_4execute_1all, tmp21166)
+tmp21184 := Call2(__e, ns2_1set, symshen_4x_4launcher_4execute_1all, tmp21176)
 
 
-_ = tmp21174
+_ = tmp21184
 
-tmp21175 := MakeNative1(func(__e *ControlFlow, V7379 Obj) Obj {
-tmp21176 := Call1(__e, SymFn(symread_1from_1string), V7379)
-
-
-tmp21177 := Call1(__e, SymFn(symhead), tmp21176)
+tmp21185 := MakeNative1(func(__e *ControlFlow, V7385 Obj) Obj {
+tmp21186 := Call1(__e, SymFn(symread_1from_1string), V7385)
 
 
-return TailCall1(__e, SymFn(symeval), tmp21177)
+tmp21187 := Call1(__e, SymFn(symhead), tmp21186)
+
+
+return TailCall1(__e, SymFn(symeval), tmp21187)
 
 
 panic("unreachable")
 })
 
-tmp21178 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1string, tmp21175)
+tmp21188 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1string, tmp21185)
 
 
-_ = tmp21178
+_ = tmp21188
 
-tmp21179 := MakeNative1(func(__e *ControlFlow, V7382 Obj) Obj {
-tmp21189 := GEq(__e, MakeString("-e"), V7382)
+tmp21189 := MakeNative1(func(__e *ControlFlow, V7388 Obj) Obj {
+tmp21199 := GEq(__e, MakeString("-e"), V7388)
 
-if True == tmp21189 {
+if True == tmp21199 {
 return MakeString("--eval")
 } else {
-tmp21187 := GEq(__e, MakeString("-l"), V7382)
+tmp21197 := GEq(__e, MakeString("-l"), V7388)
 
-if True == tmp21187 {
+if True == tmp21197 {
 return MakeString("--load")
 } else {
-tmp21185 := GEq(__e, MakeString("-q"), V7382)
+tmp21195 := GEq(__e, MakeString("-q"), V7388)
 
-if True == tmp21185 {
+if True == tmp21195 {
 return MakeString("--quiet")
 } else {
-tmp21183 := GEq(__e, MakeString("-s"), V7382)
+tmp21193 := GEq(__e, MakeString("-s"), V7388)
 
-if True == tmp21183 {
+if True == tmp21193 {
 return MakeString("--set")
 } else {
-tmp21181 := GEq(__e, MakeString("-r"), V7382)
+tmp21191 := GEq(__e, MakeString("-r"), V7388)
 
-if True == tmp21181 {
+if True == tmp21191 {
 return MakeString("--repl")
 } else {
 return False
@@ -201,170 +201,223 @@ return False
 panic("unreachable")
 })
 
-tmp21190 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1flag_1map, tmp21179)
+tmp21200 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1flag_1map, tmp21189)
 
 
-_ = tmp21190
+_ = tmp21200
 
-tmp21191 := (func() Obj {
+tmp21201 := (func() Obj {
 var __self Obj
 __self = MakeNative2(func(__e *ControlFlow, __self1, __self2 Obj) Obj {
 __selftop:
-V7387 := __self1
-_ = V7387
-V7388 := __self2
-_ = V7388
-tmp21284 := GEq(__e, Nil, V7387)
+V7393 := __self1
+_ = V7393
+V7394 := __self2
+_ = V7394
+tmp21294 := GEq(__e, Nil, V7393)
+
+if True == tmp21294 {
+tmp21202 := Call1(__e, SymFn(symreverse), V7394)
+
+
+return TailCall1(__e, SymFn(symshen_4x_4launcher_4execute_1all), tmp21202)
+
+
+} else {
+tmp21292 := GConsP(__e, V7393)
+
+var ifres21286 Obj
+
+if True == tmp21292 {
+tmp21290 := GHd(__e, V7393)
+
+tmp21291 := GEq(__e, MakeString("--eval"), tmp21290)
+
+var ifres21287 Obj
+
+if True == tmp21291 {
+tmp21288 := GTl(__e, V7393)
+
+tmp21289 := GConsP(__e, tmp21288)
+
+ifres21287 = tmp21289
+
+
+} else {
+ifres21287 = False
+
+
+}
+
+ifres21286 = ifres21287
+
+
+} else {
+ifres21286 = False
+
+
+}
+
+if True == ifres21286 {
+tmp21203 := GTl(__e, V7393)
+
+tmp21204 := GTl(__e, tmp21203)
+
+tmp21205 := MakeNative0(func(__e *ControlFlow) Obj {
+tmp21206 := GTl(__e, V7393)
+
+tmp21207 := GHd(__e, tmp21206)
+
+tmp21208 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1string), tmp21207)
+
+
+tmp21209 := Call3(__e, SymFn(symshen_4app), tmp21208, MakeString("\n"), symshen_4a)
+
+
+tmp21210 := Call0(__e, SymFn(symstoutput))
+
+
+return TailCall2(__e, SymFn(sympr), tmp21209, tmp21210)
+
+
+panic("unreachable")
+})
+
+tmp21211 := GCons(__e, tmp21205, V7394)
+
+if SymFn(symshen_4x_4launcher_4eval_1command_1h) == __self {
+__self1, __self2 = tmp21204, tmp21211
+__e.Tick()
+goto __selftop
+}
+return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21204, tmp21211)
+
+
+} else {
+tmp21284 := GConsP(__e, V7393)
+
+var ifres21278 Obj
 
 if True == tmp21284 {
-tmp21192 := Call1(__e, SymFn(symreverse), V7388)
+tmp21282 := GHd(__e, V7393)
 
+tmp21283 := GEq(__e, MakeString("--load"), tmp21282)
 
-return TailCall1(__e, SymFn(symshen_4x_4launcher_4execute_1all), tmp21192)
+var ifres21279 Obj
 
+if True == tmp21283 {
+tmp21280 := GTl(__e, V7393)
 
-} else {
-tmp21282 := GConsP(__e, V7387)
+tmp21281 := GConsP(__e, tmp21280)
 
-var ifres21276 Obj
-
-if True == tmp21282 {
-tmp21280 := GHd(__e, V7387)
-
-tmp21281 := GEq(__e, MakeString("--eval"), tmp21280)
-
-var ifres21277 Obj
-
-if True == tmp21281 {
-tmp21278 := GTl(__e, V7387)
-
-tmp21279 := GConsP(__e, tmp21278)
-
-ifres21277 = tmp21279
+ifres21279 = tmp21281
 
 
 } else {
-ifres21277 = False
+ifres21279 = False
 
 
 }
 
-ifres21276 = ifres21277
+ifres21278 = ifres21279
 
 
 } else {
-ifres21276 = False
+ifres21278 = False
 
 
 }
 
-if True == ifres21276 {
-tmp21193 := GTl(__e, V7387)
+if True == ifres21278 {
+tmp21212 := GTl(__e, V7393)
 
-tmp21194 := GTl(__e, tmp21193)
+tmp21213 := GTl(__e, tmp21212)
 
-tmp21195 := MakeNative0(func(__e *ControlFlow) Obj {
-tmp21196 := GTl(__e, V7387)
+tmp21214 := MakeNative0(func(__e *ControlFlow) Obj {
+tmp21215 := GTl(__e, V7393)
 
-tmp21197 := GHd(__e, tmp21196)
+tmp21216 := GHd(__e, tmp21215)
 
-tmp21198 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1string), tmp21197)
-
-
-tmp21199 := Call3(__e, SymFn(symshen_4app), tmp21198, MakeString("\n"), symshen_4a)
-
-
-tmp21200 := Call0(__e, SymFn(symstoutput))
-
-
-return TailCall2(__e, SymFn(sympr), tmp21199, tmp21200)
+return TailCall1(__e, SymFn(symload), tmp21216)
 
 
 panic("unreachable")
 })
 
-tmp21201 := GCons(__e, tmp21195, V7388)
+tmp21217 := GCons(__e, tmp21214, V7394)
 
 if SymFn(symshen_4x_4launcher_4eval_1command_1h) == __self {
-__self1, __self2 = tmp21194, tmp21201
+__self1, __self2 = tmp21213, tmp21217
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21194, tmp21201)
+return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21213, tmp21217)
 
 
 } else {
-tmp21274 := GConsP(__e, V7387)
+tmp21276 := GConsP(__e, V7393)
 
-var ifres21268 Obj
+var ifres21273 Obj
 
-if True == tmp21274 {
-tmp21272 := GHd(__e, V7387)
+if True == tmp21276 {
+tmp21274 := GHd(__e, V7393)
 
-tmp21273 := GEq(__e, MakeString("--load"), tmp21272)
+tmp21275 := GEq(__e, MakeString("--quiet"), tmp21274)
 
-var ifres21269 Obj
-
-if True == tmp21273 {
-tmp21270 := GTl(__e, V7387)
-
-tmp21271 := GConsP(__e, tmp21270)
-
-ifres21269 = tmp21271
+ifres21273 = tmp21275
 
 
 } else {
-ifres21269 = False
+ifres21273 = False
 
 
 }
 
-ifres21268 = ifres21269
+if True == ifres21273 {
+tmp21218 := GTl(__e, V7393)
 
-
-} else {
-ifres21268 = False
-
-
-}
-
-if True == ifres21268 {
-tmp21202 := GTl(__e, V7387)
-
-tmp21203 := GTl(__e, tmp21202)
-
-tmp21204 := MakeNative0(func(__e *ControlFlow) Obj {
-tmp21205 := GTl(__e, V7387)
-
-tmp21206 := GHd(__e, tmp21205)
-
-return TailCall1(__e, SymFn(symload), tmp21206)
-
-
+tmp21219 := MakeNative0(func(__e *ControlFlow) Obj {
+return PrimGuard2(__e, symset, PrimSet, sym_dhush_d, True)
 panic("unreachable")
 })
 
-tmp21207 := GCons(__e, tmp21204, V7388)
+tmp21220 := GCons(__e, tmp21219, V7394)
 
 if SymFn(symshen_4x_4launcher_4eval_1command_1h) == __self {
-__self1, __self2 = tmp21203, tmp21207
+__self1, __self2 = tmp21218, tmp21220
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21203, tmp21207)
+return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21218, tmp21220)
 
 
 } else {
-tmp21266 := GConsP(__e, V7387)
+tmp21271 := GConsP(__e, V7393)
+
+var ifres21261 Obj
+
+if True == tmp21271 {
+tmp21269 := GHd(__e, V7393)
+
+tmp21270 := GEq(__e, MakeString("--set"), tmp21269)
+
+var ifres21262 Obj
+
+if True == tmp21270 {
+tmp21267 := GTl(__e, V7393)
+
+tmp21268 := GConsP(__e, tmp21267)
 
 var ifres21263 Obj
 
-if True == tmp21266 {
-tmp21264 := GHd(__e, V7387)
+if True == tmp21268 {
+tmp21264 := GTl(__e, V7393)
 
-tmp21265 := GEq(__e, MakeString("--quiet"), tmp21264)
+tmp21265 := GTl(__e, tmp21264)
 
-ifres21263 = tmp21265
+tmp21266 := GConsP(__e, tmp21265)
+
+ifres21263 = tmp21266
 
 
 } else {
@@ -373,167 +426,114 @@ ifres21263 = False
 
 }
 
-if True == ifres21263 {
-tmp21208 := GTl(__e, V7387)
-
-tmp21209 := MakeNative0(func(__e *ControlFlow) Obj {
-return PrimGuard2(__e, symset, PrimSet, sym_dhush_d, True)
-panic("unreachable")
-})
-
-tmp21210 := GCons(__e, tmp21209, V7388)
-
-if SymFn(symshen_4x_4launcher_4eval_1command_1h) == __self {
-__self1, __self2 = tmp21208, tmp21210
-__e.Tick()
-goto __selftop
-}
-return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21208, tmp21210)
+ifres21262 = ifres21263
 
 
 } else {
-tmp21261 := GConsP(__e, V7387)
-
-var ifres21251 Obj
-
-if True == tmp21261 {
-tmp21259 := GHd(__e, V7387)
-
-tmp21260 := GEq(__e, MakeString("--set"), tmp21259)
-
-var ifres21252 Obj
-
-if True == tmp21260 {
-tmp21257 := GTl(__e, V7387)
-
-tmp21258 := GConsP(__e, tmp21257)
-
-var ifres21253 Obj
-
-if True == tmp21258 {
-tmp21254 := GTl(__e, V7387)
-
-tmp21255 := GTl(__e, tmp21254)
-
-tmp21256 := GConsP(__e, tmp21255)
-
-ifres21253 = tmp21256
-
-
-} else {
-ifres21253 = False
+ifres21262 = False
 
 
 }
 
-ifres21252 = ifres21253
+ifres21261 = ifres21262
 
 
 } else {
-ifres21252 = False
+ifres21261 = False
 
 
 }
 
-ifres21251 = ifres21252
+if True == ifres21261 {
+tmp21221 := GTl(__e, V7393)
+
+tmp21222 := GTl(__e, tmp21221)
+
+tmp21223 := GTl(__e, tmp21222)
+
+tmp21224 := MakeNative0(func(__e *ControlFlow) Obj {
+tmp21225 := GTl(__e, V7393)
+
+tmp21226 := GHd(__e, tmp21225)
+
+tmp21227 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1string), tmp21226)
 
 
-} else {
-ifres21251 = False
+tmp21228 := GTl(__e, V7393)
+
+tmp21229 := GTl(__e, tmp21228)
+
+tmp21230 := GHd(__e, tmp21229)
+
+tmp21231 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1string), tmp21230)
 
 
-}
-
-if True == ifres21251 {
-tmp21211 := GTl(__e, V7387)
-
-tmp21212 := GTl(__e, tmp21211)
-
-tmp21213 := GTl(__e, tmp21212)
-
-tmp21214 := MakeNative0(func(__e *ControlFlow) Obj {
-tmp21215 := GTl(__e, V7387)
-
-tmp21216 := GHd(__e, tmp21215)
-
-tmp21217 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1string), tmp21216)
-
-
-tmp21218 := GTl(__e, V7387)
-
-tmp21219 := GTl(__e, tmp21218)
-
-tmp21220 := GHd(__e, tmp21219)
-
-tmp21221 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1string), tmp21220)
-
-
-return PrimGuard2(__e, symset, PrimSet, tmp21217, tmp21221)
+return PrimGuard2(__e, symset, PrimSet, tmp21227, tmp21231)
 
 
 panic("unreachable")
 })
 
-tmp21222 := GCons(__e, tmp21214, V7388)
+tmp21232 := GCons(__e, tmp21224, V7394)
 
 if SymFn(symshen_4x_4launcher_4eval_1command_1h) == __self {
-__self1, __self2 = tmp21213, tmp21222
+__self1, __self2 = tmp21223, tmp21232
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21213, tmp21222)
+return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21223, tmp21232)
 
 
 } else {
-tmp21249 := GConsP(__e, V7387)
+tmp21259 := GConsP(__e, V7393)
 
-var ifres21246 Obj
+var ifres21256 Obj
 
-if True == tmp21249 {
-tmp21247 := GHd(__e, V7387)
+if True == tmp21259 {
+tmp21257 := GHd(__e, V7393)
 
-tmp21248 := GEq(__e, MakeString("--repl"), tmp21247)
+tmp21258 := GEq(__e, MakeString("--repl"), tmp21257)
 
-ifres21246 = tmp21248
+ifres21256 = tmp21258
 
 
 } else {
-ifres21246 = False
+ifres21256 = False
 
 
 }
 
-if True == ifres21246 {
-tmp21223 := Call2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), Nil, V7388)
+if True == ifres21256 {
+tmp21233 := Call2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), Nil, V7394)
 
 
-_ = tmp21223
+_ = tmp21233
 
-tmp21224 := GTl(__e, V7387)
+tmp21234 := GTl(__e, V7393)
 
-return GCons(__e, symlaunch_1repl, tmp21224)
+return GCons(__e, symlaunch_1repl, tmp21234)
 
 
 } else {
-tmp21225 := MakeNative0(func(__e *ControlFlow) Obj {
-tmp21231 := GConsP(__e, V7387)
+tmp21235 := MakeNative0(func(__e *ControlFlow) Obj {
+tmp21241 := GConsP(__e, V7393)
 
-if True == tmp21231 {
-tmp21226 := GHd(__e, V7387)
+if True == tmp21241 {
+tmp21236 := GHd(__e, V7393)
 
-tmp21227 := Call3(__e, SymFn(symshen_4app), tmp21226, MakeString(""), symshen_4a)
+tmp21237 := Call3(__e, SymFn(symshen_4app), tmp21236, MakeString(""), symshen_4a)
 
 
-tmp21229 := (func() Obj {
+tmp21239 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(symcons) {
-return PrimCons(PrimGuard2(__e, symcn, PrimStringConcat, MakeString("Invalid eval argument: "), tmp21227), Nil)
+return PrimCons(PrimGuard2(__e, symcn, PrimStringConcat, MakeString("Invalid eval argument: "), tmp21237), Nil)
 }
-__typedArg0 := PrimGuard2(__e, symcn, PrimStringConcat, MakeString("Invalid eval argument: "), tmp21227)
+__typedArg0 := PrimGuard2(__e, symcn, PrimStringConcat, MakeString("Invalid eval argument: "), tmp21237)
 __typedArg1 := Nil
 return Call2(__e, SymFn(symcons), __typedArg0, __typedArg1)
 })()
 
-return GCons(__e, symerror, tmp21229)
+return GCons(__e, symerror, tmp21239)
 
 
 } else {
@@ -544,61 +544,61 @@ return TailCall1(__e, SymFn(symshen_4f_1error), symshen_4x_4launcher_4eval_1comm
 panic("unreachable")
 })
 
-let__21139 := tmp21225
-_ = let__21139
+let__21149 := tmp21235
+_ = let__21149
 
-tmp21244 := GConsP(__e, V7387)
+tmp21254 := GConsP(__e, V7393)
 
-if True == tmp21244 {
-tmp21232 := GHd(__e, V7387)
+if True == tmp21254 {
+tmp21242 := GHd(__e, V7393)
 
-tmp21233 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1flag_1map), tmp21232)
-
-
-let__21141 := tmp21233
-_ = let__21141
-
-tmp21239 := GEq(__e, False, let__21141)
-
-var ifres21234 Obj
-
-if True == tmp21239 {
-tmp21235 := Call0(__e, SymFn(symfail))
+tmp21243 := Call1(__e, SymFn(symshen_4x_4launcher_4eval_1flag_1map), tmp21242)
 
 
-ifres21234 = tmp21235
+let__21151 := tmp21243
+_ = let__21151
+
+tmp21249 := GEq(__e, False, let__21151)
+
+var ifres21244 Obj
+
+if True == tmp21249 {
+tmp21245 := Call0(__e, SymFn(symfail))
+
+
+ifres21244 = tmp21245
 
 
 } else {
-tmp21236 := GTl(__e, V7387)
+tmp21246 := GTl(__e, V7393)
 
-tmp21237 := GCons(__e, let__21141, tmp21236)
+tmp21247 := GCons(__e, let__21151, tmp21246)
 
-tmp21238 := Call2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21237, V7388)
+tmp21248 := Call2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), tmp21247, V7394)
 
 
-ifres21234 = tmp21238
+ifres21244 = tmp21248
 
 
 }
 
-let__21140 := ifres21234
-_ = let__21140
+let__21150 := ifres21244
+_ = let__21150
 
-tmp21241 := Call0(__e, SymFn(symfail))
+tmp21251 := Call0(__e, SymFn(symfail))
 
 
-tmp21242 := GEq(__e, let__21140, tmp21241)
+tmp21252 := GEq(__e, let__21150, tmp21251)
 
-if True == tmp21242 {
-return TailCall1(__e, SymFn(symthaw), let__21139)
+if True == tmp21252 {
+return TailCall1(__e, SymFn(symthaw), let__21149)
 } else {
-return let__21140
+return let__21150
 }
 
 
 } else {
-return TailCall1(__e, SymFn(symthaw), let__21139)
+return TailCall1(__e, SymFn(symthaw), let__21149)
 }
 
 
@@ -625,32 +625,32 @@ panic("unreachable")
 return __self
 })()
 
-tmp21285 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1command_1h, tmp21191)
+tmp21295 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1command_1h, tmp21201)
 
 
-_ = tmp21285
+_ = tmp21295
 
-tmp21286 := MakeNative1(func(__e *ControlFlow, V7392 Obj) Obj {
-return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), V7392, Nil)
+tmp21296 := MakeNative1(func(__e *ControlFlow, V7398 Obj) Obj {
+return TailCall2(__e, SymFn(symshen_4x_4launcher_4eval_1command_1h), V7398, Nil)
 panic("unreachable")
 })
 
-tmp21287 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1command, tmp21286)
+tmp21297 := Call2(__e, ns2_1set, symshen_4x_4launcher_4eval_1command, tmp21296)
 
 
-_ = tmp21287
+_ = tmp21297
 
-tmp21288 := MakeNative2(func(__e *ControlFlow, V7393, V7394 Obj) Obj {
-tmp21289 := GCons(__e, V7393, V7394)
+tmp21298 := MakeNative2(func(__e *ControlFlow, V7399, V7400 Obj) Obj {
+tmp21299 := GCons(__e, V7399, V7400)
 
-tmp21290 := PrimGuard2(__e, symset, PrimSet, sym_dargv_d, tmp21289)
+tmp21300 := PrimGuard2(__e, symset, PrimSet, sym_dargv_d, tmp21299)
 
-_ = tmp21290
+_ = tmp21300
 
-tmp21291 := Call1(__e, SymFn(symshen_4x_4launcher_4quiet_1load), V7393)
+tmp21301 := Call1(__e, SymFn(symshen_4x_4launcher_4quiet_1load), V7399)
 
 
-_ = tmp21291
+_ = tmp21301
 
 return GCons(__e, symsuccess, Nil)
 
@@ -658,52 +658,109 @@ return GCons(__e, symsuccess, Nil)
 panic("unreachable")
 })
 
-tmp21292 := Call2(__e, ns2_1set, symshen_4x_4launcher_4script_1command, tmp21288)
+tmp21302 := Call2(__e, ns2_1set, symshen_4x_4launcher_4script_1command, tmp21298)
 
 
-_ = tmp21292
+_ = tmp21302
 
-tmp21293 := MakeNative1(func(__e *ControlFlow, V7395 Obj) Obj {
-tmp21367 := GConsP(__e, V7395)
+tmp21303 := MakeNative1(func(__e *ControlFlow, V7401 Obj) Obj {
+tmp21377 := GConsP(__e, V7401)
 
-var ifres21364 Obj
+var ifres21374 Obj
 
-if True == tmp21367 {
-tmp21365 := GTl(__e, V7395)
+if True == tmp21377 {
+tmp21375 := GTl(__e, V7401)
 
-tmp21366 := GEq(__e, Nil, tmp21365)
+tmp21376 := GEq(__e, Nil, tmp21375)
 
-ifres21364 = tmp21366
+ifres21374 = tmp21376
 
 
 } else {
-ifres21364 = False
+ifres21374 = False
 
 
 }
 
-if True == ifres21364 {
+if True == ifres21374 {
 return GCons(__e, symlaunch_1repl, Nil)
 } else {
-tmp21362 := GConsP(__e, V7395)
+tmp21372 := GConsP(__e, V7401)
 
-var ifres21355 Obj
+var ifres21365 Obj
 
-if True == tmp21362 {
-tmp21360 := GTl(__e, V7395)
+if True == tmp21372 {
+tmp21370 := GTl(__e, V7401)
 
-tmp21361 := GConsP(__e, tmp21360)
+tmp21371 := GConsP(__e, tmp21370)
+
+var ifres21366 Obj
+
+if True == tmp21371 {
+tmp21367 := GTl(__e, V7401)
+
+tmp21368 := GHd(__e, tmp21367)
+
+tmp21369 := GEq(__e, MakeString("--help"), tmp21368)
+
+ifres21366 = tmp21369
+
+
+} else {
+ifres21366 = False
+
+
+}
+
+ifres21365 = ifres21366
+
+
+} else {
+ifres21365 = False
+
+
+}
+
+if True == ifres21365 {
+tmp21304 := GHd(__e, V7401)
+
+tmp21305 := Call1(__e, SymFn(symshen_4x_4launcher_4help_1text), tmp21304)
+
+
+tmp21306 := GCons(__e, tmp21305, Nil)
+
+return GCons(__e, symshow_1help, tmp21306)
+
+
+} else {
+tmp21363 := GConsP(__e, V7401)
 
 var ifres21356 Obj
 
-if True == tmp21361 {
-tmp21357 := GTl(__e, V7395)
+if True == tmp21363 {
+tmp21361 := GTl(__e, V7401)
 
-tmp21358 := GHd(__e, tmp21357)
+tmp21362 := GConsP(__e, tmp21361)
 
-tmp21359 := GEq(__e, MakeString("--help"), tmp21358)
+var ifres21357 Obj
 
-ifres21356 = tmp21359
+if True == tmp21362 {
+tmp21358 := GTl(__e, V7401)
+
+tmp21359 := GHd(__e, tmp21358)
+
+tmp21360 := GEq(__e, MakeString("--version"), tmp21359)
+
+ifres21357 = tmp21360
+
+
+} else {
+ifres21357 = False
+
+
+}
+
+ifres21356 = ifres21357
 
 
 } else {
@@ -712,46 +769,44 @@ ifres21356 = False
 
 }
 
-ifres21355 = ifres21356
+if True == ifres21356 {
+tmp21307 := Call0(__e, SymFn(symshen_4x_4launcher_4version_1string))
+
+
+tmp21308 := GCons(__e, tmp21307, Nil)
+
+return GCons(__e, symsuccess, tmp21308)
 
 
 } else {
-ifres21355 = False
+tmp21354 := GConsP(__e, V7401)
+
+var ifres21347 Obj
+
+if True == tmp21354 {
+tmp21352 := GTl(__e, V7401)
+
+tmp21353 := GConsP(__e, tmp21352)
+
+var ifres21348 Obj
+
+if True == tmp21353 {
+tmp21349 := GTl(__e, V7401)
+
+tmp21350 := GHd(__e, tmp21349)
+
+tmp21351 := GEq(__e, MakeString("repl"), tmp21350)
+
+ifres21348 = tmp21351
+
+
+} else {
+ifres21348 = False
 
 
 }
 
-if True == ifres21355 {
-tmp21294 := GHd(__e, V7395)
-
-tmp21295 := Call1(__e, SymFn(symshen_4x_4launcher_4help_1text), tmp21294)
-
-
-tmp21296 := GCons(__e, tmp21295, Nil)
-
-return GCons(__e, symshow_1help, tmp21296)
-
-
-} else {
-tmp21353 := GConsP(__e, V7395)
-
-var ifres21346 Obj
-
-if True == tmp21353 {
-tmp21351 := GTl(__e, V7395)
-
-tmp21352 := GConsP(__e, tmp21351)
-
-var ifres21347 Obj
-
-if True == tmp21352 {
-tmp21348 := GTl(__e, V7395)
-
-tmp21349 := GHd(__e, tmp21348)
-
-tmp21350 := GEq(__e, MakeString("--version"), tmp21349)
-
-ifres21347 = tmp21350
+ifres21347 = ifres21348
 
 
 } else {
@@ -760,96 +815,103 @@ ifres21347 = False
 
 }
 
-ifres21346 = ifres21347
+if True == ifres21347 {
+tmp21309 := GTl(__e, V7401)
+
+tmp21310 := GTl(__e, tmp21309)
+
+return GCons(__e, symlaunch_1repl, tmp21310)
 
 
 } else {
-ifres21346 = False
+tmp21345 := GConsP(__e, V7401)
 
+var ifres21334 Obj
 
-}
+if True == tmp21345 {
+tmp21343 := GTl(__e, V7401)
 
-if True == ifres21346 {
-tmp21297 := Call0(__e, SymFn(symshen_4x_4launcher_4version_1string))
+tmp21344 := GConsP(__e, tmp21343)
 
-
-tmp21298 := GCons(__e, tmp21297, Nil)
-
-return GCons(__e, symsuccess, tmp21298)
-
-
-} else {
-tmp21344 := GConsP(__e, V7395)
-
-var ifres21337 Obj
+var ifres21335 Obj
 
 if True == tmp21344 {
-tmp21342 := GTl(__e, V7395)
+tmp21340 := GTl(__e, V7401)
 
-tmp21343 := GConsP(__e, tmp21342)
+tmp21341 := GHd(__e, tmp21340)
 
-var ifres21338 Obj
+tmp21342 := GEq(__e, MakeString("script"), tmp21341)
 
-if True == tmp21343 {
-tmp21339 := GTl(__e, V7395)
+var ifres21336 Obj
 
-tmp21340 := GHd(__e, tmp21339)
+if True == tmp21342 {
+tmp21337 := GTl(__e, V7401)
 
-tmp21341 := GEq(__e, MakeString("repl"), tmp21340)
+tmp21338 := GTl(__e, tmp21337)
 
-ifres21338 = tmp21341
+tmp21339 := GConsP(__e, tmp21338)
+
+ifres21336 = tmp21339
 
 
 } else {
-ifres21338 = False
+ifres21336 = False
 
 
 }
 
-ifres21337 = ifres21338
+ifres21335 = ifres21336
 
 
 } else {
-ifres21337 = False
+ifres21335 = False
 
 
 }
 
-if True == ifres21337 {
-tmp21299 := GTl(__e, V7395)
-
-tmp21300 := GTl(__e, tmp21299)
-
-return GCons(__e, symlaunch_1repl, tmp21300)
+ifres21334 = ifres21335
 
 
 } else {
-tmp21335 := GConsP(__e, V7395)
+ifres21334 = False
 
-var ifres21324 Obj
 
-if True == tmp21335 {
-tmp21333 := GTl(__e, V7395)
+}
 
-tmp21334 := GConsP(__e, tmp21333)
+if True == ifres21334 {
+tmp21311 := GTl(__e, V7401)
+
+tmp21312 := GTl(__e, tmp21311)
+
+tmp21313 := GHd(__e, tmp21312)
+
+tmp21314 := GTl(__e, V7401)
+
+tmp21315 := GTl(__e, tmp21314)
+
+tmp21316 := GTl(__e, tmp21315)
+
+return TailCall2(__e, SymFn(symshen_4x_4launcher_4script_1command), tmp21313, tmp21316)
+
+
+} else {
+tmp21332 := GConsP(__e, V7401)
 
 var ifres21325 Obj
 
-if True == tmp21334 {
-tmp21330 := GTl(__e, V7395)
+if True == tmp21332 {
+tmp21330 := GTl(__e, V7401)
 
-tmp21331 := GHd(__e, tmp21330)
-
-tmp21332 := GEq(__e, MakeString("script"), tmp21331)
+tmp21331 := GConsP(__e, tmp21330)
 
 var ifres21326 Obj
 
-if True == tmp21332 {
-tmp21327 := GTl(__e, V7395)
+if True == tmp21331 {
+tmp21327 := GTl(__e, V7401)
 
-tmp21328 := GTl(__e, tmp21327)
+tmp21328 := GHd(__e, tmp21327)
 
-tmp21329 := GConsP(__e, tmp21328)
+tmp21329 := GEq(__e, MakeString("eval"), tmp21328)
 
 ifres21326 = tmp21329
 
@@ -869,97 +931,35 @@ ifres21325 = False
 
 }
 
-ifres21324 = ifres21325
+if True == ifres21325 {
+tmp21317 := GTl(__e, V7401)
+
+tmp21318 := GTl(__e, tmp21317)
+
+return TailCall1(__e, SymFn(symshen_4x_4launcher_4eval_1command), tmp21318)
 
 
 } else {
-ifres21324 = False
+tmp21323 := GConsP(__e, V7401)
+
+var ifres21320 Obj
+
+if True == tmp21323 {
+tmp21321 := GTl(__e, V7401)
+
+tmp21322 := GConsP(__e, tmp21321)
+
+ifres21320 = tmp21322
+
+
+} else {
+ifres21320 = False
 
 
 }
 
-if True == ifres21324 {
-tmp21301 := GTl(__e, V7395)
-
-tmp21302 := GTl(__e, tmp21301)
-
-tmp21303 := GHd(__e, tmp21302)
-
-tmp21304 := GTl(__e, V7395)
-
-tmp21305 := GTl(__e, tmp21304)
-
-tmp21306 := GTl(__e, tmp21305)
-
-return TailCall2(__e, SymFn(symshen_4x_4launcher_4script_1command), tmp21303, tmp21306)
-
-
-} else {
-tmp21322 := GConsP(__e, V7395)
-
-var ifres21315 Obj
-
-if True == tmp21322 {
-tmp21320 := GTl(__e, V7395)
-
-tmp21321 := GConsP(__e, tmp21320)
-
-var ifres21316 Obj
-
-if True == tmp21321 {
-tmp21317 := GTl(__e, V7395)
-
-tmp21318 := GHd(__e, tmp21317)
-
-tmp21319 := GEq(__e, MakeString("eval"), tmp21318)
-
-ifres21316 = tmp21319
-
-
-} else {
-ifres21316 = False
-
-
-}
-
-ifres21315 = ifres21316
-
-
-} else {
-ifres21315 = False
-
-
-}
-
-if True == ifres21315 {
-tmp21307 := GTl(__e, V7395)
-
-tmp21308 := GTl(__e, tmp21307)
-
-return TailCall1(__e, SymFn(symshen_4x_4launcher_4eval_1command), tmp21308)
-
-
-} else {
-tmp21313 := GConsP(__e, V7395)
-
-var ifres21310 Obj
-
-if True == tmp21313 {
-tmp21311 := GTl(__e, V7395)
-
-tmp21312 := GConsP(__e, tmp21311)
-
-ifres21310 = tmp21312
-
-
-} else {
-ifres21310 = False
-
-
-}
-
-if True == ifres21310 {
-return GCons(__e, symunknown_1arguments, V7395)
+if True == ifres21320 {
+return GCons(__e, symunknown_1arguments, V7401)
 } else {
 return TailCall1(__e, SymFn(symshen_4f_1error), symshen_4x_4launcher_4launch_1shen)
 }
@@ -986,38 +986,75 @@ return TailCall1(__e, SymFn(symshen_4f_1error), symshen_4x_4launcher_4launch_1sh
 panic("unreachable")
 })
 
-tmp21368 := Call2(__e, ns2_1set, symshen_4x_4launcher_4launch_1shen, tmp21293)
+tmp21378 := Call2(__e, ns2_1set, symshen_4x_4launcher_4launch_1shen, tmp21303)
 
 
-_ = tmp21368
+_ = tmp21378
 
-tmp21369 := MakeNative1(func(__e *ControlFlow, V7398 Obj) Obj {
-tmp21453 := GConsP(__e, V7398)
+tmp21379 := MakeNative1(func(__e *ControlFlow, V7404 Obj) Obj {
+tmp21463 := GConsP(__e, V7404)
 
-var ifres21447 Obj
+var ifres21457 Obj
 
-if True == tmp21453 {
-tmp21451 := GHd(__e, V7398)
+if True == tmp21463 {
+tmp21461 := GHd(__e, V7404)
 
-tmp21452 := GEq(__e, symsuccess, tmp21451)
+tmp21462 := GEq(__e, symsuccess, tmp21461)
 
-var ifres21448 Obj
+var ifres21458 Obj
 
-if True == tmp21452 {
-tmp21449 := GTl(__e, V7398)
+if True == tmp21462 {
+tmp21459 := GTl(__e, V7404)
 
-tmp21450 := GEq(__e, Nil, tmp21449)
+tmp21460 := GEq(__e, Nil, tmp21459)
 
-ifres21448 = tmp21450
+ifres21458 = tmp21460
 
 
 } else {
-ifres21448 = False
+ifres21458 = False
 
 
 }
 
-ifres21447 = ifres21448
+ifres21457 = ifres21458
+
+
+} else {
+ifres21457 = False
+
+
+}
+
+if True == ifres21457 {
+return symshen_4x_4launcher_4done
+} else {
+tmp21455 := GConsP(__e, V7404)
+
+var ifres21445 Obj
+
+if True == tmp21455 {
+tmp21453 := GHd(__e, V7404)
+
+tmp21454 := GEq(__e, symsuccess, tmp21453)
+
+var ifres21446 Obj
+
+if True == tmp21454 {
+tmp21451 := GTl(__e, V7404)
+
+tmp21452 := GConsP(__e, tmp21451)
+
+var ifres21447 Obj
+
+if True == tmp21452 {
+tmp21448 := GTl(__e, V7404)
+
+tmp21449 := GTl(__e, tmp21448)
+
+tmp21450 := GEq(__e, Nil, tmp21449)
+
+ifres21447 = tmp21450
 
 
 } else {
@@ -1026,53 +1063,65 @@ ifres21447 = False
 
 }
 
-if True == ifres21447 {
-return symshen_4x_4launcher_4done
+ifres21446 = ifres21447
+
+
 } else {
-tmp21445 := GConsP(__e, V7398)
+ifres21446 = False
+
+
+}
+
+ifres21445 = ifres21446
+
+
+} else {
+ifres21445 = False
+
+
+}
+
+if True == ifres21445 {
+tmp21380 := GTl(__e, V7404)
+
+tmp21381 := GHd(__e, tmp21380)
+
+tmp21382 := Call3(__e, SymFn(symshen_4app), tmp21381, MakeString("\n"), symshen_4a)
+
+
+tmp21383 := Call0(__e, SymFn(symstoutput))
+
+
+return TailCall2(__e, SymFn(sympr), tmp21382, tmp21383)
+
+
+} else {
+tmp21443 := GConsP(__e, V7404)
+
+var ifres21433 Obj
+
+if True == tmp21443 {
+tmp21441 := GHd(__e, V7404)
+
+tmp21442 := GEq(__e, symerror, tmp21441)
+
+var ifres21434 Obj
+
+if True == tmp21442 {
+tmp21439 := GTl(__e, V7404)
+
+tmp21440 := GConsP(__e, tmp21439)
 
 var ifres21435 Obj
 
-if True == tmp21445 {
-tmp21443 := GHd(__e, V7398)
+if True == tmp21440 {
+tmp21436 := GTl(__e, V7404)
 
-tmp21444 := GEq(__e, symsuccess, tmp21443)
+tmp21437 := GTl(__e, tmp21436)
 
-var ifres21436 Obj
+tmp21438 := GEq(__e, Nil, tmp21437)
 
-if True == tmp21444 {
-tmp21441 := GTl(__e, V7398)
-
-tmp21442 := GConsP(__e, tmp21441)
-
-var ifres21437 Obj
-
-if True == tmp21442 {
-tmp21438 := GTl(__e, V7398)
-
-tmp21439 := GTl(__e, tmp21438)
-
-tmp21440 := GEq(__e, Nil, tmp21439)
-
-ifres21437 = tmp21440
-
-
-} else {
-ifres21437 = False
-
-
-}
-
-ifres21436 = ifres21437
-
-
-} else {
-ifres21436 = False
-
-
-}
-
-ifres21435 = ifres21436
+ifres21435 = tmp21438
 
 
 } else {
@@ -1081,100 +1130,88 @@ ifres21435 = False
 
 }
 
-if True == ifres21435 {
-tmp21370 := GTl(__e, V7398)
-
-tmp21371 := GHd(__e, tmp21370)
-
-tmp21372 := Call3(__e, SymFn(symshen_4app), tmp21371, MakeString("\n"), symshen_4a)
-
-
-tmp21373 := Call0(__e, SymFn(symstoutput))
-
-
-return TailCall2(__e, SymFn(sympr), tmp21372, tmp21373)
+ifres21434 = ifres21435
 
 
 } else {
-tmp21433 := GConsP(__e, V7398)
-
-var ifres21423 Obj
-
-if True == tmp21433 {
-tmp21431 := GHd(__e, V7398)
-
-tmp21432 := GEq(__e, symerror, tmp21431)
-
-var ifres21424 Obj
-
-if True == tmp21432 {
-tmp21429 := GTl(__e, V7398)
-
-tmp21430 := GConsP(__e, tmp21429)
-
-var ifres21425 Obj
-
-if True == tmp21430 {
-tmp21426 := GTl(__e, V7398)
-
-tmp21427 := GTl(__e, tmp21426)
-
-tmp21428 := GEq(__e, Nil, tmp21427)
-
-ifres21425 = tmp21428
-
-
-} else {
-ifres21425 = False
+ifres21434 = False
 
 
 }
 
-ifres21424 = ifres21425
+ifres21433 = ifres21434
 
 
 } else {
-ifres21424 = False
+ifres21433 = False
 
 
 }
 
-ifres21423 = ifres21424
+if True == ifres21433 {
+tmp21384 := GTl(__e, V7404)
+
+tmp21385 := GHd(__e, tmp21384)
+
+tmp21386 := Call3(__e, SymFn(symshen_4app), tmp21385, MakeString("\n"), symshen_4a)
+
+
+tmp21387 := PrimGuard2(__e, symcn, PrimStringConcat, MakeString("ERROR: "), tmp21386)
+
+tmp21388 := Call0(__e, SymFn(symstoutput))
+
+
+return TailCall2(__e, SymFn(sympr), tmp21387, tmp21388)
 
 
 } else {
-ifres21423 = False
+tmp21431 := GConsP(__e, V7404)
+
+var ifres21428 Obj
+
+if True == tmp21431 {
+tmp21429 := GHd(__e, V7404)
+
+tmp21430 := GEq(__e, symlaunch_1repl, tmp21429)
+
+ifres21428 = tmp21430
+
+
+} else {
+ifres21428 = False
 
 
 }
 
-if True == ifres21423 {
-tmp21374 := GTl(__e, V7398)
-
-tmp21375 := GHd(__e, tmp21374)
-
-tmp21376 := Call3(__e, SymFn(symshen_4app), tmp21375, MakeString("\n"), symshen_4a)
-
-
-tmp21377 := PrimGuard2(__e, symcn, PrimStringConcat, MakeString("ERROR: "), tmp21376)
-
-tmp21378 := Call0(__e, SymFn(symstoutput))
-
-
-return TailCall2(__e, SymFn(sympr), tmp21377, tmp21378)
-
-
+if True == ifres21428 {
+return TailCall0(__e, SymFn(symshen_4repl))
 } else {
-tmp21421 := GConsP(__e, V7398)
+tmp21426 := GConsP(__e, V7404)
+
+var ifres21416 Obj
+
+if True == tmp21426 {
+tmp21424 := GHd(__e, V7404)
+
+tmp21425 := GEq(__e, symshow_1help, tmp21424)
+
+var ifres21417 Obj
+
+if True == tmp21425 {
+tmp21422 := GTl(__e, V7404)
+
+tmp21423 := GConsP(__e, tmp21422)
 
 var ifres21418 Obj
 
-if True == tmp21421 {
-tmp21419 := GHd(__e, V7398)
+if True == tmp21423 {
+tmp21419 := GTl(__e, V7404)
 
-tmp21420 := GEq(__e, symlaunch_1repl, tmp21419)
+tmp21420 := GTl(__e, tmp21419)
 
-ifres21418 = tmp21420
+tmp21421 := GEq(__e, Nil, tmp21420)
+
+ifres21418 = tmp21421
 
 
 } else {
@@ -1183,53 +1220,65 @@ ifres21418 = False
 
 }
 
-if True == ifres21418 {
-return TailCall0(__e, SymFn(symshen_4repl))
+ifres21417 = ifres21418
+
+
 } else {
-tmp21416 := GConsP(__e, V7398)
+ifres21417 = False
+
+
+}
+
+ifres21416 = ifres21417
+
+
+} else {
+ifres21416 = False
+
+
+}
+
+if True == ifres21416 {
+tmp21389 := GTl(__e, V7404)
+
+tmp21390 := GHd(__e, tmp21389)
+
+tmp21391 := Call3(__e, SymFn(symshen_4app), tmp21390, MakeString("\n"), symshen_4a)
+
+
+tmp21392 := Call0(__e, SymFn(symstoutput))
+
+
+return TailCall2(__e, SymFn(sympr), tmp21391, tmp21392)
+
+
+} else {
+tmp21414 := GConsP(__e, V7404)
+
+var ifres21404 Obj
+
+if True == tmp21414 {
+tmp21412 := GHd(__e, V7404)
+
+tmp21413 := GEq(__e, symunknown_1arguments, tmp21412)
+
+var ifres21405 Obj
+
+if True == tmp21413 {
+tmp21410 := GTl(__e, V7404)
+
+tmp21411 := GConsP(__e, tmp21410)
 
 var ifres21406 Obj
 
-if True == tmp21416 {
-tmp21414 := GHd(__e, V7398)
+if True == tmp21411 {
+tmp21407 := GTl(__e, V7404)
 
-tmp21415 := GEq(__e, symshow_1help, tmp21414)
+tmp21408 := GTl(__e, tmp21407)
 
-var ifres21407 Obj
+tmp21409 := GConsP(__e, tmp21408)
 
-if True == tmp21415 {
-tmp21412 := GTl(__e, V7398)
-
-tmp21413 := GConsP(__e, tmp21412)
-
-var ifres21408 Obj
-
-if True == tmp21413 {
-tmp21409 := GTl(__e, V7398)
-
-tmp21410 := GTl(__e, tmp21409)
-
-tmp21411 := GEq(__e, Nil, tmp21410)
-
-ifres21408 = tmp21411
-
-
-} else {
-ifres21408 = False
-
-
-}
-
-ifres21407 = ifres21408
-
-
-} else {
-ifres21407 = False
-
-
-}
-
-ifres21406 = ifres21407
+ifres21406 = tmp21409
 
 
 } else {
@@ -1238,96 +1287,47 @@ ifres21406 = False
 
 }
 
-if True == ifres21406 {
-tmp21379 := GTl(__e, V7398)
-
-tmp21380 := GHd(__e, tmp21379)
-
-tmp21381 := Call3(__e, SymFn(symshen_4app), tmp21380, MakeString("\n"), symshen_4a)
-
-
-tmp21382 := Call0(__e, SymFn(symstoutput))
-
-
-return TailCall2(__e, SymFn(sympr), tmp21381, tmp21382)
+ifres21405 = ifres21406
 
 
 } else {
-tmp21404 := GConsP(__e, V7398)
-
-var ifres21394 Obj
-
-if True == tmp21404 {
-tmp21402 := GHd(__e, V7398)
-
-tmp21403 := GEq(__e, symunknown_1arguments, tmp21402)
-
-var ifres21395 Obj
-
-if True == tmp21403 {
-tmp21400 := GTl(__e, V7398)
-
-tmp21401 := GConsP(__e, tmp21400)
-
-var ifres21396 Obj
-
-if True == tmp21401 {
-tmp21397 := GTl(__e, V7398)
-
-tmp21398 := GTl(__e, tmp21397)
-
-tmp21399 := GConsP(__e, tmp21398)
-
-ifres21396 = tmp21399
-
-
-} else {
-ifres21396 = False
+ifres21405 = False
 
 
 }
 
-ifres21395 = ifres21396
+ifres21404 = ifres21405
 
 
 } else {
-ifres21395 = False
+ifres21404 = False
 
 
 }
 
-ifres21394 = ifres21395
+if True == ifres21404 {
+tmp21393 := GTl(__e, V7404)
+
+tmp21394 := GTl(__e, tmp21393)
+
+tmp21395 := GHd(__e, tmp21394)
+
+tmp21396 := GTl(__e, V7404)
+
+tmp21397 := GHd(__e, tmp21396)
+
+tmp21398 := Call3(__e, SymFn(symshen_4app), tmp21397, MakeString(" --help' for more information.\n"), symshen_4a)
 
 
-} else {
-ifres21394 = False
+tmp21400 := Call3(__e, SymFn(symshen_4app), tmp21395, PrimGuard2(__e, symcn, PrimStringConcat, MakeString("\nTry `"), tmp21398), symshen_4a)
 
 
-}
+tmp21401 := PrimGuard2(__e, symcn, PrimStringConcat, MakeString("ERROR: Invalid argument: "), tmp21400)
 
-if True == ifres21394 {
-tmp21383 := GTl(__e, V7398)
-
-tmp21384 := GTl(__e, tmp21383)
-
-tmp21385 := GHd(__e, tmp21384)
-
-tmp21386 := GTl(__e, V7398)
-
-tmp21387 := GHd(__e, tmp21386)
-
-tmp21388 := Call3(__e, SymFn(symshen_4app), tmp21387, MakeString(" --help' for more information.\n"), symshen_4a)
+tmp21402 := Call0(__e, SymFn(symstoutput))
 
 
-tmp21390 := Call3(__e, SymFn(symshen_4app), tmp21385, PrimGuard2(__e, symcn, PrimStringConcat, MakeString("\nTry `"), tmp21388), symshen_4a)
-
-
-tmp21391 := PrimGuard2(__e, symcn, PrimStringConcat, MakeString("ERROR: Invalid argument: "), tmp21390)
-
-tmp21392 := Call0(__e, SymFn(symstoutput))
-
-
-return TailCall2(__e, SymFn(sympr), tmp21391, tmp21392)
+return TailCall2(__e, SymFn(sympr), tmp21401, tmp21402)
 
 
 } else {
@@ -1353,22 +1353,22 @@ return TailCall1(__e, SymFn(symshen_4f_1error), symshen_4x_4launcher_4default_1h
 panic("unreachable")
 })
 
-tmp21454 := Call2(__e, ns2_1set, symshen_4x_4launcher_4default_1handle_1result, tmp21369)
+tmp21464 := Call2(__e, ns2_1set, symshen_4x_4launcher_4default_1handle_1result, tmp21379)
 
 
-_ = tmp21454
+_ = tmp21464
 
-tmp21455 := MakeNative1(func(__e *ControlFlow, V7399 Obj) Obj {
-tmp21456 := Call1(__e, SymFn(symshen_4x_4launcher_4launch_1shen), V7399)
+tmp21465 := MakeNative1(func(__e *ControlFlow, V7405 Obj) Obj {
+tmp21466 := Call1(__e, SymFn(symshen_4x_4launcher_4launch_1shen), V7405)
 
 
-return TailCall1(__e, SymFn(symshen_4x_4launcher_4default_1handle_1result), tmp21456)
+return TailCall1(__e, SymFn(symshen_4x_4launcher_4default_1handle_1result), tmp21466)
 
 
 panic("unreachable")
 })
 
-return TailCall2(__e, ns2_1set, symshen_4x_4launcher_4main, tmp21455)
+return TailCall2(__e, ns2_1set, symshen_4x_4launcher_4main, tmp21465)
 
 
 
@@ -1879,6 +1879,7 @@ var symshen_4dict_1count = MakeSymbol("shen.dict-count")
 var symshen_4dict_1count_1_6 = MakeSymbol("shen.dict-count->")
 var symshen_4dict_1fold = MakeSymbol("shen.dict-fold")
 var symshen_4dict_1fold_1h = MakeSymbol("shen.dict-fold-h")
+var symshen_4dict_1index = MakeSymbol("shen.dict-index")
 var symshen_4dict_1keys = MakeSymbol("shen.dict-keys")
 var symshen_4dict_1rm = MakeSymbol("shen.dict-rm")
 var symshen_4dict_1update_1count = MakeSymbol("shen.dict-update-count")

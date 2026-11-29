@@ -39,8 +39,8 @@ return TailCall0(__e, SymFn(symshen_4read_1evaluate_1print))
 panic("unreachable")
 })
 
-tmp7772 := MakeNative1(func(__e *ControlFlow, Z5763 Obj) Obj {
-return TailCall1(__e, SymFn(symshen_4toplevel_1display_1exception), Z5763)
+tmp7772 := MakeNative1(func(__e *ControlFlow, Z5769 Obj) Obj {
+return TailCall1(__e, SymFn(symshen_4toplevel_1display_1exception), Z5769)
 panic("unreachable")
 })
 
@@ -66,8 +66,8 @@ tmp7774 := Call2(__e, ns2_1set, symshen_4loop, tmp7768)
 
 _ = tmp7774
 
-tmp7775 := MakeNative1(func(__e *ControlFlow, V5764 Obj) Obj {
-tmp7776 := PrimGuard1(__e, symerror_1to_1string, PrimErrorToString, V5764)
+tmp7775 := MakeNative1(func(__e *ControlFlow, V5770 Obj) Obj {
+tmp7776 := PrimGuard1(__e, symerror_1to_1string, PrimErrorToString, V5770)
 
 tmp7777 := Call0(__e, SymFn(symstoutput))
 
@@ -254,29 +254,29 @@ tmp7829 := Call2(__e, ns2_1set, symshen_4read_1evaluate_1print, tmp7822)
 
 _ = tmp7829
 
-tmp7830 := MakeNative2(func(__e *ControlFlow, V5768, V5769 Obj) Obj {
-tmp7835 := GEq(__e, symnull, V5768)
+tmp7830 := MakeNative2(func(__e *ControlFlow, V5774, V5775 Obj) Obj {
+tmp7835 := GEq(__e, symnull, V5774)
 
 if True == tmp7835 {
-return V5769
+return V5775
 } else {
-tmp7831 := PrimGuard1(__e, symstr, PrimStr, V5768)
+tmp7831 := PrimGuard1(__e, symstr, PrimStr, V5774)
 
 let__7752 := tmp7831
 _ = let__7752
 
-tmp7832 := Call1(__e, SymFn(symexternal), V5768)
+tmp7832 := Call1(__e, SymFn(symexternal), V5774)
 
 
 let__7753 := tmp7832
 _ = let__7753
 
-tmp7833 := MakeNative1(func(__e *ControlFlow, Z5772 Obj) Obj {
-return TailCall3(__e, SymFn(symshen_4pui_1h), let__7752, let__7753, Z5772)
+tmp7833 := MakeNative1(func(__e *ControlFlow, Z5778 Obj) Obj {
+return TailCall3(__e, SymFn(symshen_4pui_1h), let__7752, let__7753, Z5778)
 panic("unreachable")
 })
 
-return TailCall2(__e, SymFn(symmap), tmp7833, V5769)
+return TailCall2(__e, SymFn(symmap), tmp7833, V5775)
 
 
 }
@@ -290,27 +290,27 @@ tmp7836 := Call2(__e, ns2_1set, symshen_4package_1user_1input, tmp7830)
 
 _ = tmp7836
 
-tmp7837 := MakeNative3(func(__e *ControlFlow, V5777, V5778, V5779 Obj) Obj {
-tmp7875 := GConsP(__e, V5779)
+tmp7837 := MakeNative3(func(__e *ControlFlow, V5783, V5784, V5785 Obj) Obj {
+tmp7875 := GConsP(__e, V5785)
 
 var ifres7865 Obj
 
 if True == tmp7875 {
-tmp7873 := GHd(__e, V5779)
+tmp7873 := GHd(__e, V5785)
 
 tmp7874 := GEq(__e, symfn, tmp7873)
 
 var ifres7866 Obj
 
 if True == tmp7874 {
-tmp7871 := GTl(__e, V5779)
+tmp7871 := GTl(__e, V5785)
 
 tmp7872 := GConsP(__e, tmp7871)
 
 var ifres7867 Obj
 
 if True == tmp7872 {
-tmp7868 := GTl(__e, V5779)
+tmp7868 := GTl(__e, V5785)
 
 tmp7869 := GTl(__e, tmp7868)
 
@@ -344,19 +344,19 @@ ifres7865 = False
 }
 
 if True == ifres7865 {
-tmp7843 := GTl(__e, V5779)
+tmp7843 := GTl(__e, V5785)
 
 tmp7844 := GHd(__e, tmp7843)
 
-tmp7845 := Call3(__e, SymFn(symshen_4internal_2), tmp7844, V5777, V5778)
+tmp7845 := Call3(__e, SymFn(symshen_4internal_2), tmp7844, V5783, V5784)
 
 
 if True == tmp7845 {
-tmp7838 := GTl(__e, V5779)
+tmp7838 := GTl(__e, V5785)
 
 tmp7839 := GHd(__e, tmp7838)
 
-tmp7840 := Call2(__e, SymFn(symshen_4intern_1in_1package), V5777, tmp7839)
+tmp7840 := Call2(__e, SymFn(symshen_4intern_1in_1package), V5783, tmp7839)
 
 
 tmp7841 := GCons(__e, tmp7840, Nil)
@@ -365,31 +365,31 @@ return GCons(__e, symfn, tmp7841)
 
 
 } else {
-return V5779
+return V5785
 }
 
 
 } else {
-tmp7863 := GConsP(__e, V5779)
+tmp7863 := GConsP(__e, V5785)
 
 if True == tmp7863 {
-tmp7860 := GHd(__e, V5779)
+tmp7860 := GHd(__e, V5785)
 
-tmp7861 := Call3(__e, SymFn(symshen_4internal_2), tmp7860, V5777, V5778)
+tmp7861 := Call3(__e, SymFn(symshen_4internal_2), tmp7860, V5783, V5784)
 
 
 if True == tmp7861 {
-tmp7846 := GHd(__e, V5779)
+tmp7846 := GHd(__e, V5785)
 
-tmp7847 := Call2(__e, SymFn(symshen_4intern_1in_1package), V5777, tmp7846)
+tmp7847 := Call2(__e, SymFn(symshen_4intern_1in_1package), V5783, tmp7846)
 
 
-tmp7848 := MakeNative1(func(__e *ControlFlow, Z5780 Obj) Obj {
-return TailCall3(__e, SymFn(symshen_4pui_1h), V5777, V5778, Z5780)
+tmp7848 := MakeNative1(func(__e *ControlFlow, Z5786 Obj) Obj {
+return TailCall3(__e, SymFn(symshen_4pui_1h), V5783, V5784, Z5786)
 panic("unreachable")
 })
 
-tmp7849 := GTl(__e, V5779)
+tmp7849 := GTl(__e, V5785)
 
 tmp7850 := Call2(__e, SymFn(symmap), tmp7848, tmp7849)
 
@@ -398,28 +398,28 @@ return GCons(__e, tmp7847, tmp7850)
 
 
 } else {
-tmp7857 := GHd(__e, V5779)
+tmp7857 := GHd(__e, V5785)
 
 tmp7858 := GConsP(__e, tmp7857)
 
 if True == tmp7858 {
-tmp7851 := MakeNative1(func(__e *ControlFlow, Z5781 Obj) Obj {
-return TailCall3(__e, SymFn(symshen_4pui_1h), V5777, V5778, Z5781)
+tmp7851 := MakeNative1(func(__e *ControlFlow, Z5787 Obj) Obj {
+return TailCall3(__e, SymFn(symshen_4pui_1h), V5783, V5784, Z5787)
 panic("unreachable")
 })
 
-return TailCall2(__e, SymFn(symmap), tmp7851, V5779)
+return TailCall2(__e, SymFn(symmap), tmp7851, V5785)
 
 
 } else {
-tmp7852 := GHd(__e, V5779)
+tmp7852 := GHd(__e, V5785)
 
-tmp7853 := MakeNative1(func(__e *ControlFlow, Z5782 Obj) Obj {
-return TailCall3(__e, SymFn(symshen_4pui_1h), V5777, V5778, Z5782)
+tmp7853 := MakeNative1(func(__e *ControlFlow, Z5788 Obj) Obj {
+return TailCall3(__e, SymFn(symshen_4pui_1h), V5783, V5784, Z5788)
 panic("unreachable")
 })
 
-tmp7854 := GTl(__e, V5779)
+tmp7854 := GTl(__e, V5785)
 
 tmp7855 := Call2(__e, SymFn(symmap), tmp7853, tmp7854)
 
@@ -434,7 +434,7 @@ return GCons(__e, tmp7852, tmp7855)
 
 
 } else {
-return V5779
+return V5785
 }
 
 
@@ -475,15 +475,15 @@ tmp7883 := (func() Obj {
 var __self Obj
 __self = MakeNative1(func(__e *ControlFlow, __self1 Obj) Obj {
 __selftop:
-V5783 := __self1
-_ = V5783
-tmp7890 := Call1(__e, SymFn(symshen_4_7string_2), V5783)
+V5789 := __self1
+_ = V5789
+tmp7890 := Call1(__e, SymFn(symshen_4_7string_2), V5789)
 
 
 var ifres7886 Obj
 
 if True == tmp7890 {
-tmp7887 := Call1(__e, SymFn(symhdstr), V5783)
+tmp7887 := Call1(__e, SymFn(symhdstr), V5789)
 
 
 tmp7888 := PrimGuard1(__e, symstring_1_6n, PrimStringToNumber, tmp7887)
@@ -502,15 +502,15 @@ ifres7886 = False
 
 if True == ifres7886 {
 if SymFn(symshen_4trim_1it) == __self {
-__self1 = PrimGuard1(__e, symtlstr, PrimTailString, V5783)
+__self1 = PrimGuard1(__e, symtlstr, PrimTailString, V5789)
 __e.Tick()
 goto __selftop
 }
-return TailCall1(__e, SymFn(symshen_4trim_1it), PrimGuard1(__e, symtlstr, PrimTailString, V5783))
+return TailCall1(__e, SymFn(symshen_4trim_1it), PrimGuard1(__e, symtlstr, PrimTailString, V5789))
 
 
 } else {
-return V5783
+return V5789
 }
 
 
@@ -528,30 +528,30 @@ tmp7892 := (func() Obj {
 var __self Obj
 __self = MakeNative3(func(__e *ControlFlow, __self1, __self2, __self3 Obj) Obj {
 __selftop:
-V5802 := __self1
-_ = V5802
-V5803 := __self2
-_ = V5803
-V5804 := __self3
-_ = V5804
-tmp7996 := GConsP(__e, V5802)
+V5808 := __self1
+_ = V5808
+V5809 := __self2
+_ = V5809
+V5810 := __self3
+_ = V5810
+tmp7996 := GConsP(__e, V5808)
 
 var ifres7972 Obj
 
 if True == tmp7996 {
-tmp7994 := GTl(__e, V5802)
+tmp7994 := GTl(__e, V5808)
 
 tmp7995 := GEq(__e, Nil, tmp7994)
 
 var ifres7973 Obj
 
 if True == tmp7995 {
-tmp7993 := GConsP(__e, V5803)
+tmp7993 := GConsP(__e, V5809)
 
 var ifres7974 Obj
 
 if True == tmp7993 {
-tmp7991 := GHd(__e, V5803)
+tmp7991 := GHd(__e, V5809)
 
 tmp7992 := Call1(__e, SymFn(symshen_4_7string_2), tmp7991)
 
@@ -559,7 +559,7 @@ tmp7992 := Call1(__e, SymFn(symshen_4_7string_2), tmp7991)
 var ifres7975 Obj
 
 if True == tmp7992 {
-tmp7988 := GHd(__e, V5803)
+tmp7988 := GHd(__e, V5809)
 
 tmp7989 := Call1(__e, SymFn(symhdstr), tmp7988)
 
@@ -569,7 +569,7 @@ tmp7990 := GEq(__e, MakeString("!"), tmp7989)
 var ifres7976 Obj
 
 if True == tmp7990 {
-tmp7985 := GHd(__e, V5803)
+tmp7985 := GHd(__e, V5809)
 
 tmp7987 := Call1(__e, SymFn(symshen_4_7string_2), PrimGuard1(__e, symtlstr, PrimTailString, tmp7985))
 
@@ -577,7 +577,7 @@ tmp7987 := Call1(__e, SymFn(symshen_4_7string_2), PrimGuard1(__e, symtlstr, Prim
 var ifres7977 Obj
 
 if True == tmp7987 {
-tmp7981 := GHd(__e, V5803)
+tmp7981 := GHd(__e, V5809)
 
 tmp7983 := Call1(__e, SymFn(symhdstr), PrimGuard1(__e, symtlstr, PrimTailString, tmp7981))
 
@@ -587,7 +587,7 @@ tmp7984 := GEq(__e, MakeString("!"), tmp7983)
 var ifres7978 Obj
 
 if True == tmp7984 {
-tmp7979 := GTl(__e, V5803)
+tmp7979 := GTl(__e, V5809)
 
 tmp7980 := GConsP(__e, tmp7979)
 
@@ -655,7 +655,7 @@ ifres7972 = False
 }
 
 if True == ifres7972 {
-tmp7893 := GTl(__e, V5803)
+tmp7893 := GTl(__e, V5809)
 
 tmp7894 := GHd(__e, tmp7893)
 
@@ -665,11 +665,11 @@ tmp7895 := Call1(__e, SymFn(symread_1from_1string), tmp7894)
 let__7754 := tmp7895
 _ = let__7754
 
-tmp7896 := GTl(__e, V5803)
+tmp7896 := GTl(__e, V5809)
 
 tmp7897 := GHd(__e, tmp7896)
 
-tmp7898 := GTl(__e, V5803)
+tmp7898 := GTl(__e, V5809)
 
 tmp7899 := GCons(__e, tmp7897, tmp7898)
 
@@ -678,7 +678,7 @@ tmp7900 := PrimGuard2(__e, symset, PrimSet, symshen_4_dhistory_d, tmp7899)
 let__7755 := tmp7900
 _ = let__7755
 
-tmp7901 := GTl(__e, V5803)
+tmp7901 := GTl(__e, V5809)
 
 tmp7902 := GHd(__e, tmp7901)
 
@@ -695,32 +695,32 @@ let__7756 := tmp7905
 _ = let__7756
 
 if SymFn(symshen_4evaluate_1lineread) == __self {
-__self1, __self2, __self3 = let__7754, let__7755, V5804
+__self1, __self2, __self3 = let__7754, let__7755, V5810
 __e.Tick()
 goto __selftop
 }
-return TailCall3(__e, SymFn(symshen_4evaluate_1lineread), let__7754, let__7755, V5804)
+return TailCall3(__e, SymFn(symshen_4evaluate_1lineread), let__7754, let__7755, V5810)
 
 
 } else {
-tmp7970 := GConsP(__e, V5802)
+tmp7970 := GConsP(__e, V5808)
 
 var ifres7958 Obj
 
 if True == tmp7970 {
-tmp7968 := GTl(__e, V5802)
+tmp7968 := GTl(__e, V5808)
 
 tmp7969 := GEq(__e, Nil, tmp7968)
 
 var ifres7959 Obj
 
 if True == tmp7969 {
-tmp7967 := GConsP(__e, V5803)
+tmp7967 := GConsP(__e, V5809)
 
 var ifres7960 Obj
 
 if True == tmp7967 {
-tmp7965 := GHd(__e, V5803)
+tmp7965 := GHd(__e, V5809)
 
 tmp7966 := Call1(__e, SymFn(symshen_4_7string_2), tmp7965)
 
@@ -728,7 +728,7 @@ tmp7966 := Call1(__e, SymFn(symshen_4_7string_2), tmp7965)
 var ifres7961 Obj
 
 if True == tmp7966 {
-tmp7962 := GHd(__e, V5803)
+tmp7962 := GHd(__e, V5809)
 
 tmp7963 := Call1(__e, SymFn(symhdstr), tmp7962)
 
@@ -772,7 +772,7 @@ ifres7958 = False
 }
 
 if True == ifres7958 {
-tmp7911 := GHd(__e, V5803)
+tmp7911 := GHd(__e, V5809)
 
 tmp7913 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
@@ -790,7 +790,7 @@ ifres7906 = Nil
 
 
 } else {
-tmp7907 := GHd(__e, V5803)
+tmp7907 := GHd(__e, V5809)
 
 tmp7909 := Call1(__e, SymFn(symread_1from_1string), PrimGuard1(__e, symtlstr, PrimTailString, tmp7907))
 
@@ -805,11 +805,11 @@ ifres7906 = tmp7910
 let__7757 := ifres7906
 _ = let__7757
 
-tmp7914 := GHd(__e, V5803)
+tmp7914 := GHd(__e, V5809)
 
 tmp7915 := PrimGuard1(__e, symtlstr, PrimTailString, tmp7914)
 
-tmp7916 := GTl(__e, V5803)
+tmp7916 := GTl(__e, V5809)
 
 tmp7917 := Call3(__e, SymFn(symshen_4use_1history), let__7757, tmp7915, tmp7916)
 
@@ -835,7 +835,7 @@ tmp7921 := Call1(__e, SymFn(symread_1from_1string), let__7758)
 let__7760 := tmp7921
 _ = let__7760
 
-tmp7922 := GTl(__e, V5803)
+tmp7922 := GTl(__e, V5809)
 
 tmp7923 := GCons(__e, let__7758, tmp7922)
 
@@ -845,32 +845,32 @@ let__7761 := tmp7924
 _ = let__7761
 
 if SymFn(symshen_4evaluate_1lineread) == __self {
-__self1, __self2, __self3 = let__7760, let__7761, V5804
+__self1, __self2, __self3 = let__7760, let__7761, V5810
 __e.Tick()
 goto __selftop
 }
-return TailCall3(__e, SymFn(symshen_4evaluate_1lineread), let__7760, let__7761, V5804)
+return TailCall3(__e, SymFn(symshen_4evaluate_1lineread), let__7760, let__7761, V5810)
 
 
 } else {
-tmp7956 := GConsP(__e, V5802)
+tmp7956 := GConsP(__e, V5808)
 
 var ifres7944 Obj
 
 if True == tmp7956 {
-tmp7954 := GTl(__e, V5802)
+tmp7954 := GTl(__e, V5808)
 
 tmp7955 := GEq(__e, Nil, tmp7954)
 
 var ifres7945 Obj
 
 if True == tmp7955 {
-tmp7953 := GConsP(__e, V5803)
+tmp7953 := GConsP(__e, V5809)
 
 var ifres7946 Obj
 
 if True == tmp7953 {
-tmp7951 := GHd(__e, V5803)
+tmp7951 := GHd(__e, V5809)
 
 tmp7952 := Call1(__e, SymFn(symshen_4_7string_2), tmp7951)
 
@@ -878,7 +878,7 @@ tmp7952 := Call1(__e, SymFn(symshen_4_7string_2), tmp7951)
 var ifres7947 Obj
 
 if True == tmp7952 {
-tmp7948 := GHd(__e, V5803)
+tmp7948 := GHd(__e, V5809)
 
 tmp7949 := Call1(__e, SymFn(symhdstr), tmp7948)
 
@@ -922,7 +922,7 @@ ifres7944 = False
 }
 
 if True == ifres7944 {
-tmp7930 := GHd(__e, V5803)
+tmp7930 := GHd(__e, V5809)
 
 tmp7932 := (func() Obj {
 if TypedIREnabled() && HasCanonicalPrimitiveBinding(sym_a) {
@@ -940,7 +940,7 @@ ifres7925 = Nil
 
 
 } else {
-tmp7926 := GHd(__e, V5803)
+tmp7926 := GHd(__e, V5809)
 
 tmp7928 := Call1(__e, SymFn(symread_1from_1string), PrimGuard1(__e, symtlstr, PrimTailString, tmp7926))
 
@@ -955,11 +955,11 @@ ifres7925 = tmp7929
 let__7762 := ifres7925
 _ = let__7762
 
-tmp7933 := GHd(__e, V5803)
+tmp7933 := GHd(__e, V5809)
 
 tmp7934 := PrimGuard1(__e, symtlstr, PrimTailString, tmp7933)
 
-tmp7935 := GTl(__e, V5803)
+tmp7935 := GTl(__e, V5809)
 
 tmp7936 := Call3(__e, SymFn(symshen_4peek_1history), let__7762, tmp7934, tmp7935)
 
@@ -967,7 +967,7 @@ tmp7936 := Call3(__e, SymFn(symshen_4peek_1history), let__7762, tmp7934, tmp7935
 let__7763 := tmp7936
 _ = let__7763
 
-tmp7937 := GTl(__e, V5803)
+tmp7937 := GTl(__e, V5809)
 
 tmp7938 := PrimGuard2(__e, symset, PrimSet, symshen_4_dhistory_d, tmp7937)
 
@@ -978,15 +978,15 @@ return TailCall0(__e, SymFn(symabort))
 
 
 } else {
-tmp7942 := GEq(__e, True, V5804)
+tmp7942 := GEq(__e, True, V5810)
 
 if True == tmp7942 {
-return TailCall1(__e, SymFn(symshen_4check_1eval_1and_1print), V5802)
+return TailCall1(__e, SymFn(symshen_4check_1eval_1and_1print), V5808)
 } else {
-tmp7940 := GEq(__e, False, V5804)
+tmp7940 := GEq(__e, False, V5810)
 
 if True == tmp7940 {
-return TailCall1(__e, SymFn(symshen_4eval_1and_1print), V5802)
+return TailCall1(__e, SymFn(symshen_4eval_1and_1print), V5808)
 } else {
 return PrimGuard1(__e, symsimple_1error, PrimSimpleError, MakeString("implementation error in shen.evaluate-lineread"))
 }
@@ -1014,23 +1014,23 @@ tmp7997 := Call2(__e, ns2_1set, symshen_4evaluate_1lineread, tmp7892)
 
 _ = tmp7997
 
-tmp7998 := MakeNative3(func(__e *ControlFlow, V5816, V5817, V5818 Obj) Obj {
-tmp8004 := PrimGuard1(__e, syminteger_2, PrimIsInteger, V5816)
+tmp7998 := MakeNative3(func(__e *ControlFlow, V5822, V5823, V5824 Obj) Obj {
+tmp8004 := PrimGuard1(__e, syminteger_2, PrimIsInteger, V5822)
 
 if True == tmp8004 {
-tmp7999 := GAdd(__e, MakeInteger(1), V5816)
+tmp7999 := GAdd(__e, MakeInteger(1), V5822)
 
-tmp8000 := Call1(__e, SymFn(symreverse), V5818)
+tmp8000 := Call1(__e, SymFn(symreverse), V5824)
 
 
 return TailCall2(__e, SymFn(symnth), tmp7999, tmp8000)
 
 
 } else {
-tmp8002 := PrimGuard1(__e, symsymbol_2, PrimIsSymbol, V5816)
+tmp8002 := PrimGuard1(__e, symsymbol_2, PrimIsSymbol, V5822)
 
 if True == tmp8002 {
-return TailCall2(__e, SymFn(symshen_4string_1match), V5817, V5818)
+return TailCall2(__e, SymFn(symshen_4string_1match), V5823, V5824)
 } else {
 return PrimGuard1(__e, symsimple_1error, PrimSimpleError, MakeString("! expects a number or a symbol\n"))
 }
@@ -1047,13 +1047,13 @@ tmp8005 := Call2(__e, ns2_1set, symshen_4use_1history, tmp7998)
 
 _ = tmp8005
 
-tmp8006 := MakeNative3(func(__e *ControlFlow, V5819, V5820, V5821 Obj) Obj {
-tmp8019 := PrimGuard1(__e, syminteger_2, PrimIsInteger, V5819)
+tmp8006 := MakeNative3(func(__e *ControlFlow, V5825, V5826, V5827 Obj) Obj {
+tmp8019 := PrimGuard1(__e, syminteger_2, PrimIsInteger, V5825)
 
 if True == tmp8019 {
-tmp8007 := GAdd(__e, MakeInteger(1), V5819)
+tmp8007 := GAdd(__e, MakeInteger(1), V5825)
 
-tmp8008 := Call1(__e, SymFn(symreverse), V5821)
+tmp8008 := Call1(__e, SymFn(symreverse), V5827)
 
 
 tmp8009 := Call2(__e, SymFn(symnth), tmp8007, tmp8008)
@@ -1071,7 +1071,7 @@ return TailCall2(__e, SymFn(sympr), tmp8011, tmp8012)
 
 
 } else {
-tmp8017 := GEq(__e, V5820, MakeString(""))
+tmp8017 := GEq(__e, V5826, MakeString(""))
 
 var ifres8015 Obj
 
@@ -1080,7 +1080,7 @@ ifres8015 = True
 
 
 } else {
-tmp8016 := PrimGuard1(__e, symsymbol_2, PrimIsSymbol, V5819)
+tmp8016 := PrimGuard1(__e, symsymbol_2, PrimIsSymbol, V5825)
 
 ifres8015 = tmp8016
 
@@ -1088,10 +1088,10 @@ ifres8015 = tmp8016
 }
 
 if True == ifres8015 {
-tmp8013 := Call1(__e, SymFn(symreverse), V5821)
+tmp8013 := Call1(__e, SymFn(symreverse), V5827)
 
 
-return TailCall3(__e, SymFn(symshen_4recursive_1string_1match), MakeInteger(0), V5820, tmp8013)
+return TailCall3(__e, SymFn(symshen_4recursive_1string_1match), MakeInteger(0), V5826, tmp8013)
 
 
 } else {
@@ -1114,23 +1114,23 @@ tmp8021 := (func() Obj {
 var __self Obj
 __self = MakeNative2(func(__e *ControlFlow, __self1, __self2 Obj) Obj {
 __selftop:
-V5831 := __self1
-_ = V5831
-V5832 := __self2
-_ = V5832
-tmp8031 := GEq(__e, Nil, V5832)
+V5837 := __self1
+_ = V5837
+V5838 := __self2
+_ = V5838
+tmp8031 := GEq(__e, Nil, V5838)
 
 if True == tmp8031 {
 return PrimGuard1(__e, symsimple_1error, PrimSimpleError, MakeString("\ninput not found"))
 } else {
-tmp8029 := GConsP(__e, V5832)
+tmp8029 := GConsP(__e, V5838)
 
 var ifres8026 Obj
 
 if True == tmp8029 {
-tmp8027 := GHd(__e, V5832)
+tmp8027 := GHd(__e, V5838)
 
-tmp8028 := Call2(__e, SymFn(symshen_4string_1prefix_2), V5831, tmp8027)
+tmp8028 := Call2(__e, SymFn(symshen_4string_1prefix_2), V5837, tmp8027)
 
 
 ifres8026 = tmp8028
@@ -1143,19 +1143,19 @@ ifres8026 = False
 }
 
 if True == ifres8026 {
-return GHd(__e, V5832)
+return GHd(__e, V5838)
 } else {
-tmp8024 := GConsP(__e, V5832)
+tmp8024 := GConsP(__e, V5838)
 
 if True == tmp8024 {
-tmp8022 := GTl(__e, V5832)
+tmp8022 := GTl(__e, V5838)
 
 if SymFn(symshen_4string_1match) == __self {
-__self1, __self2 = V5831, tmp8022
+__self1, __self2 = V5837, tmp8022
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4string_1match), V5831, tmp8022)
+return TailCall2(__e, SymFn(symshen_4string_1match), V5837, tmp8022)
 
 
 } else {
@@ -1183,22 +1183,22 @@ tmp8033 := (func() Obj {
 var __self Obj
 __self = MakeNative2(func(__e *ControlFlow, __self1, __self2 Obj) Obj {
 __selftop:
-V5840 := __self1
-_ = V5840
-V5841 := __self2
-_ = V5841
-tmp8065 := GEq(__e, MakeString(""), V5840)
+V5846 := __self1
+_ = V5846
+V5847 := __self2
+_ = V5847
+tmp8065 := GEq(__e, MakeString(""), V5846)
 
 if True == tmp8065 {
 return True
 } else {
-tmp8063 := Call1(__e, SymFn(symshen_4_7string_2), V5840)
+tmp8063 := Call1(__e, SymFn(symshen_4_7string_2), V5846)
 
 
 var ifres8059 Obj
 
 if True == tmp8063 {
-tmp8060 := Call1(__e, SymFn(symhdstr), V5840)
+tmp8060 := Call1(__e, SymFn(symhdstr), V5846)
 
 
 tmp8061 := PrimGuard1(__e, symstring_1_6n, PrimStringToNumber, tmp8060)
@@ -1217,21 +1217,21 @@ ifres8059 = False
 
 if True == ifres8059 {
 if SymFn(symshen_4string_1prefix_2) == __self {
-__self1, __self2 = PrimGuard1(__e, symtlstr, PrimTailString, V5840), V5841
+__self1, __self2 = PrimGuard1(__e, symtlstr, PrimTailString, V5846), V5847
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4string_1prefix_2), PrimGuard1(__e, symtlstr, PrimTailString, V5840), V5841)
+return TailCall2(__e, SymFn(symshen_4string_1prefix_2), PrimGuard1(__e, symtlstr, PrimTailString, V5846), V5847)
 
 
 } else {
-tmp8057 := Call1(__e, SymFn(symshen_4_7string_2), V5841)
+tmp8057 := Call1(__e, SymFn(symshen_4_7string_2), V5847)
 
 
 var ifres8053 Obj
 
 if True == tmp8057 {
-tmp8054 := Call1(__e, SymFn(symhdstr), V5841)
+tmp8054 := Call1(__e, SymFn(symhdstr), V5847)
 
 
 tmp8055 := PrimGuard1(__e, symstring_1_6n, PrimStringToNumber, tmp8054)
@@ -1250,21 +1250,21 @@ ifres8053 = False
 
 if True == ifres8053 {
 if SymFn(symshen_4string_1prefix_2) == __self {
-__self1, __self2 = V5840, PrimGuard1(__e, symtlstr, PrimTailString, V5841)
+__self1, __self2 = V5846, PrimGuard1(__e, symtlstr, PrimTailString, V5847)
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4string_1prefix_2), V5840, PrimGuard1(__e, symtlstr, PrimTailString, V5841))
+return TailCall2(__e, SymFn(symshen_4string_1prefix_2), V5846, PrimGuard1(__e, symtlstr, PrimTailString, V5847))
 
 
 } else {
-tmp8051 := Call1(__e, SymFn(symshen_4_7string_2), V5841)
+tmp8051 := Call1(__e, SymFn(symshen_4_7string_2), V5847)
 
 
 var ifres8048 Obj
 
 if True == tmp8051 {
-tmp8049 := Call1(__e, SymFn(symhdstr), V5841)
+tmp8049 := Call1(__e, SymFn(symhdstr), V5847)
 
 
 tmp8050 := GEq(__e, MakeString("("), tmp8049)
@@ -1280,30 +1280,30 @@ ifres8048 = False
 
 if True == ifres8048 {
 if SymFn(symshen_4string_1prefix_2) == __self {
-__self1, __self2 = V5840, PrimGuard1(__e, symtlstr, PrimTailString, V5841)
+__self1, __self2 = V5846, PrimGuard1(__e, symtlstr, PrimTailString, V5847)
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4string_1prefix_2), V5840, PrimGuard1(__e, symtlstr, PrimTailString, V5841))
+return TailCall2(__e, SymFn(symshen_4string_1prefix_2), V5846, PrimGuard1(__e, symtlstr, PrimTailString, V5847))
 
 
 } else {
-tmp8046 := Call1(__e, SymFn(symshen_4_7string_2), V5840)
+tmp8046 := Call1(__e, SymFn(symshen_4_7string_2), V5846)
 
 
 var ifres8040 Obj
 
 if True == tmp8046 {
-tmp8045 := Call1(__e, SymFn(symshen_4_7string_2), V5841)
+tmp8045 := Call1(__e, SymFn(symshen_4_7string_2), V5847)
 
 
 var ifres8041 Obj
 
 if True == tmp8045 {
-tmp8042 := Call1(__e, SymFn(symhdstr), V5840)
+tmp8042 := Call1(__e, SymFn(symhdstr), V5846)
 
 
-tmp8043 := Call1(__e, SymFn(symhdstr), V5841)
+tmp8043 := Call1(__e, SymFn(symhdstr), V5847)
 
 
 tmp8044 := GEq(__e, tmp8042, tmp8043)
@@ -1327,14 +1327,14 @@ ifres8040 = False
 }
 
 if True == ifres8040 {
-tmp8037 := PrimGuard1(__e, symtlstr, PrimTailString, V5840)
+tmp8037 := PrimGuard1(__e, symtlstr, PrimTailString, V5846)
 
 if SymFn(symshen_4string_1prefix_2) == __self {
-__self1, __self2 = tmp8037, PrimGuard1(__e, symtlstr, PrimTailString, V5841)
+__self1, __self2 = tmp8037, PrimGuard1(__e, symtlstr, PrimTailString, V5847)
 __e.Tick()
 goto __selftop
 }
-return TailCall2(__e, SymFn(symshen_4string_1prefix_2), tmp8037, PrimGuard1(__e, symtlstr, PrimTailString, V5841))
+return TailCall2(__e, SymFn(symshen_4string_1prefix_2), tmp8037, PrimGuard1(__e, symtlstr, PrimTailString, V5847))
 
 
 } else {
@@ -1368,34 +1368,34 @@ tmp8067 := (func() Obj {
 var __self Obj
 __self = MakeNative3(func(__e *ControlFlow, __self1, __self2, __self3 Obj) Obj {
 __selftop:
-V5852 := __self1
-_ = V5852
-V5853 := __self2
-_ = V5853
-V5854 := __self3
-_ = V5854
-tmp8082 := GEq(__e, Nil, V5854)
+V5858 := __self1
+_ = V5858
+V5859 := __self2
+_ = V5859
+V5860 := __self3
+_ = V5860
+tmp8082 := GEq(__e, Nil, V5860)
 
 if True == tmp8082 {
 return symshen_4skip
 } else {
-tmp8080 := GConsP(__e, V5854)
+tmp8080 := GConsP(__e, V5860)
 
 if True == tmp8080 {
-tmp8075 := GHd(__e, V5854)
+tmp8075 := GHd(__e, V5860)
 
-tmp8076 := Call2(__e, SymFn(symshen_4string_1prefix_2), V5853, tmp8075)
+tmp8076 := Call2(__e, SymFn(symshen_4string_1prefix_2), V5859, tmp8075)
 
 
 var ifres8068 Obj
 
 if True == tmp8076 {
-tmp8069 := GHd(__e, V5854)
+tmp8069 := GHd(__e, V5860)
 
 tmp8070 := Call3(__e, SymFn(symshen_4app), tmp8069, MakeString("\n"), symshen_4a)
 
 
-tmp8072 := Call3(__e, SymFn(symshen_4app), V5852, PrimGuard2(__e, symcn, PrimStringConcat, MakeString(". "), tmp8070), symshen_4a)
+tmp8072 := Call3(__e, SymFn(symshen_4app), V5858, PrimGuard2(__e, symcn, PrimStringConcat, MakeString(". "), tmp8070), symshen_4a)
 
 
 tmp8073 := Call0(__e, SymFn(symstoutput))
@@ -1415,16 +1415,16 @@ ifres8068 = symshen_4skip
 
 _ = ifres8068
 
-tmp8077 := GAdd(__e, V5852, MakeInteger(1))
+tmp8077 := GAdd(__e, V5858, MakeInteger(1))
 
-tmp8078 := GTl(__e, V5854)
+tmp8078 := GTl(__e, V5860)
 
 if SymFn(symshen_4recursive_1string_1match) == __self {
-__self1, __self2, __self3 = tmp8077, V5853, tmp8078
+__self1, __self2, __self3 = tmp8077, V5859, tmp8078
 __e.Tick()
 goto __selftop
 }
-return TailCall3(__e, SymFn(symshen_4recursive_1string_1match), tmp8077, V5853, tmp8078)
+return TailCall3(__e, SymFn(symshen_4recursive_1string_1match), tmp8077, V5859, tmp8078)
 
 
 } else {

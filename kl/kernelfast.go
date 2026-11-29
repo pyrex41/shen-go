@@ -677,7 +677,8 @@ func primAssoc(x, l Obj) Obj {
 // The 42.x kernel keeps properties in a shen.dict (dict.kl): an absvector
 //
 //	slot 0: shen.dictionary   slot 1: capacity   slot 2: count
-//	slot 3+h: bucket for hash h, an alist of (Key . Attrs)
+//	slot 3+i: bucket i (0 <= i < capacity), an alist of (Key . Attrs), where
+//	          i is shen.dict-index of the key
 //
 // where Attrs is itself an alist of (Attr . Value). put/get/unput (sys.kl)
 // are thin wrappers over shen.<-dict / shen.dict-> and shen.assoc-set /
@@ -712,9 +713,15 @@ func mustDict(d Obj) []Obj {
 	return slots
 }
 
-// dictBucketIndex is (+ 3 (hash Key (shen.dict-capacity D))).
+// dictBucketIndex is (+ 3 (shen.dict-index D Key)): the hash is taken with a
+// limit one past the capacity, buckets count from 0, and a hash outside
+// (0, capacity] selects bucket 0.
 func dictBucketIndex(slots []Obj, key Obj) int {
-	i := 3 + GetInteger(PrimHash(key, slots[1]))
+	capacity := GetInteger(slots[1])
+	i := 3
+	if h := GetInteger(PrimHash(key, MakeInteger(capacity+1))); h > 0 && h <= capacity {
+		i += h - 1
+	}
 	if i >= len(slots) {
 		panic(MakeError("dict bucket out of range"))
 	}

@@ -952,9 +952,8 @@ func randomCases(row string, sig []kind) []EquivCase {
 	for i := 0; i < randomPerRow; i++ {
 		c := EquivCase{Name: fmt.Sprintf("random:%d", i)}
 		if propertyRows[row] {
-			// shen.dict 1 is unusable on the kernel too (hash N 1 is 1, one
-			// past its only bucket), so the smallest size is 2.
-			size := g.pick("2", "3", "7")
+			// Size 1 puts every key in one bucket (usable since 43.5).
+			size := g.pick("1", "2", "3", "7")
 			c.Setup = append(c.Setup, "(set equiv.*pv* (shen.dict "+size+"))")
 			for n := g.r.Intn(4); n > 0; n-- {
 				c.Setup = append(c.Setup, "(put "+g.value(kPropKey)+" "+g.value(kPropKey)+" "+g.any(1)+" (value equiv.*pv*))")
@@ -1084,7 +1083,7 @@ func buildEquivTable(t *testing.T) EquivTable {
 	}
 
 	e := bootEquivKernel(t, names)
-	table := EquivTable{Port: "shen-go", Kernel: "ShenOSKernel 43.4", Harness: equivHarnessDoc()}
+	table := EquivTable{Port: "shen-go", Kernel: "ShenOSKernel 43.7", Harness: equivHarnessDoc()}
 	for _, b := range bindings {
 		sig := rowSignature[b.kernelFn]
 		if len(sig) != b.arity {

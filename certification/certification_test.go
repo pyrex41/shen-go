@@ -6,7 +6,7 @@
 // Keep this package isolated from our unit tests (which live in package kl and
 // cmd/shen) so it is unambiguous that:
 //
-//   - this suite passes the canonical Shen language tests, 154/154, and
+//   - this suite passes the canonical Shen language tests, 157/157, and
 //   - our own Go unit tests are a separate, additional thing.
 //
 // Run just the certification:   make certify   (or: go test ./certification/)
@@ -25,7 +25,7 @@ import (
 )
 
 // TestKernelCertification builds the shen binary and runs the canonical kernel
-// suite end-to-end, asserting a clean 100% pass rate (154/154 on ShenOSKernel 43.4, no failures).
+// suite end-to-end, asserting a clean 100% pass rate (157/157 on ShenOSKernel 43.7, no failures).
 //
 // Loading in the suite is relative to the process working directory (the native
 // reader ignores *home-directory*), so the binary runs with its CWD set to
@@ -81,7 +81,7 @@ func TestKernelCertification(t *testing.T) {
 }
 
 // TestExtensionCertification runs the kernel's optional extension suite
-// (kernel/tests/extensions, 178 assertions on 43.4). It reports through its own harness
+// (kernel/tests/extensions, 239 assertions on 43.7). It reports through its own harness
 // and its own "passed ... N / failed ... N" lines, and raises at the end when one
 // fails, so all three are checked: a run that loads less, or stops early, must
 // not pass by having failed nothing. Paths in the suite are relative to kernel/.
@@ -116,8 +116,8 @@ func TestExtensionCertification(t *testing.T) {
 	if strings.Contains(out, "not ok - ") {
 		t.Fatalf("extension suite reported a failure; output tail:\n%s", tail(out, 40))
 	}
-	if !strings.Contains(out, "passed ... 178\n") || !strings.Contains(out, "failed ... 0\n") {
-		t.Fatalf("did not find 'passed ... 178' and 'failed ... 0'; output tail:\n%s", tail(out, 40))
+	if !strings.Contains(out, "passed ... 239\n") || !strings.Contains(out, "failed ... 0\n") {
+		t.Fatalf("did not find 'passed ... 239' and 'failed ... 0'; output tail:\n%s", tail(out, 40))
 	}
 }
 

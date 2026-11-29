@@ -86,6 +86,31 @@ func TestKernelFastAfterBoot(t *testing.T) {
 	}
 }
 
+// The native put/get/unput and the kernel's dict.kl functions must pick the
+// same bucket (shen.dict-index, ShenOSKernel 43.5), so a property written by
+// either side is read by the other. Size 1 and colliding keys included.
+func TestNativePropertiesShareKernelBuckets(t *testing.T) {
+	bin := buildShen(t)
+	const keys = `[k1 k2 k3 k4 k5 k6 k7 k8 k9 k10 k11 k12]`
+	for _, size := range []string{"1", "2", "3", "20"} {
+		written := `(let D (shen.dict ` + size + `) (do (map (/. K (put K a K D)) ` + keys + `) `
+		// Native writes, kernel reads.
+		for _, check := range []string{
+			`(= (map (/. K [[a | K]]) ` + keys + `) (map (/. K (shen.<-dict D K)) ` + keys + `))`,
+			`(= 12 (length (shen.dict-keys D)))`,
+		} {
+			if got := evalBounded(t, bin, written+check+`))`, 30*time.Second); got != "true" {
+				t.Errorf("size %s, %s: got %q", size, check, got)
+			}
+		}
+		// Kernel writes, native reads and removes.
+		expr := `(let D (shen.dict ` + size + `) (do (map (/. K (shen.dict-> D K [[a | K]])) ` + keys + `) (do (unput k5 a D) (and (= [k1 k12] [(get k1 a D) (get k12 a D)]) (and (= [] (shen.<-dict D k5)) (= 12 (shen.dict-count D)))))))`
+		if got := evalBounded(t, bin, expr, 30*time.Second); got != "true" {
+			t.Errorf("size %s, kernel writes, native reads: got %q", size, got)
+		}
+	}
+}
+
 // The native Prolog group stands for the kernel's definitions only while none
 // of them, and nothing they call, has been rebound. A rebinding sends the whole
 // group back to the kernel's definitions, so the new definition is seen from

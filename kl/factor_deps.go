@@ -2,7 +2,7 @@ package kl
 
 // factorDeps is every function shen.factor can reach in the kernel, primitives
 // included: the call-position symbols of the defuns reachable from shen.factor
-// in kernel/klambda/*.kl (re-derived on 43.4: unchanged from 43.2). From the end of InstallKernelFast, rebinding
+// in kernel/klambda/*.kl (re-derived on 43.7). From the end of InstallKernelFast, rebinding
 // any of them (but factorHostRebinds) stops factorising and recompiles
 // factorised definitions from their raw form (noteRebinding), so a
 // rebound kernel function never starts running inside the compiler, where on
@@ -192,6 +192,7 @@ var factorDeps = map[string]bool{
 	"shen.dict-capacity":                true,
 	"shen.dict-count":                   true,
 	"shen.dict-count->":                 true,
+	"shen.dict-index":                   true,
 	"shen.dict-update-count":            true,
 	"shen.digit?":                       true,
 	"shen.empty-absvector?":             true,

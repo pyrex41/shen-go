@@ -6,6 +6,55 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 
 ## [Unreleased]
 
+## [43.7] - 2026-11-19
+
+### Fixed
+
+- StLib registers its S43 exports during source and precompiled installation.
+  Syntax tokens such as `to` keep their spelling inside packages, so
+  `(for N = 1 to Pages ...)` expands there.
+
+### Added
+
+- StLib installs and exports `read-data` and `eval-data`.
+
+## [43.6] - 2026-11-09
+
+### Fixed
+
+- A list pattern as an argument of a custom pattern, such as `(two [A | _] B)`,
+  compiles. The programmable pattern-matching extension rewrote list arguments
+  into surface syntax, `[A | _]`, which pattern compilation refuses, and failed
+  with "not a legitimate constructor" when the custom pattern's head had no
+  known arity. Arguments now keep their list patterns as `(cons A _)`, as
+  handlers see them too.
+
+## [43.5] - 2026-11-09
+
+### Added
+
+- Namespace syntax annotators can protect literal parts of DSL forms while
+  expressions keep ordinary name resolution. Declaration name enumerators
+  also check generated definitions against imported aliases.
+- Namespaces can `export` names, optionally under other names, `import` another
+  namespace's names, renaming them, and `shadow` system names. References
+  through `use` prefixes and imports are checked against the owner's exports
+  when read; a namespace without exports stays open. A datatype label that is a
+  system name must be shadowed inside a namespace.
+
+### Changed
+
+- `let`, `do` and the other right-associated macros (`@p`, `@v`, `append`,
+  `and`, `or`, `+`, `*`) nest all their arguments in one macro pass, rather
+  than one or two per pass over the whole form. The expansion is the same.
+
+### Fixed
+
+- The portable dictionary works at size 1, where its first access went past the
+  end, and with a `hash` that gives its limit. It also uses every bucket, where
+  the first stayed empty, so a dictionary of size 2 was one list. The order of
+  `dict-fold`, `dict-keys` and `dict-values` changes for that dictionary.
+
 ## [43.4] - 2026-11-06
 
 ### Added
@@ -787,7 +836,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 - y-or-n? fixed
 - compiler warnings suppressed in CLisp
 
-[Unreleased]: https://github.com/Shen-Language/shen-sources/compare/shen-43.4...HEAD
+[Unreleased]: https://github.com/Shen-Language/shen-sources/compare/shen-43.7...HEAD
+[43.7]: https://github.com/Shen-Language/shen-sources/compare/shen-43.6...shen-43.7
+[43.6]: https://github.com/Shen-Language/shen-sources/compare/shen-43.5...shen-43.6
+[43.5]: https://github.com/Shen-Language/shen-sources/compare/shen-43.4...shen-43.5
 [43.4]: https://github.com/Shen-Language/shen-sources/compare/shen-43.3...shen-43.4
 [43.3]: https://github.com/Shen-Language/shen-sources/compare/shen-43.2...shen-43.3
 [43.2]: https://github.com/Shen-Language/shen-sources/compare/shen-43.1...shen-43.2
