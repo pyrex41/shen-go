@@ -25,6 +25,7 @@ var stlibFS embed.FS
 // sources that use them, and package-stlib.shen (which unions the sub-package
 // externals into the `stlib` package) comes last.
 var stlibInstallOrder = []string{
+	"stlib/Data/data.shen",
 	"stlib/Symbols/symbols1.shen",
 	"stlib/Symbols/symbols2.shen",
 	"stlib/Maths/macros.shen",
@@ -46,6 +47,11 @@ var stlibInstallOrder = []string{
 	"stlib/Tuples/tuples.shen",
 	"stlib/package-stlib.shen",
 }
+
+// stlibSystemf registers every StLib export, functions and syntax tokens
+// alike (to, done, ...), so that packages leave their spelling alone. It is the
+// tail of ShenOSKernel 43.7's lib/stlib/install.shen.
+const stlibSystemf = "(map (fn systemf) (external stlib))"
 
 // loadStdlib installs the standard library into the running image. Normally it
 // uses source-bound generated Go and replays the reader's arity, package, and
@@ -119,5 +125,5 @@ func loadStdlib(e *kl.ControlFlow) {
 	// Declare every stlib external as a system function (mirrors the tail of
 	// install.shen), then leave type-checking off for the REPL — the kernel's
 	// default startup state.
-	fail("systemf", evalStr("(let External (external stlib) ExternalF (filter (/. X (> (arity X) -1)) External) Systemf (map (fn systemf) ExternalF) ok)"))
+	fail("systemf", evalStr(stlibSystemf))
 }

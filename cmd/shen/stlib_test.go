@@ -70,6 +70,8 @@ func TestCompiledStdlibColdProcessParity(t *testing.T) {
 		`(mapc (/. X X) (take 2 [10 20 30]))`,
 		`(arity filter)`,
 		`(external stlib)`,
+		`(map (fn arity) [read-data eval-data])`,
+		`(map (/. X (element? X (external shen))) [to done constructor end])`,
 		`(sqrt 9)`,
 		`(macroexpand [array [2 3]])`,
 		`(macroexpand [s-op1 F "abc"])`,

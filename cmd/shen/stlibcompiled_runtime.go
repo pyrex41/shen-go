@@ -86,5 +86,5 @@ func loadStdlibCompiled(e *kl.ControlFlow) {
 	if fail("macros", kl.Call(e, kl.PrimFunc(kl.MakeSymbol("shen.process-sexprs")), macroForms)) {
 		return
 	}
-	fail("systemf", evalStr("(let External (external stlib) ExternalF (filter (/. X (> (arity X) -1)) External) Systemf (map (fn systemf) ExternalF) ok)"))
+	fail("systemf", evalStr(stlibSystemf))
 }

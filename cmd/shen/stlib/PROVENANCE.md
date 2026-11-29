@@ -27,9 +27,9 @@ functions work out of the box.
 ## What is loaded, and in what order
 
 `cmd/shen/stlib.go` uses the subset and order of upstream `install.shen`
-(`stlibInstallOrder`): Symbols → Maths (macros, then the `.dtype`s and their
+(`stlibInstallOrder`): Data (`read-data`, `eval-data`) → Symbols → Maths (macros, then the `.dtype`s and their
 sources) → Lists → Strings → Vectors → IO → Tuples → `package-stlib.shen`, then
-declares the `stlib` externals as system functions (the tail of `install.shen`).
+declares every `stlib` external as a system function (the tail of `install.shen`).
 `python3 scripts/generate-stlib.py` compiles this ordered set to
 `cmd/shen/stlibcompiled/` and snapshots the source digest, arities, package
 metadata, and six macro forms. Startup replays the reader effects before
@@ -42,10 +42,20 @@ Both paths turn type-checking off. Set `SHEN_NO_STDLIB=1` to skip StLib entirely
 The full `Lib/StLib` tree is vendored for provenance/source-of-truth. These are
 present but not in the default boot set (they are optional/extra upstream
 modules, matching upstream `install.shen`, which also omits them):
-`Calendar/date.shen`, `Data/data.shen`, `Maths/r.shen`, `Strings/regex.shen`,
+`Calendar/date.shen`, `Maths/r.shen`, `Strings/regex.shen`,
 `Strings/smartmem.shen`, and the pre-built `Lists/lists.shen.kl`.
 
 ## Patches
 
-None. The sources are byte-identical to the mirror tag; no upstream StLib source
-required modification to load on shen-go.
+The ShenOSKernel 43.7 StLib changes, taken from `kernel/lib/stlib/`:
+
+- `Maths/macros.shen`: the `maths` package also exports `step`, `constructor`
+  and `end`, beside `to`, `stop` and `done`.
+- `package-stlib.shen`: `constructor`, `end` and `step` are left out of the
+  `stlib` externals.
+- `install.shen` (and `cmd/shen/stlib.go`): `Data/data.shen` is loaded first,
+  and every external, not only those with an arity, is registered with
+  `systemf`, so `(for N = 1 to Pages ...)` expands inside a package.
+
+All other files are byte-identical to the mirror tag. Apart from line endings and
+whitespace, the StLib sources that are loaded now match the 43.7 `lib/stlib`.
