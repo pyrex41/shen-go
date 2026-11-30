@@ -31,6 +31,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -47,6 +48,12 @@ import (
 // printed through the kernel's string printer), so smaller chunks build
 // faster overall. Tunable via -chunk-kb.
 var chunkTarget = 24 * 1024
+
+// knownManifestVersions are the manifest-version values this builder reads.
+// An unrecognised value is an error: the contract may have changed in a way
+// that ignoring unknown keys does not cover. A manifest with no
+// manifest-version line at all is still accepted.
+var knownManifestVersions = map[string]bool{"1": true, "2": true, "3": true, "4": true}
 
 type manifest struct {
 	kernel    string
@@ -79,8 +86,18 @@ func parseManifest(dir string) (*manifest, error) {
 			m.users = append(m.users, val)
 		case "needs-eval":
 			m.needsEval = val == "true"
-		case "manifest-version", "kernel-version", "primitive",
-			"primitive-optional", "global", "fn":
+		case "manifest-version":
+			if !knownManifestVersions[val] {
+				return nil, fmt.Errorf("unknown manifest-version %q (this builder reads 1, 2, 3 and 4)", val)
+			}
+		case "kernel-version":
+			// The builder is certified for every kernel in the tree. A
+			// slice of any other version is built with a warning, never
+			// refused.
+			if !slices.Contains(kl.SupportedKernels, val) {
+				fmt.Fprintf(os.Stderr, "yggdrasil-build: warning: kernel-version %s is not certified (certified: %s)\n", val, strings.Join(kl.SupportedKernels, ", "))
+			}
+		case "primitive", "primitive-optional", "global", "fn":
 			// Informational. The kl runtime provides every KL primitive
 			// natively (registered in the kl package's init()), so the
 			// primitive= list needs no per-program action here.  fn= is
@@ -191,7 +208,13 @@ func evalKLValue(e *kl.ControlFlow, src string) (kl.Obj, error) {
 // put/get (issue #46: the interpreted put's tail call inside trap-error
 // escapes the interpreter's recover).
 func bootCompilerImage(e *kl.ControlFlow, root string) error {
-	if err := kl.BootKernel(e, filepath.Join(root, "kernel", "klambda")); err != nil {
+	// The compiler image runs on the selected kernel ($SHEN_KERNEL); the
+	// artifact runs on whatever kernel the slice carries.
+	kernelDir, err := kl.FindKernelDir(root)
+	if err != nil {
+		return err
+	}
+	if err := kl.BootKernel(e, kernelDir); err != nil {
 		return err
 	}
 	if err := evalKL(e, "(load "+klPath(filepath.Join(root, "src", "compiler.shen"))+")"); err != nil {
@@ -588,12 +611,9 @@ func main() {
 	try_1catch = PrimFunc(MakeSymbol("try-catch"))
 
 	var e ControlFlow
-	// Swap in the native hash BEFORE running any kernel chunk, so the hash is
-	// already its final form when the first dict is written -- by the
-	// manifest's init function (shen.initialise on 43.1) or, for a kernel
-	// that initialises inline, by a kernel chunk. Whatever hash is live when
-	// the first dict op runs stays live for every later read -- no mid-boot
-	// swap, so no mismatch.
+	// Swap in the native hash BEFORE running any kernel chunk, for a kernel
+	// that initialises inline and writes dicts from a chunk. A kernel with an
+	// init function has the native bound again after its chunks, below.
 	BindSymbolFunc(MakeSymbol("hash"), MakePrimitive("hash", 2, PrimHash))
 	// Swap interpreted kernel functions for natives (arity/fn, empty?, get/put,
 	// integer?, not, list/vector helpers, …) after every kernel chunk, the way
@@ -637,6 +657,11 @@ func main() {
 	runHelper("InstallIntegerGuard", InstallIntegerGuard)
 `)
 	if m.init != "" {
+		// A kernel chunk's own (defun hash ...) replaced the native bound
+		// above, and the native put/get/arity always hash with PrimHash, so
+		// the kernel's dict.kl must too. Chunks of a kernel with an init
+		// function are defuns only: no dictionary has been written yet.
+		b.WriteString("\tBindSymbolFunc(MakeSymbol(\"hash\"), MakePrimitive(\"hash\", 2, PrimHash))\n")
 		fmt.Fprintf(&b, "\trun(&e, %q, PrimFunc(MakeSymbol(%q)))\n", m.init, m.init)
 	}
 	if m.needsEval {

@@ -1,12 +1,12 @@
 // Package certification runs the CANONICAL Shen kernel test suite — the official
-// ShenOSKernel acceptance tests shipped under kernel/tests (runme.shen ->
+// ShenOSKernel acceptance tests shipped under kernel/<version>/tests (runme.shen ->
 // harness.shen + kerneltests.shen). This is the external bar for "Certified" on
 // shen-language.github.io; it is NOT part of our own test coverage.
 //
 // Keep this package isolated from our unit tests (which live in package kl and
 // cmd/shen) so it is unambiguous that:
 //
-//   - this suite passes the canonical Shen language tests, 154/154, and
+//   - this suite passes the canonical Shen language tests of each supported kernel, and
 //   - our own Go unit tests are a separate, additional thing.
 //
 // Run just the certification:   make certify   (or: go test ./certification/)
@@ -22,10 +22,18 @@ import (
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/pyrex41/shen-go/kl"
 )
 
+// suiteCounts are the assertions each kernel's own suites report.
+var suiteCounts = map[string]struct{ kernel, extensions string }{
+	"43.7": {"157", "239"},
+	"43.4": {"154", "178"},
+}
+
 // TestKernelCertification builds the shen binary and runs the canonical kernel
-// suite end-to-end, asserting a clean 100% pass rate (154/154 on ShenOSKernel 43.4, no failures).
+// suite of the kernel under test, asserting a clean 100% pass rate (see suiteCounts).
 //
 // Loading in the suite is relative to the process working directory (the native
 // reader ignores *home-directory*), so the binary runs with its CWD set to
@@ -49,7 +57,7 @@ func TestKernelCertification(t *testing.T) {
 		t.Fatalf("failed to build shen: %v\n%s", err, out)
 	}
 
-	testsDir, err := filepath.Abs(filepath.Join("..", "kernel", "tests"))
+	testsDir, err := filepath.Abs(filepath.Join("..", "kernel", kl.BuildKernel, "tests"))
 	if err != nil {
 		t.Fatalf("resolving kernel/tests dir: %v", err)
 	}
@@ -75,16 +83,19 @@ func TestKernelCertification(t *testing.T) {
 	if !strings.Contains(out, "pass rate ... 100%") {
 		t.Fatalf("did not find a 100%% pass rate; output tail:\n%s", tail(out, 40))
 	}
+	if want := "passed ... " + suiteCounts[kl.BuildKernel].kernel + "\n"; !strings.Contains(out, want) {
+		t.Fatalf("did not find %q; output tail:\n%s", want, tail(out, 40))
+	}
 	if !strings.Contains(out, "failed ... 0") {
 		t.Fatalf("did not find a clean 'failed ... 0' report; output tail:\n%s", tail(out, 40))
 	}
 }
 
 // TestExtensionCertification runs the kernel's optional extension suite
-// (kernel/tests/extensions, 178 assertions on 43.4). It reports through its own harness
+// (kernel/<version>/tests/extensions). It reports through its own harness
 // and its own "passed ... N / failed ... N" lines, and raises at the end when one
 // fails, so all three are checked: a run that loads less, or stops early, must
-// not pass by having failed nothing. Paths in the suite are relative to kernel/.
+// not pass by having failed nothing. Paths in the suite are relative to the kernel directory.
 func TestExtensionCertification(t *testing.T) {
 	if testing.Short() {
 		t.Skip("skipping kernel extension suite in -short mode")
@@ -99,7 +110,7 @@ func TestExtensionCertification(t *testing.T) {
 		t.Fatalf("failed to build shen: %v\n%s", err, out)
 	}
 
-	kernelDir, err := filepath.Abs(filepath.Join("..", "kernel"))
+	kernelDir, err := filepath.Abs(filepath.Join("..", "kernel", kl.BuildKernel))
 	if err != nil {
 		t.Fatalf("resolving kernel dir: %v", err)
 	}
@@ -116,8 +127,9 @@ func TestExtensionCertification(t *testing.T) {
 	if strings.Contains(out, "not ok - ") {
 		t.Fatalf("extension suite reported a failure; output tail:\n%s", tail(out, 40))
 	}
-	if !strings.Contains(out, "passed ... 178\n") || !strings.Contains(out, "failed ... 0\n") {
-		t.Fatalf("did not find 'passed ... 178' and 'failed ... 0'; output tail:\n%s", tail(out, 40))
+	want := "passed ... " + suiteCounts[kl.BuildKernel].extensions + "\n"
+	if !strings.Contains(out, want) || !strings.Contains(out, "failed ... 0\n") {
+		t.Fatalf("did not find %q and 'failed ... 0'; output tail:\n%s", want, tail(out, 40))
 	}
 }
 

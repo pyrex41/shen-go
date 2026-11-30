@@ -614,3 +614,34 @@ func TestNativeFnUndefinedWithoutShenApp(t *testing.T) {
 		t.Errorf("shen.app bound: (fn equiv.undefined-fn) raised %q, want %q", got, want)
 	}
 }
+
+// The bucket rule follows the loaded kernel: shen.dict-index (ShenOSKernel
+// 43.5 on) when it is defined, (hash Key Capacity) for an earlier kernel's
+// shaken slice.
+func TestDictBucketIndexFollowsKernel(t *testing.T) {
+	sym := mustSymbol(MakeSymbol("shen.dict-index"))
+	old := sym.function
+	defer func() { sym.function = old }()
+	for _, capacity := range []int{1, 2, 8} {
+		slots := make([]Obj, 3+capacity)
+		slots[1] = MakeInteger(capacity)
+		for _, name := range []string{"a", "b", "c", "d", "e", "f", "g", "h"} {
+			key := MakeSymbol(name)
+
+			sym.function = nil
+			// Capacity 1 under the old rule is out of range, as on 43.4.
+			if capacity > 1 {
+				want := 3 + GetInteger(PrimHash(key, MakeInteger(capacity)))
+				if got := dictBucketIndex(slots, key); got != want {
+					t.Errorf("43.4 rule, capacity %d, %s: slot %d, want %d", capacity, name, got, want)
+				}
+			}
+
+			sym.function = MakeNative(func(e *ControlFlow) { e.Return(Nil) }, 2)
+			want := 2 + GetInteger(PrimHash(key, MakeInteger(capacity+1)))
+			if got := dictBucketIndex(slots, key); got != want {
+				t.Errorf("43.7 rule, capacity %d, %s: slot %d, want %d", capacity, name, got, want)
+			}
+		}
+	}
+}

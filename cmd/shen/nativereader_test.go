@@ -275,7 +275,7 @@ func BenchmarkReaderInterpreted(b *testing.B) {
 
 func readBenchSource(b *testing.B) []byte {
 	b.Helper()
-	data, err := os.ReadFile("../../kernel/sources/sys.shen")
+	data, err := os.ReadFile("../../kernel/" + kl.BuildKernel + "/sources/sys.shen")
 	if err != nil {
 		b.Fatalf("read bench source: %v", err)
 	}
@@ -285,7 +285,7 @@ func readBenchSource(b *testing.B) []byte {
 func corpusFiles(t testing.TB) []string {
 	t.Helper()
 	var files []string
-	for _, root := range []string{"../../kernel/sources", "../../kernel/klambda"} {
+	for _, root := range []string{"../../kernel/" + kl.BuildKernel + "/sources", "../../kernel/" + kl.BuildKernel + "/klambda"} {
 		_ = filepath.Walk(root, func(p string, info os.FileInfo, err error) error {
 			if err != nil || info.IsDir() {
 				return nil

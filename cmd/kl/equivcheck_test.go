@@ -19,7 +19,14 @@ import (
 // written: the cases exercise the runtime's error paths, which once traced
 // to os.Stdout (issue #52).
 func TestEquivCheckReplaysTable(t *testing.T) {
-	const path = "../../kl/equiv.json"
+	version, err := kl.KernelVersion()
+	if err != nil {
+		t.Fatal(err)
+	}
+	path := "../../kl/equiv.json"
+	if version != kl.SupportedKernels[0] {
+		path = "../../kl/equiv-" + version + ".json"
+	}
 	data, err := os.ReadFile(path)
 	if err != nil {
 		t.Fatal(err)
@@ -76,7 +83,7 @@ func TestEquivCheckReplaysTable(t *testing.T) {
 		}
 		t.Errorf("malformed line %q", line)
 	}
-	if !strings.HasPrefix(lines[len(lines)-1], "equiv-check: shen-go ShenOSKernel 43.4: ") {
+	if !strings.HasPrefix(lines[len(lines)-1], "equiv-check: shen-go ShenOSKernel "+version+": ") {
 		t.Errorf("missing summary line, got %q", lines[len(lines)-1])
 	}
 }

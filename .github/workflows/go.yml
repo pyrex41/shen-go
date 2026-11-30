@@ -13,6 +13,15 @@ jobs:
 
   build:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kernel: ["43.7", "43.4"]
+    # SHEN_KERNEL selects the kernel for make; the tag does the same for the
+    # plain go commands.
+    env:
+      SHEN_KERNEL: ${{ matrix.kernel }}
+      GOFLAGS: -tags=shen${{ matrix.kernel }}
     steps:
     - uses: actions/checkout@v4
 

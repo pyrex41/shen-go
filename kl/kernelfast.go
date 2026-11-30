@@ -61,6 +61,7 @@ var (
 	symPropertyVector Obj
 	symShenLambdaForm Obj
 	symShenDictionary Obj
+	symShenDictIndex  Obj
 	symShenApp        Obj
 	symShenA          Obj
 	symShenFailBang   Obj // "shen.fail!" — what (fail) returns; fills never-written vector slots
@@ -79,6 +80,7 @@ func init() {
 	symPropertyVector = MakeSymbol("*property-vector*")
 	symShenLambdaForm = MakeSymbol("shen.lambda-form")
 	symShenDictionary = MakeSymbol("shen.dictionary")
+	symShenDictIndex = MakeSymbol("shen.dict-index")
 	symShenApp = MakeSymbol("shen.app")
 	symShenA = MakeSymbol("shen.a")
 	symShenFailBang = MakeSymbol("shen.fail!")
@@ -677,7 +679,7 @@ func primAssoc(x, l Obj) Obj {
 // The 42.x kernel keeps properties in a shen.dict (dict.kl): an absvector
 //
 //	slot 0: shen.dictionary   slot 1: capacity   slot 2: count
-//	slot 3+h: bucket for hash h, an alist of (Key . Attrs)
+//	slot 3+i: a bucket, an alist of (Key . Attrs); dictBucketIndex picks i
 //
 // where Attrs is itself an alist of (Attr . Value). put/get/unput (sys.kl)
 // are thin wrappers over shen.<-dict / shen.dict-> and shen.assoc-set /
@@ -712,9 +714,22 @@ func mustDict(d Obj) []Obj {
 	return slots
 }
 
-// dictBucketIndex is (+ 3 (hash Key (shen.dict-capacity D))).
+// dictBucketIndex is the slot the loaded kernel's dict.kl would use for key.
+// A kernel with shen.dict-index (43.5 on) puts it in (+ 3 (shen.dict-index D
+// Key)): the hash is taken with a limit one past the capacity, buckets count
+// from 0, and a hash outside (0, capacity] selects bucket 0. Without it (a
+// slice shaken from an earlier kernel, such as 43.4) the slot is
+// (+ 3 (hash Key (shen.dict-capacity D))). A shaken 43.5+ slice that dropped
+// shen.dict-index also dropped every KL dictionary operation, which calls it,
+// so only the natives index its dictionaries and either rule serves.
 func dictBucketIndex(slots []Obj, key Obj) int {
-	i := 3 + GetInteger(PrimHash(key, slots[1]))
+	capacity := GetInteger(slots[1])
+	i := 3
+	if mustSymbol(symShenDictIndex).function == nil {
+		i += GetInteger(PrimHash(key, slots[1]))
+	} else if h := GetInteger(PrimHash(key, MakeInteger(capacity+1))); h > 0 && h <= capacity {
+		i += h - 1
+	}
 	if i >= len(slots) {
 		panic(MakeError("dict bucket out of range"))
 	}

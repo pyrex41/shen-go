@@ -1,8 +1,8 @@
 {
   "port": "shen-go",
-  "kernel": "ShenOSKernel 43.4",
+  "kernel": "ShenOSKernel 43.7",
   "harness": {
-    "kl_side": "equiv.NAME is the kernel's own (defun NAME …) from kernel/klambda, run as KL bytecode. Every kernel defun its body reaches is loaded the same way and is listed in kl_helpers, so no native under test runs on this side. One name stays native: hash, the port's native hash, which is installed at boot before any property vector exists.",
+    "kl_side": "equiv.NAME is the kernel's own (defun NAME …) from kernel/\u003cversion\u003e/klambda, run as KL bytecode. Every kernel defun its body reaches is loaded the same way and is listed in kl_helpers, so no native under test runs on this side. One name stays native: hash, the port's native hash, which is installed at boot before any property vector exists.",
     "native_side": "NAME as bound after kl.InstallKernelFast. That is the Go function named in the native field.",
     "inputs": "The cases for this row. Each case is evaluated once per side, with the natives installed, in the order setup, args, the call, observe. Both sides must return equal values, or raise errors with identical text, and every observe value must be equal. Values are compared with the kernel's =, extended to functions: two functions are equal when they are the same object, or when both are KL closures of the same arity.",
     "verified": "True when every case agreed at the time the table was generated on this port. A false row records the first disagreeing case in reason, as \"case=NAME kl=OUT native=OUT\". OUT is the value printed as KL source, with a vector as #vector[limit slot…] and never-written slots as #unset, or error(\"text\") with the text Go-quoted, followed by one observe[i]=OUT per observe form. The kind of disagreement is in disagreement: raise means one side raised and the other returned; value means both returned and the values differ; error-text means both raised and the messages differ; effect means an observed value differs; harness means a form of the case itself failed. When the origin of the divergence is known, note explains it in prose.",
@@ -34,7 +34,7 @@
       "do",
       "shen.arg-\u003estr",
       "shen.\u003c-dict-bucket",
-      "shen.dict-capacity",
+      "shen.dict-index",
       "shen.f-error",
       "shen.dict-bucket-\u003e",
       "shen.dict-update-count",
@@ -43,6 +43,7 @@
       "shen.list?",
       "shen.str-\u003estr",
       "shen.vector-\u003estr",
+      "shen.dict-capacity",
       "pr",
       "ps",
       "shen.track-function",
@@ -18303,7 +18304,7 @@
         {
           "name": "random:0",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put () b (cons 94 ()) (value equiv.*pv*))",
             "(put x c C78 (value equiv.*pv*))"
           ],
@@ -18336,7 +18337,7 @@
         {
           "name": "random:2",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))"
+            "(set equiv.*pv* (shen.dict 2))"
           ],
           "args": [
             "\"4CA\"",
@@ -18351,7 +18352,7 @@
         {
           "name": "random:3",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))"
+            "(set equiv.*pv* (shen.dict 1))"
           ],
           "args": [
             "-23.032",
@@ -18366,7 +18367,7 @@
         {
           "name": "random:4",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put (vector 0) y (cons ?x (cons (vector 0) ())) (value equiv.*pv*))",
             "(put 120 (vector 0) 418159868948 (value equiv.*pv*))",
             "(put c 61.578 \"€x\" (value equiv.*pv*))"
@@ -18401,7 +18402,7 @@
         {
           "name": "random:6",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))"
+            "(set equiv.*pv* (shen.dict 2))"
           ],
           "args": [
             "z4?c2",
@@ -18416,7 +18417,7 @@
         {
           "name": "random:7",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put 73 y \"日本\" (value equiv.*pv*))",
             "(put false a () (value equiv.*pv*))",
             "(put z x -332271411747 (value equiv.*pv*))"
@@ -18434,7 +18435,7 @@
         {
           "name": "random:8",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))"
+            "(set equiv.*pv* (shen.dict 1))"
           ],
           "args": [
             "x",
@@ -18449,7 +18450,7 @@
         {
           "name": "random:9",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put x y (cons 78.5 (cons 59.5 (cons () ()))) (value equiv.*pv*))",
             "(put b z 60.234 (value equiv.*pv*))"
           ],
@@ -18482,7 +18483,7 @@
         {
           "name": "random:11",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put (@p 1 2) z (vector 1) (value equiv.*pv*))"
           ],
           "args": [
@@ -18498,7 +18499,7 @@
         {
           "name": "random:12",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put x c (cons -16.875 ()) (value equiv.*pv*))",
             "(put a b \"\" (value equiv.*pv*))",
             "(put a true () (value equiv.*pv*))"
@@ -18516,7 +18517,7 @@
         {
           "name": "random:13",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put (intern \"B0_*\") (vector 0) (@p 1 2) (value equiv.*pv*))"
           ],
           "args": [
@@ -18532,7 +18533,7 @@
         {
           "name": "random:14",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put y true () (value equiv.*pv*))"
           ],
           "args": [
@@ -18548,7 +18549,7 @@
         {
           "name": "random:15",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put a c 4 (value equiv.*pv*))",
             "(put c 39.5 (@p 1 2) (value equiv.*pv*))"
           ],
@@ -18565,7 +18566,7 @@
         {
           "name": "random:16",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put c z -10.051 (value equiv.*pv*))",
             "(put 68 -163919591873 \"56y\" (value equiv.*pv*))",
             "(put () false 28 (value equiv.*pv*))"
@@ -18583,7 +18584,7 @@
         {
           "name": "random:17",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put (absvector 2) y (cons (vector 0) (cons 4 (cons (vector 0) ()))) (value equiv.*pv*))"
           ],
           "args": [
@@ -18599,7 +18600,7 @@
         {
           "name": "random:18",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put y -53.191 \"λ\" (value equiv.*pv*))",
             "(put \"B9c.\" x (cons true ()) (value equiv.*pv*))",
             "(put x z (cons (vector 1) ()) (value equiv.*pv*))"
@@ -18617,7 +18618,7 @@
         {
           "name": "random:19",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put \".\" 33.588 (cons -24.461 (cons true (cons (vector 0) ()))) (value equiv.*pv*))"
           ],
           "args": [
@@ -18633,7 +18634,7 @@
         {
           "name": "random:20",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))"
+            "(set equiv.*pv* (shen.dict 7))"
           ],
           "args": [
             "c",
@@ -18648,7 +18649,7 @@
         {
           "name": "random:21",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put y b 55.503 (value equiv.*pv*))",
             "(put 31.348 false 1 (value equiv.*pv*))"
           ],
@@ -18665,7 +18666,7 @@
         {
           "name": "random:22",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put b \"aλ\" (cons () (cons \"\" (cons -208411538727 ()))) (value equiv.*pv*))",
             "(put c c (cons fail (cons 13.81 (cons 39.5 ()))) (value equiv.*pv*))",
             "(put y b () (value equiv.*pv*))"
@@ -18683,7 +18684,7 @@
         {
           "name": "random:23",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put a c (cons 85.109 (cons \"Cxxx1?\" ())) (value equiv.*pv*))",
             "(put 65.5 x \"6cB2\" (value equiv.*pv*))",
             "(put true a () (value equiv.*pv*))"
@@ -19432,7 +19433,7 @@
         {
           "name": "random:1",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put c arity -448219216308 (value equiv.*pv*))",
             "(put (vector 1) c (cons () ()) (value equiv.*pv*))"
           ],
@@ -19448,7 +19449,7 @@
         {
           "name": "random:2",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put 38.5 c (cons 72.894 ()) (value equiv.*pv*))",
             "(put 4.523 x -167660543027 (value equiv.*pv*))"
           ],
@@ -19479,7 +19480,7 @@
         {
           "name": "random:4",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put x z \"B\" (value equiv.*pv*))",
             "(put true b () (value equiv.*pv*))",
             "(put c c true (value equiv.*pv*))"
@@ -19496,7 +19497,7 @@
         {
           "name": "random:5",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))"
+            "(set equiv.*pv* (shen.dict 1))"
           ],
           "args": [
             "42",
@@ -19510,7 +19511,7 @@
         {
           "name": "random:6",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))"
+            "(set equiv.*pv* (shen.dict 7))"
           ],
           "args": [
             "x",
@@ -19524,7 +19525,7 @@
         {
           "name": "random:7",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put x -2 \"y7\" (value equiv.*pv*))",
             "(put x b (vector 0) (value equiv.*pv*))",
             "(put a a 2.205 (value equiv.*pv*))"
@@ -19556,7 +19557,7 @@
         {
           "name": "random:9",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put b x 123.5 (value equiv.*pv*))",
             "(put b c (cons \"\" (cons (vector 1) ())) (value equiv.*pv*))",
             "(put z a -83.438 (value equiv.*pv*))"
@@ -19601,7 +19602,7 @@
         {
           "name": "random:12",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put x c (intern \"B2\") (value equiv.*pv*))"
           ],
           "args": [
@@ -19631,7 +19632,7 @@
         {
           "name": "random:14",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put false b15-y () (value equiv.*pv*))"
           ],
           "args": [
@@ -19646,7 +19647,7 @@
         {
           "name": "random:15",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put 4 x () (value equiv.*pv*))",
             "(put x z true (value equiv.*pv*))",
             "(put false () (absvector 2) (value equiv.*pv*))"
@@ -19663,7 +19664,7 @@
         {
           "name": "random:16",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put b y (cons 0 (cons B-33- (cons (vector 1) ()))) (value equiv.*pv*))",
             "(put x a (@p 1 2) (value equiv.*pv*))"
           ],
@@ -19679,7 +19680,7 @@
         {
           "name": "random:17",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put a x (intern \"-01a\") (value equiv.*pv*))",
             "(put x y (intern \"-48A\") (value equiv.*pv*))",
             "(put y y () (value equiv.*pv*))"
@@ -19696,7 +19697,7 @@
         {
           "name": "random:18",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put x x (cons -71.489 ()) (value equiv.*pv*))",
             "(put b x 54.035 (value equiv.*pv*))",
             "(put x a () (value equiv.*pv*))"
@@ -19713,7 +19714,7 @@
         {
           "name": "random:19",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))"
+            "(set equiv.*pv* (shen.dict 7))"
           ],
           "args": [
             "y",
@@ -19727,7 +19728,7 @@
         {
           "name": "random:20",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put false a (cons (vector 0) ()) (value equiv.*pv*))",
             "(put -46483092266 c false (value equiv.*pv*))",
             "(put x _6 vector (value equiv.*pv*))"
@@ -19744,7 +19745,7 @@
         {
           "name": "random:21",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put \"2A_..x\" a 29.5 (value equiv.*pv*))",
             "(put x 2 (@p 1 2) (value equiv.*pv*))",
             "(put c B7z1. true (value equiv.*pv*))"
@@ -19775,7 +19776,7 @@
         {
           "name": "random:23",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put a y 30.825 (value equiv.*pv*))",
             "(put () z a (value equiv.*pv*))",
             "(put 25 y (vector 0) (value equiv.*pv*))"
@@ -20466,7 +20467,7 @@
         {
           "name": "random:0",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put -27.276 b \"-z\" (value equiv.*pv*))",
             "(put x a true (value equiv.*pv*))",
             "(put z x true (value equiv.*pv*))"
@@ -20483,7 +20484,7 @@
         {
           "name": "random:1",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put a c \"_934\" (value equiv.*pv*))",
             "(put (@p 1 2) x (cons 64.5 (cons 112.5 ())) (value equiv.*pv*))"
           ],
@@ -20528,7 +20529,7 @@
         {
           "name": "random:4",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put a -57427620156 \"\" (value equiv.*pv*))",
             "(put \"6*\" b 32.5 (value equiv.*pv*))"
           ],
@@ -20544,7 +20545,7 @@
         {
           "name": "random:5",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put x y () (value equiv.*pv*))"
           ],
           "args": [
@@ -20591,7 +20592,7 @@
         {
           "name": "random:8",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put false (vector 1) false (value equiv.*pv*))",
             "(put z x _A42 (value equiv.*pv*))"
           ],
@@ -20621,7 +20622,7 @@
         {
           "name": "random:10",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put -46.106 y (cons false (cons false ())) (value equiv.*pv*))",
             "(put x z false (value equiv.*pv*))"
           ],
@@ -20653,7 +20654,7 @@
         {
           "name": "random:12",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))"
+            "(set equiv.*pv* (shen.dict 2))"
           ],
           "args": [
             "(vector 1)",
@@ -20667,7 +20668,7 @@
         {
           "name": "random:13",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put y b \"B41*-_\" (value equiv.*pv*))"
           ],
           "args": [
@@ -20682,7 +20683,7 @@
         {
           "name": "random:14",
           "setup": [
-            "(set equiv.*pv* (shen.dict 2))",
+            "(set equiv.*pv* (shen.dict 1))",
             "(put 99.858 a (cons (vector 0) ()) (value equiv.*pv*))",
             "(put c -68.691 (cons 1 (cons \"\" ())) (value equiv.*pv*))"
           ],
@@ -20698,7 +20699,7 @@
         {
           "name": "random:15",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 3))",
             "(put z \"λ1\" true (value equiv.*pv*))",
             "(put x z (vector 0) (value equiv.*pv*))",
             "(put x c \"c7z\" (value equiv.*pv*))"
@@ -20715,7 +20716,7 @@
         {
           "name": "random:16",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))"
+            "(set equiv.*pv* (shen.dict 1))"
           ],
           "args": [
             "c",
@@ -20745,7 +20746,7 @@
         {
           "name": "random:18",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))"
+            "(set equiv.*pv* (shen.dict 3))"
           ],
           "args": [
             "AC4-7",
@@ -20759,7 +20760,7 @@
         {
           "name": "random:19",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))"
+            "(set equiv.*pv* (shen.dict 3))"
           ],
           "args": [
             "101",
@@ -20773,7 +20774,7 @@
         {
           "name": "random:20",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put y x false (value equiv.*pv*))",
             "(put c c (cons 82 (cons 175338288490 (cons 490158906375 ()))) (value equiv.*pv*))"
           ],
@@ -20789,7 +20790,7 @@
         {
           "name": "random:21",
           "setup": [
-            "(set equiv.*pv* (shen.dict 3))",
+            "(set equiv.*pv* (shen.dict 7))",
             "(put z map (cons \"-a9a\" ()) (value equiv.*pv*))"
           ],
           "args": [
@@ -20804,7 +20805,7 @@
         {
           "name": "random:22",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put b a true (value equiv.*pv*))",
             "(put z _*c (cons 72 ()) (value equiv.*pv*))"
           ],
@@ -20820,7 +20821,7 @@
         {
           "name": "random:23",
           "setup": [
-            "(set equiv.*pv* (shen.dict 7))",
+            "(set equiv.*pv* (shen.dict 2))",
             "(put b 2.767 -10.047 (value equiv.*pv*))"
           ],
           "args": [

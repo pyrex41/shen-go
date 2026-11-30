@@ -36,7 +36,7 @@ func TestArtifactBootsWithInitOnNatives(t *testing.T) {
 
 	var kernel strings.Builder
 	for _, f := range kl.KernelLoadOrder {
-		src, err := os.ReadFile(filepath.Join(root, "kernel", "klambda", f))
+		src, err := os.ReadFile(filepath.Join(root, "kernel", kl.BuildKernel, "klambda", f))
 		if err != nil {
 			t.Fatal(err)
 		}
@@ -49,6 +49,11 @@ func TestArtifactBootsWithInitOnNatives(t *testing.T) {
 (pr (shen.app (get e2e.x e2e.tag (value *property-vector*)) " " shen.a) (value *stoutput*))
 (pr (shen.app (arity e2e.x) " " shen.a) (value *stoutput*))
 (pr (shen.app (reverse (cons 1 (cons 2 (cons 3 ())))) " " shen.a) (value *stoutput*))
+(defun e2e.put (K) (put K e2e.tag K (value *property-vector*)))
+(defun e2e.read (K) (trap-error (tl (hd (shen.<-dict (value *property-vector*) K))) (lambda E missing)))
+(defun e2e.write (K) (shen.dict-> (value *property-vector*) K (cons (cons arity K) ())))
+(pr (shen.app (map (lambda K (do (e2e.put K) (e2e.read K))) (cons k1 (cons k2 (cons k3 (cons k4 ()))))) " " shen.a) (value *stoutput*))
+(pr (shen.app (map (lambda K (do (e2e.write K) (arity K))) (cons w1 (cons w2 (cons w3 (cons w4 ()))))) " " shen.a) (value *stoutput*))
 `
 	manifest := "manifest-version=1\nkernel=kernel.kl\ninit=e2e.initialise\nuser=prog.kl\nneeds-eval=false\n"
 	for name, body := range map[string]string{"kernel.kl": kernel.String(), "prog.kl": prog, "yggdrasil.manifest.txt": manifest} {
@@ -73,7 +78,7 @@ func TestArtifactBootsWithInitOnNatives(t *testing.T) {
 	if err != nil {
 		t.Fatalf("artifact: %v\n%s", err, o)
 	}
-	if got, want := string(o), "7 [a b] 7 [3 2 1] "; got != want {
+	if got, want := string(o), "7 [a b] 7 [3 2 1] [k1 k2 k3 k4] [w1 w2 w3 w4] "; got != want {
 		t.Fatalf("artifact printed %q, want %q", got, want)
 	}
 }
@@ -132,7 +137,7 @@ func TestArtifactBootsWithLoweredKernelDefuns(t *testing.T) {
 	var kernel strings.Builder
 	dropped := 0
 	for _, f := range kl.KernelLoadOrder {
-		src, err := os.ReadFile(filepath.Join(root, "kernel", "klambda", f))
+		src, err := os.ReadFile(filepath.Join(root, "kernel", kl.BuildKernel, "klambda", f))
 		if err != nil {
 			t.Fatal(err)
 		}

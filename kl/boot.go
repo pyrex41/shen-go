@@ -1,6 +1,6 @@
 package kl
 
-// Booting the KLambda kernel from source, out of kernel/klambda.
+// Booting the KLambda kernel from source, out of kernel/<version>/klambda.
 // cmd/yggdrasil-build and the equivalence harness (equiv.go and
 // cmd/kl equiv-check) boot this way. cmd/shen boots its precompiled modules the
 // same way; see regist in cmd/shen/main.go.
@@ -12,8 +12,8 @@ import (
 )
 
 // KernelLoadOrder is the load order of the KLambda kernel under
-// kernel/klambda, mirrored from compiled/script.kl, compiled/precompile.kl
-// and cmd/shen's regist(). ShenOSKernel 43.1 (community lineage) modules are
+// kernel/<version>/klambda, mirrored from compiled/script.kl, compiled/precompile.kl
+// and cmd/shen's regist(). Community lineage modules are
 // plain lists of (defun ...) forms, so the order is not significant; all
 // top-level state is set up afterwards by KernelInitForm.
 var KernelLoadOrder = []string{
@@ -28,7 +28,7 @@ var KernelLoadOrder = []string{
 // arity table, the lambda forms and the datatype declarations.
 const KernelInitForm = "(shen.initialise)"
 
-// BootKernel loads the KLambda kernel from dir, a kernel/klambda directory,
+// BootKernel loads the KLambda kernel from dir, a kernel/<version>/klambda directory,
 // into the process the same way cmd/shen boots its compiled kernel:
 //
 //   - Every module in KernelLoadOrder is loaded (defuns only).
@@ -77,21 +77,25 @@ func BootKernel(e *ControlFlow, dir string) error {
 	return nil
 }
 
-// FindKernelDir walks up from start looking for kernel/klambda/sys.kl and
-// returns that kernel/klambda directory.
+// FindKernelDir walks up from start looking for the selected kernel's
+// kernel/<version>/klambda directory (see KernelVersion).
 func FindKernelDir(start string) (string, error) {
+	version, err := KernelVersion()
+	if err != nil {
+		return "", err
+	}
 	dir, err := filepath.Abs(start)
 	if err != nil {
 		return "", err
 	}
 	for {
-		cand := filepath.Join(dir, "kernel", "klambda")
+		cand := filepath.Join(dir, "kernel", version, "klambda")
 		if _, err := os.Stat(filepath.Join(cand, "sys.kl")); err == nil {
 			return cand, nil
 		}
 		parent := filepath.Dir(dir)
 		if parent == dir {
-			return "", fmt.Errorf("kernel/klambda not found above %s", start)
+			return "", fmt.Errorf("kernel/%s/klambda not found above %s", version, start)
 		}
 		dir = parent
 	}

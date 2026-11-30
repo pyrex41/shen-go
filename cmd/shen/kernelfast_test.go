@@ -3,6 +3,8 @@ package main
 import (
 	"testing"
 	"time"
+
+	"github.com/pyrex41/shen-go/kl"
 )
 
 // End-to-end checks that InstallKernelFast's natives agree with the kernel
@@ -82,6 +84,40 @@ func TestKernelFastAfterBoot(t *testing.T) {
 	} {
 		if got := evalBounded(t, bin, tc.expr, 30*time.Second); got != tc.want {
 			t.Errorf("%s: got %q, want %q", tc.expr, got, tc.want)
+		}
+	}
+}
+
+// The native put/get/unput and the kernel's dict.kl functions must pick the
+// same bucket (shen.dict-index, ShenOSKernel 43.5), so a property written by
+// either side is read by the other. Size 1 and colliding keys included.
+func TestNativePropertiesShareKernelBuckets(t *testing.T) {
+	bin := buildShen(t)
+	const keys = `[k1 k2 k3 k4 k5 k6 k7 k8 k9 k10 k11 k12]`
+	for _, size := range []string{"1", "2", "3", "20"} {
+		// Size 1 is usable only on a kernel with shen.dict-index.
+		if size == "1" && kl.BuildKernel == "43.4" {
+			continue
+		}
+		written := `(let D (shen.dict ` + size + `) (do (map (/. K (put K a K D)) ` + keys + `) `
+		// Native writes, kernel reads.
+		for _, check := range []string{
+			`(= (map (/. K [[a | K]]) ` + keys + `) (map (/. K (shen.<-dict D K)) ` + keys + `))`,
+			`(= 12 (length (shen.dict-keys D)))`,
+		} {
+			if got := evalBounded(t, bin, written+check+`))`, 30*time.Second); got != "true" {
+				t.Errorf("size %s, %s: got %q", size, check, got)
+			}
+		}
+		// Kernel writes, native reads and removes.
+		expr := `(let D (shen.dict ` + size + `) (do (map (/. K (shen.dict-> D K [[a | K]])) ` + keys + `) (do (unput k5 a D) (and (= [k1 k12] [(get k1 a D) (get k12 a D)]) (and (= [] (shen.<-dict D k5)) (= 12 (shen.dict-count D)))))))`
+		if got := evalBounded(t, bin, expr, 30*time.Second); got != "true" {
+			t.Errorf("size %s, kernel writes, native reads: got %q", size, got)
+		}
+		// arity reads the property vector natively too.
+		expr = `(do (set *property-vector* (shen.dict ` + size + `)) (map (/. K (shen.dict-> (value *property-vector*) K [[arity | 7]])) ` + keys + `) (= [7 7] [(arity k1) (arity k12)]))`
+		if got := evalBounded(t, bin, expr, 30*time.Second); got != "true" {
+			t.Errorf("size %s, kernel writes, native arity reads: got %q", size, got)
 		}
 	}
 }

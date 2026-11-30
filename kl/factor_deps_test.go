@@ -80,12 +80,26 @@ func TestFactorDepsMatchKernel(t *testing.T) {
 			t.Errorf("factorDeps lacks %s, which shen.factor can reach", n)
 		}
 	}
+	// Names listed for a newer kernel than the one under test.
+	listed := len(factorDeps)
+	for _, n := range []string{"shen.dict-index"} {
+		if _, ok := defs[n]; !ok && factorDeps[n] {
+			listed--
+			want[n] = false
+		}
+	}
 	for n := range factorDeps {
-		if !want[n] {
+		if v, ok := want[n]; !v && !ok {
 			t.Errorf("factorDeps has %s, which shen.factor cannot reach", n)
 		}
 	}
-	if len(want) != len(factorDeps) {
-		t.Errorf("%d derived, %d listed", len(want), len(factorDeps))
+	derived := 0
+	for _, v := range want {
+		if v {
+			derived++
+		}
+	}
+	if derived != listed {
+		t.Errorf("%d derived, %d listed", derived, listed)
 	}
 }
