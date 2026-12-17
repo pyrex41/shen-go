@@ -37,11 +37,25 @@ Where kernels differ, the Go natives look for the feature in the loaded kernel (
 
 ### Adding a kernel
 
-1. Add the version and archive SHA-256 to `scripts/fetch-kernel.sh`, run it, and write `kernel/<version>/klambda/PROVENANCE.md`.
-2. Put the version first in `SupportedKernels` (`kl/kernelversion.go`) and add it to `SUPPORTED_KERNELS` in the `Makefile`, the CI matrix and `suiteCounts` (`certification/`).
-3. Move the old default to its own tag: `kl/kernelversion_k*.go`, `cmd/shen/stlib_k*.go`, `cmd/shen/stlibcompiled/embed*.go`, and the default paths in `compiled/*.kl`.
-4. `make generate SHEN_KERNEL=<version>` for every version.
-5. Diff the new `klambda/` against the previous one and check each changed definition against the natives (`kl/kernelfast.go`, `kl/prologfast.go`, `codegen/`) and the StLib. `EQUIV_WRITE=1 go test ./kl -run TestEquivTable` regenerates the equivalence table.
+Use Bifrost from the repository root. Obtain the upstream release digest
+and review both suite totals independently before setting them. For 43.9
+the kernel and extension suites have 159 and 244 assertions respectively.
+
+```sh
+SHEN_SUITE_COUNTS="159 244" bifrost kernel upgrade 43.9 \
+  --sha256 "$SHA256" --execute --out ../go-candidate .
+```
+
+The checkout under `../go-candidate/ports` contains staged changes for review.
+The first row of `kernel/pins.tsv` is the default. Each row records the
+version, SHA-256 and both suite totals. The minimum is 43.4. Make and CI
+discover installed entries, and the staging script generates the Go selectors.
+A new entry leaves the default unchanged. Use `make shen SHEN_KERNEL=43.9`
+in the candidate checkout to select the new build. Raw Go tags are not
+validated by Go, so use Make when selecting a kernel.
+
+Changes to compiled modules or StLib require review. Inspect the native
+equivalence table and generated diff before merging.
 
 ## Tests
 

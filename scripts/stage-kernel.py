@@ -11,6 +11,12 @@ def contents(tree):
     return {p.relative_to(tree): p.read_bytes() for p in tree.rglob("*") if p.is_file()}
 
 
+def compiled_modules(tree):
+    # The CLI compiles the launcher. Other extensions load separately.
+    return {p.name for p in (tree / "klambda").glob("*.kl")
+            if not p.name.startswith("extension-") or p.name == "extension-launcher.kl"}
+
+
 def main():
     version = os.environ["SHEN_KERNEL"]
     source = Path(os.environ["BIFROST_KERNEL"])
@@ -28,7 +34,7 @@ def main():
     baseline = ROOT / "kernel" / DEFAULT
     if contents(source / "lib/stlib") != contents(baseline / "lib/stlib"):
         raise SystemExit("StLib changed, review the overlay and install order")
-    if {p.name for p in (source / "klambda").glob("*.kl") if not p.name.startswith("extension-") or p.name == "extension-launcher.kl"} != {p.name for p in (baseline / "klambda").glob("*.kl") if not p.name.startswith("extension-") or p.name == "extension-launcher.kl"}:
+    if compiled_modules(source) != compiled_modules(baseline):
         raise SystemExit("kernel module inventory changed, review compiled/script.kl")
 
     dest = ROOT / "kernel" / version

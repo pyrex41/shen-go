@@ -7,3 +7,5 @@
 *.exe
 /.bin/
 /.shen-kernel-cache.bin
+
+__pycache__/

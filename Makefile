@@ -9,7 +9,7 @@ export SHEN_KERNEL
 # The tag selects the compiled-in kernel; it reaches the go commands tests run.
 export GOFLAGS := $(strip $(GOFLAGS) -tags=shen$(SHEN_KERNEL))
 
-.PHONY: generate all kl shen shen-pgo docker test certify test-all precompile yggdrasil-build
+.PHONY: upgrade-build generate all kl shen shen-pgo docker test certify test-all precompile yggdrasil-build
 
 all: kl shen
 
@@ -17,6 +17,10 @@ all: kl shen
 generate:
 	python3 scripts/generate-kernel.py
 	python3 scripts/generate-stlib.py
+
+upgrade-build: generate
+	EQUIV_WRITE=1 go test -count=1 ./kl -run '^TestEquivTable$$'
+	$(MAKE) shen
 
 kl:
 	go install github.com/pyrex41/shen-go/cmd/kl

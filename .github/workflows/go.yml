@@ -11,12 +11,23 @@ on:
 
 jobs:
 
+  inventory:
+    runs-on: ubuntu-latest
+    outputs:
+      kernels: ${{ steps.list.outputs.kernels }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        run: |
+          python3 -c 'import json,sys; sys.path.insert(0,"scripts"); import kernels as k; assert k.SUPPORTED == k.VERSIONS; print("kernels="+json.dumps(k.SUPPORTED))' >> "$GITHUB_OUTPUT"
+
   build:
+    needs: inventory
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        kernel: ["43.7", "43.4"]
+        kernel: ${{ fromJSON(needs.inventory.outputs.kernels) }}
     # SHEN_KERNEL selects the kernel for make; the tag does the same for the
     # plain go commands.
     env:
