@@ -29,6 +29,15 @@ def main():
     if len(counts) != 2 or not all(re.fullmatch("[1-9][0-9]*", n) for n in counts):
         raise SystemExit("set SHEN_SUITE_COUNTS to reviewed kernel and extension totals")
     key = version.replace(".", "")
+    if version in VERSIONS:
+        pins = [line.split() for line in PINS.read_text().splitlines()
+                if line.split()[0] == version]
+        if pins != [[version, digest, *counts]]:
+            raise SystemExit("installed release pin or suite counts differ")
+        for folder in ("klambda", "sources", "tests", "extensions"):
+            if contents(ROOT / "kernel" / version / folder) != contents(source / folder):
+                raise SystemExit(f"installed {folder} differs from release")
+        return
     if key in [v.replace(".", "") for v in VERSIONS]:
         raise SystemExit("existing kernel or ambiguous generated suffix")
     baseline = ROOT / "kernel" / DEFAULT

@@ -1,8 +1,28 @@
 {
-  "previous": "kernel/43.7",
-  "stage": ["python3", "scripts/stage-kernel.py"],
-  "build": ["make", "upgrade-build"],
-  "certify": ["make", "test-all"],
-  "probe": ["./shen", "script"],
-  "paths": ["kernel", "kl", "cmd/shen"]
+  "baseline": "43.7",
+  "build": [
+    "make",
+    "upgrade-build"
+  ],
+  "certify": [
+    "make",
+    "test-all"
+  ],
+  "digest": "55911dd95b719aa0eaeff8fbd926fcbbb9cfafab04dc01f6e283750b9461e487",
+  "paths": [
+    "kernel",
+    "kl",
+    "cmd/shen",
+    "bifrost-upgrade.json"
+  ],
+  "probe": [
+    "./shen",
+    "script"
+  ],
+  "restage": true,
+  "rolling": true,
+  "stage": [
+    "python3",
+    "scripts/stage-kernel.py"
+  ]
 }
