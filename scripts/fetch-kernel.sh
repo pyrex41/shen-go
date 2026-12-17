@@ -4,17 +4,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-sha() {
-    case "$1" in
-        43.7) echo 55911dd95b719aa0eaeff8fbd926fcbbb9cfafab04dc01f6e283750b9461e487 ;;
-        43.4) echo 15e7972e6bf0cd65d37c2eba85750b8839d2dbadda41027eae0c88e5017a2756 ;;
-        *) echo "fetch-kernel: unknown version $1 (known: 43.7, 43.4)" >&2; return 1 ;;
-    esac
-}
-
-[ $# -gt 0 ] || set -- 43.7 43.4
+[ $# -gt 0 ] || set -- $(cut -f1 kernel/pins.tsv)
 for v in "$@"; do
-    want=$(sha "$v")
+    want=$(awk -v v="$v" '$1 == v {print $2}' kernel/pins.tsv)
+    [[ "$v" =~ ^[0-9]+[.][0-9]+$ && "$want" =~ ^[0-9a-f]{64}$ ]] || { echo "unknown kernel $v" >&2; exit 1; }
     tmp=$(mktemp -d)
     name="ShenOSKernel-$v"
     curl -fsSL -o "$tmp/$name.tar.gz" \

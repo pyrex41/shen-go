@@ -6,10 +6,7 @@ import (
 	"strings"
 )
 
-// SupportedKernels lists the ShenOSKernel versions this tree carries, one
-// directory each under kernel/, newest first. A new kernel is added here, with
-// its directory, its generated modules and its default (see README.md,
-// "Kernels").
+// SupportedKernels is generated from kernel/pins.tsv by scripts/stage-kernel.py.
 var SupportedKernels = []string{"43.7", "43.4"}
 
 // KernelVersion is the selected kernel: $SHEN_KERNEL when set, otherwise the

@@ -1,17 +1,31 @@
-"""The supported kernels, read from kl/kernelversion.go, and the naming rules
-for the files generated for each of them."""
-
+"""Discover pinned and installed kernels, default first."""
 import os
 from pathlib import Path
 import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-SUPPORTED = re.findall(
-    r'"([0-9.]+)"',
-    re.search(r"SupportedKernels = \[\]string\{([^}]*)\}", (ROOT / "kl/kernelversion.go").read_text()).group(1),
-)
-DEFAULT = SUPPORTED[0]
+PINS = ROOT / "kernel/pins.tsv"
+
+
+def eligible(version):
+    return bool(re.fullmatch(r"[1-9][0-9]*\.(0|[1-9][0-9]*)", version)) and tuple(map(int, version.split("."))) >= (43, 4)
+
+
+def installed(version):
+    tree = ROOT / "kernel" / version
+    return (eligible(version) and (tree / "VERSION").is_file()
+            and (tree / "VERSION").read_text().strip() == version
+            and (tree / "klambda/init.kl").is_file())
+
+
+VERSIONS = [row.split()[0] for row in PINS.read_text().splitlines()]
+SUPPORTED = [v for v in VERSIONS if installed(v)]
+DEFAULT = VERSIONS[0]
+
+
+if __name__ == "__main__":
+    print(*SUPPORTED)
 
 
 def selected():
@@ -29,7 +43,7 @@ def suffix(version):
 def constraint(version):
     """The build constraint that heads a generated Go file."""
     if version == DEFAULT:
-        expr = " && ".join(f"!shen{v}" for v in SUPPORTED[1:])
+        expr = " && ".join(f"!shen{v}" for v in VERSIONS[1:])
     else:
         expr = f"shen{version}"
     return f"//go:build {expr}\n\n" if expr else ""

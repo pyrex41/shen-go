@@ -23,7 +23,7 @@ func TestKernelVersionSelection(t *testing.T) {
 	}
 	t.Setenv("SHEN_KERNEL", "41.1")
 	_, err := FindKernelDir(".")
-	if err == nil || !strings.Contains(err.Error(), "supported: 43.7, 43.4") {
+	if err == nil || !strings.Contains(err.Error(), "supported: "+strings.Join(SupportedKernels, ", ")) {
 		t.Errorf("unknown version: error %v, want one listing the supported kernels", err)
 	}
 }

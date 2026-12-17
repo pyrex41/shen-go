@@ -1,0 +1,8 @@
+{
+  "previous": "kernel/43.7",
+  "stage": ["python3", "scripts/stage-kernel.py"],
+  "build": ["make", "generate", "shen"],
+  "certify": ["make", "test-all"],
+  "probe": ["./shen", "script"],
+  "paths": ["kernel", "kl", "cmd/shen"]
+}

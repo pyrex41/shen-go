@@ -1,8 +1,8 @@
 # The ShenOSKernel to build and test against: `make shen SHEN_KERNEL=43.4`.
 # Each has a directory under kernel/. 43.7 is the default.
 SHEN_KERNEL ?= 43.7
-SUPPORTED_KERNELS := 43.7 43.4
-ifneq ($(words $(SHEN_KERNEL))-$(filter $(SUPPORTED_KERNELS),$(SHEN_KERNEL)),1-$(SHEN_KERNEL))
+SUPPORTED_KERNELS := $(shell python3 scripts/kernels.py)
+ifneq ($(words $(SHEN_KERNEL))-$(words $(filter $(SUPPORTED_KERNELS),$(SHEN_KERNEL))),1-1)
 $(error unknown kernel SHEN_KERNEL=$(SHEN_KERNEL) (supported: $(SUPPORTED_KERNELS)))
 endif
 export SHEN_KERNEL

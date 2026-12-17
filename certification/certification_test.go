@@ -16,6 +16,7 @@ package certification
 
 import (
 	"context"
+	"os"
 	"os/exec"
 	"path/filepath"
 	"regexp"
@@ -26,14 +27,25 @@ import (
 	"github.com/pyrex41/shen-go/kl"
 )
 
-// suiteCounts are the assertions each kernel's own suites report.
-var suiteCounts = map[string]struct{ kernel, extensions string }{
-	"43.7": {"157", "239"},
-	"43.4": {"154", "178"},
+// Expected totals are reviewed independently of the candidate run.
+func expectedCounts(t *testing.T) (string, string) {
+	t.Helper()
+	data, err := os.ReadFile("../kernel/pins.tsv")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, line := range strings.Split(string(data), "\n") {
+		fields := strings.Fields(line)
+		if len(fields) == 4 && fields[0] == kl.BuildKernel {
+			return fields[2], fields[3]
+		}
+	}
+	t.Fatalf("missing suite counts for %s", kl.BuildKernel)
+	return "", ""
 }
 
 // TestKernelCertification builds the shen binary and runs the canonical kernel
-// suite of the kernel under test, asserting a clean 100% pass rate (see suiteCounts).
+// suite of the kernel under test, asserting a clean 100% pass rate (see expectedCounts).
 //
 // Loading in the suite is relative to the process working directory (the native
 // reader ignores *home-directory*), so the binary runs with its CWD set to
@@ -83,7 +95,8 @@ func TestKernelCertification(t *testing.T) {
 	if !strings.Contains(out, "pass rate ... 100%") {
 		t.Fatalf("did not find a 100%% pass rate; output tail:\n%s", tail(out, 40))
 	}
-	if want := "passed ... " + suiteCounts[kl.BuildKernel].kernel + "\n"; !strings.Contains(out, want) {
+	kernelCount, _ := expectedCounts(t)
+	if want := "passed ... " + kernelCount + "\n"; !strings.Contains(out, want) {
 		t.Fatalf("did not find %q; output tail:\n%s", want, tail(out, 40))
 	}
 	if !strings.Contains(out, "failed ... 0") {
@@ -127,7 +140,8 @@ func TestExtensionCertification(t *testing.T) {
 	if strings.Contains(out, "not ok - ") {
 		t.Fatalf("extension suite reported a failure; output tail:\n%s", tail(out, 40))
 	}
-	want := "passed ... " + suiteCounts[kl.BuildKernel].extensions + "\n"
+	_, extensionCount := expectedCounts(t)
+	want := "passed ... " + extensionCount + "\n"
 	if !strings.Contains(out, want) || !strings.Contains(out, "failed ... 0\n") {
 		t.Fatalf("did not find %q and 'failed ... 0'; output tail:\n%s", want, tail(out, 40))
 	}
