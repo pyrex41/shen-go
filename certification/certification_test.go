@@ -69,10 +69,7 @@ func TestKernelCertification(t *testing.T) {
 		t.Fatalf("failed to build shen: %v\n%s", err, out)
 	}
 
-	testsDir, err := filepath.Abs(filepath.Join("..", "kernel", kl.BuildKernel, "tests"))
-	if err != nil {
-		t.Fatalf("resolving kernel/tests dir: %v", err)
-	}
+	testsDir := filepath.Join(suiteCopy(t), "tests")
 
 	cmd := exec.CommandContext(ctx, bin)
 	cmd.Dir = testsDir
@@ -123,10 +120,7 @@ func TestExtensionCertification(t *testing.T) {
 		t.Fatalf("failed to build shen: %v\n%s", err, out)
 	}
 
-	kernelDir, err := filepath.Abs(filepath.Join("..", "kernel", kl.BuildKernel))
-	if err != nil {
-		t.Fatalf("resolving kernel dir: %v", err)
-	}
+	kernelDir := suiteCopy(t)
 	cmd := exec.CommandContext(ctx, bin, "script", "tests/extensions/runme.shen")
 	cmd.Dir = kernelDir
 	output, err := cmd.CombinedOutput()
@@ -154,4 +148,18 @@ func tail(s string, n int) string {
 		lines = lines[len(lines)-n:]
 	}
 	return strings.Join(lines, "\n")
+}
+
+// The extension suite writes warnings.tmp. Keep test output out of the
+// vendored release so subsequent upgrades can verify it byte for byte.
+func suiteCopy(t *testing.T) string {
+	t.Helper()
+	root := t.TempDir()
+	for _, name := range []string{"tests", "extensions"} {
+		src := filepath.Join("..", "kernel", kl.BuildKernel, name)
+		if err := os.CopyFS(filepath.Join(root, name), os.DirFS(src)); err != nil {
+			t.Fatalf("copying %s: %v", src, err)
+		}
+	}
+	return root
 }
