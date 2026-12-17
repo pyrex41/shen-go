@@ -106,3 +106,28 @@ Optional. `nix develop` or `direnv allow` for a pinned toolchain. `nix shell .#t
 
 - Shen © 2010–2015 Mark Tarver — [license](http://www.shenlanguage.org/license.pdf)
 - shen-go © 2017–2022 Arthur Mao — [BSD 3-Clause](http://opensource.org/licenses/BSD-3-Clause)
+
+## Reviewing a kernel with Bifrost
+
+Run these optional maintainer commands from the repository root with the
+standard Bifrost CLI, shen-compose 0.4.0, and two verified upstream source
+trees. Set PREVIOUS to the baseline (for example 43.7) and CANDIDATE
+to the new release. No kernel version is encoded in the profile.
+
+```sh
+bifrost kernel review --previous "$PREVIOUS" --kernel "$CANDIDATE" .
+out=$(mktemp -d)
+bifrost kernel compose --kernel "$CANDIDATE" --out "$out" .
+bifrost kernel check --kernel "$CANDIDATE" --out "$out" .
+```
+
+The [upgrade layer](port/bifrost/upgrade.shen)
+anchors checks to **append**, **reverse**, **map**, **length**.
+These checks cover list fast paths in `kl/kernelfast.go`. Review flagged definitions before accepting an upgrade.
+The generated `$out/shen-go/sys.shen` contains only the added checks.
+Load it in a fresh session of the rebuilt port and require a successful exit and
+`BIFROST-PASS shen-go` followed by the expected runtime version.
+To enforce both checks automatically, add `--runner ./shen --runner-arg script`
+before the final dot in the check command for a launcher using `shen script FILE`.
+Adjust the executable and arguments to match your launcher.
+Composition alone does not switch the bundled kernel or certify the port.
